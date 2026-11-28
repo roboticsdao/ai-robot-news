@@ -1,10 +1,10 @@
 {
   "kind": "robot",
-  "updated_at": "2026-11-28T13:42:01.116538+09:00",
+  "updated_at": "2026-11-29T03:53:21.754831+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-11-28T13:42:01.116538+09:00",
-    "latest_article_at": "2026-11-28T13:16:00+09:00",
+    "checked_at": "2026-11-29T03:53:21.754831+09:00",
+    "latest_article_at": "2026-11-28T22:53:00+09:00",
     "articles": 20,
     "sections": {
       "美国 / United States": 5,
@@ -17,37 +17,15 @@
   },
   "articles": [
     {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T22:39:26+09:00",
-      "headline": "Elon Musk Struggles To Get Chips As Tesla’s First AI5 Chips Will Reportedly Go To Optimus Humanoid Robots, With Scarce TSMC Capacity Allocated To Microsoft And Google",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/",
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T22:53:00+09:00",
+      "headline": "Tesla Files to Buy German Machine Maker EMAG’s Assets to Build Optimus Robots",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-assets-to-build-optimus-robots/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "A Taiwanese media report states that Tesla's next-generation AI5 computing chip is unlikely to enter mass shipping in 2027 and will be used primarily for Optimus humanoid robots. Tesla design partner Global Unichip Corporation is reportedly allocating limited TSMC manufacturing capacity to Microsoft and Google products due to higher profitability. Earlier in October, Musk noted that the chip's memory was cut from 144GB to 96GB amid global memory shortages. The report indicates AI5 chips will first serve Optimus robots, with car procurement expected in 2028 after production experience is accumulated.",
-      "summary_zh": "台湾媒体报道称，特斯拉下一代人工智能计算芯片AI5预计不会在2027年进入大规模出货，并将主要用于Optimus人形机器人。 报道称，由于盈利能力更高，特斯拉的AI5设计合作伙伴环球晶圆正将台积电有限的制造产能分配给微软和谷歌的产品。 马斯克在10月初曾表示，在全球内存短缺的背景下，该芯片内存已从144GB缩减至96GB。 报道指出，AI5芯片将首供Optimus机器人，汽车采购预计在2028年积累生产经验后进行。"
-    },
-    {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T02:15:00+09:00",
-      "headline": "Micropolis AI Robotics Gets NYSE American Extension to File Delayed 2025 Form 20-F",
-      "source": "Minichart",
-      "url": "https://www.minichart.com.sg/2026/11/26/mc-hkex-1a21c5ed2b62adb52b8f0d44c69ed09b-micropolis-ai-robotics-gets-nyse-american-extension-to-file-delayed-2025-form-20-f/",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "Micropolis AI Robotics announced that NYSE Regulation accepted its extension request to regain compliance with continued listing standards after failing to timely file its 2025 Form 20-F by May 15, 2026. The initial six-month cure period expired on November 15, 2026. A letter received on November 11 granted a new plan period through December 13, 2026, with a maximum 12-month cure period extending to May 15, 2027. Shares continue to trade on the NYSE American while the company works with auditors to complete the filing.",
-      "summary_zh": "Micropolis AI Robotics披露，由于未能按时在2026年5月15日前提交2025年20-F表年报，纽约证券交易所监管机构已接受其延长合规期限的请求。 最初的六个月整改期于2026年11月15日到期，公司于2026年11月11日收到信函，获准将计划期延长至2026年12月13日，最长12个月的整改期可延至2027年5月15日。 在公司配合审计人员完成报表提交期间，其股票将继续在纽交所美国交易所交易。"
-    },
-    {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T00:49:55+09:00",
-      "headline": "UPDATE: YYForce (NASDAQ: YFOR) Launches Trained Humanoid Robot for Hotel Concierge Service Using NVIDIA Jetson and Isaac Sim",
-      "source": "markets.businessinsider.com",
-      "url": "https://markets.businessinsider.com/news/stocks/update-yyforce-nasdaq-yfor-launches-trained-humanoid-robot-for-hotel-concierge-service-using-nvidia-jetson-and-isaac-sim-1036803109",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "On November 26, 2026, Singapore-based YYForce Inc. (NASDAQ: YFOR) announced the launch of a proprietary-trained humanoid robot for hotel concierge operations, utilizing NVIDIA Jetson edge AI computing and NVIDIA Isaac Sim simulation workflows. The robot will be deployed in Singapore later this year, integrated into the company's Workforce OS architecture. It is trained to provide full hotel and dining concierge services, local travel guidance, and interactive hospitality storytelling. Mike Fu, Chairman and CEO of YYForce, stated that the deployment demonstrates how humanoid robotics can deliver genuine warmth, accuracy, and operational value on the hotel front line.",
-      "summary_zh": "2026年11月26日，总部位于新加坡的YYForce Inc. （纳斯达克代码：YFOR）宣布推出一款专为酒店礼宾服务打造的自主训练人形机器人，该机器人采用了NVIDIA Jetson边缘AI计算和NVIDIA Isaac Sim仿真工作流。 该人形机器人将于今年晚些时候在新加坡部署，并集成至公司的Workforce OS架构中。 它经过培训可提供全面的酒店与餐饮礼宾服务、本地及新加坡全岛的旅游指引以及互动式待客讲故事服务。 YYForce董事长兼首席执行官Mike Fu表示，此次部署将展示人形机器人如何在酒店前线提供真正的温暖、准确性和运营价值。"
+      "summary": "On November 23, 2026, Germany’s Federal Cartel Office listed a case regarding Tesla seeking to acquire assets from German machine maker EMAG, a private group based in Salach that builds gear-cutting and grinding machines. The filing surfaced on November 27 and is linked to Tesla's Optimus humanoid robot development, as humanoid robots require precision gearboxes and rotary actuators. No price or terms were disclosed, and neither company commented. The German press reported that Tesla formed Tesla Machining Technologies Management SE at EMAG’s headquarters and that about 220 EMAG workers could move to Tesla. Meanwhile, Tesla shares closed at $400.00 on November 27, giving the company a market capitalization of about $1.58 trillion, while third-quarter operating income fell to $718 million and R&D rose to $2.76 billion.",
+      "summary_zh": "2026年11月23日，德国联邦卡特尔局公示了一起关于特斯拉寻求收购德国机械制造商埃马克（EMAG）资产的案件。 埃马克总部位于萨拉赫，是一家生产齿轮切削和磨削机的私营集团。 该备案于11月27日曝光，外界将其与特斯拉的Optimus人形机器人开发联系起来，因为人形机器人需要精密的齿轮箱和旋转执行器。 双方均未披露价格或具体条款，且两家公司均未置评。 德国媒体报道称，特斯拉已在埃马克萨拉赫总部成立了特斯拉机械技术管理欧洲公司，且约有220名埃马克员工可能会转入特斯拉。 与此同时，特斯拉股价在11月27日收于400.00美元，市值约为$1.58 trillion，而其第三季度营业利润降至718000000美元，研发费用则上升至2760000000美元。"
     },
     {
       "date": "2026.11.26",
@@ -57,74 +35,96 @@
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49803",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "South Korean robotics service provider CLOBOT Co. , led by CEO Chang-gu Kim, unveiled its new Spot Live Demo Room at its headquarters in Seongnam, Gyeonggi Province, South Korea, on November 25. The company expanded its industrial inspection and security robotics business using Spot, the quadruped robot developed by Boston Dynamics. The facility simulates real-world industrial environments to demonstrate nine autonomous tasks, including rough terrain navigation, crosswalk navigation, visual alarm inspection, emergency exit sign inspection, thermal imaging inspection, stair navigation, compressed air leak detection, analog gauge reading, and abnormal motor vibration detection. CLOBOT expects to sell 30 Spot robots in 2026, targeting industrial inspection, security patrol, and public safety markets.",
-      "summary_zh": "韩国机器人服务提供商CLOBOT Co. 在首席执行官Chang-gu Kim的带领下，于11月25日在韩国京畿道城南市的总公司揭幕了全新的“Spot Live Demo Room”。 该公司基于波士顿动力开发的四足机器人Spot，扩展了其工业巡检和安防机器人业务。 该设施模拟了真实的工业环境，展示了九项自主任务，包括恶劣地形导航、斑马线导航、视觉警报巡检、紧急出口标志巡检、热成像巡检、楼梯导航、压缩空气泄漏检测、模拟仪表读数以及异常电机振动检测。 CLOBOT预计在2026年售出30台Spot机器人，目标市场涵盖工业巡检、安保巡逻及公共安全领域。"
+      "summary": "South Korean robotics service provider CLOBOT unveiled its new Spot Live Demo Room at its headquarters in Seongnam, Gyeonggi Province, on November 25. Led by CEO Chang-gu Kim, the company is expanding its industrial inspection and security business using Spot, the quadruped robot developed by Boston Dynamics. The facility simulates real-world industrial environments where Spot executes nine autonomous tasks in approximately seven minutes, including rough terrain navigation, crosswalk navigation, visual alarm inspection, emergency exit sign inspection, thermal imaging inspection, stair navigation, compressed air leak detection, analog gauge reading, and abnormal motor vibration detection. Data is managed through Boston Dynamics' Orbit software, and the room includes four surveillance cameras for remote live demonstrations to prospective customers. CLOBOT expects to sell 30 Spot robots in 2026.",
+      "summary_zh": "韩国机器人服务提供商CLOBOT于11月25日在位于京畿道城南市的总部举行了“Spot Live Demo Room”揭幕仪式。 在CEO金昌九的带领下，该公司正基于波士顿动力开发的四足机器人Spot扩展其工业巡检和安防机器人业务。 该新设施模拟了真实工业环境，Spot可在约七分钟内自主完成九项巡检和导航任务，包括恶劣地形导航、斑马线导航、视觉报警巡检、安全出口标志巡检、热成像巡检、楼梯导航、压缩空气泄漏检测、模拟表盘读数以及异常电机振动检测。 收集的数据通过波士顿动力的Orbit软件进行管理，且该场地安装了四台监控摄像头，可为潜在客户进行远程实时演示。 CLOBOT预计在2026年售出30台Spot机器人。"
     },
     {
-      "date": "2026.11.25",
-      "published_at": "2026-11-25T17:57:00+09:00",
-      "headline": "Boston Dynamics and GlobalFoundries take humanoid robots into semiconductor manufacturing",
-      "source": "Intelligent CIO",
-      "url": "https://www.intelligentcio.com/north-america/2026/11/25/boston-dynamics-and-globalfoundries-take-humanoid-robots-into-semiconductor-manufacturing/",
+      "date": "2026.11.27",
+      "published_at": "2026-11-27T10:13:02+09:00",
+      "headline": "Nvidia Trails Magnificent Seven in 2026: Can Physical AI Fuel a Turnaround?",
+      "source": "NAI500",
+      "url": "https://nai500.com/blog/2026/11/nvidia-trails-magnificent-seven-in-2026-can-physical-ai-fuel-a-turnaround/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Boston Dynamics expanded its partnership with GlobalFoundries to bring humanoid robotics into semiconductor manufacturing across three continents. GlobalFoundries will become the first semiconductor manufacturer and the first customer outside the automotive industry to test Boston Dynamics’ Atlas humanoid under its early adopter program starting in early 2027. Additionally, GlobalFoundries will expand deployments of the four-legged Spot robot in Malta, New York; Burlington, Vermont; Dresden, Germany; and Singapore for autonomous asset inspections. In Singapore, two robots completed more than 90,000 inspections since April with a 99% mission success rate. Pradip Singh, Chief Manufacturing Officer at GlobalFoundries, stated that Spot has helped the company shift from reactive to predictive maintenance.",
-      "summary_zh": "波士顿动力扩大了与格芯（GlobalFoundries）的合作，将人形机器人引入三大洲的半导体制造中。 格芯将成为首家半导体制造商以及汽车行业以外首家在其早期采用者计划下测试波士顿动力Atlas人形机器人的客户，测试将于2027年初开始。 此外，格芯将在美国纽约州马耳他、佛蒙特州伯灵顿、德国德累斯顿和新加坡的半导体制造设施中扩大部署四足机器人Spot，用于进行自主资产巡检。 在新加坡，两台机器自4月以来完成了90,000多次巡检，任务成功率达到99%。 格芯首席制造官Pradip Singh表示，Spot帮助公司实现了从被动维护向预测性维护的转变。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T13:16:00+09:00",
-      "headline": "“梅西”都来了？具身智能机器人在高交会现场开运动会",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/shipin/cns-d/2026/11-28/news1076216.shtml",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "The 28th China International High-Tech Fair is being held in Shenzhen, featuring humanoid robot football matches and table tennis rallies within the Asian robot industry chain exhibition hall. A three-person humanoid robot soccer team demonstrated autonomous path recognition, dribbling, sharp turns, shooting, and passing coordination. A robot wearing a Messi number 10 jersey also participated in a penalty shootout and a celebratory dance performance. Meanwhile, nearby humanoid robots played table tennis with smooth rallies, rapid drop-point judgments, and smashes. According to the on-site competition commentary staff, these robots are programmed to perform dynamic positioning, balance control, and real-time visual recognition, showcasing current breakthroughs in motion control technology for embodied AI robots in China.",
-      "summary_zh": "第二十八届中国国际高新技术成果交易会正在深圳举行，亚洲机器人产业链展馆内上演了人形机器人三人足球赛和乒乓球对打。 在一块迷你足球场上，人形机器人组成的球队自主识别球路、带球、变向射门并完成传球配合。 一具身穿梅西10号球衣的机器人参与了点球表演和跳舞表演。 一旁的乒乓球台上，人形机器人挥拍自如、判断落点并进行稳健接发球与扣杀。 据现场比赛解说人员介绍，这些人形机器人经程序设定后，能自动实现动态定位、平衡控制、实时视觉识别等技能，直观展现了目前中国具身智能机器人在运动控制技术上的突破。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T03:37:13+09:00",
-      "headline": "何小鹏谈“IRON人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲",
-      "source": "手机新浪网",
-      "url": "https://k.sina.com.cn/article_1826017320_6cd6d02802001zxjs.html?from=tech",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "During the 2026 Guangzhou Auto Show, XPENG chairman and CEO He Xiaopeng toured with the XPENG IRON humanoid robot. Regarding overseas expansion, He Xiaopeng stated that after delivery in the Chinese market, the robot will enter Europe one quarter later, noting that 500 to 1,000 overseas partners have inquired about sales in Europe. He emphasized that the development of IRON took into account multiple countries and regions including China and Europe from the perspectives of R&D, safety, and data privacy. During the auto show, multiple XPENG IRON robots hosted the press conference, acted as receptionists and guides, and interacted directly with users. XPENG IRON is entering the final stage of launch preparation, with hardware mass production planned for January 2027 and an official public release scheduled for the second quarter of 2027.",
-      "summary_zh": "在2026广州车展期间，小鹏集团董事长兼CEO何小鹏与小鹏机器人IRON共同巡展。 在谈到何时进入海外市场时，何小鹏表示在中国市场交付后一个季度，就会进入欧洲，并称有500-1000名海外合作伙伴在询问何时到欧洲销售。 他强调IRON的研发、安全、数据隐私等方面都是同时考虑了中国和欧洲等多个国家及区域来做开发。 本届车展期间，小鹏IRON机器人亲自主持了发布会，并在现场进行接待、导购和导览。 小鹏IRON正进入上市准备的最后阶段，计划2027年1月进入硬件量产，2027年第二季度正式对外发布。"
+      "summary": "Nvidia has experienced a volatile start to 2026, with its share price down roughly 20% year to date and facing ongoing federal, state, and internal investigations. Despite near-term pricing pressure and a brief mid-November resignation and return by co-founder and CEO Jensen Huang, the company's core financial performance remains strong. Revenue doubled year over year in the third quarter of fiscal 2027, and net income for the first nine months reached 183.3 billion U. S. dollars compared to 77.11 billion dollars during the same period a year earlier. Nvidia raised its fiscal 2028 revenue growth guidance to 75%, backed by a 2.5-trillion-dollar cloud industry order backlog that expanded by 500 billion dollars in three months. Holding a 75% share of the global AI chip market, the company trades at 15.4 times forward earnings, featuring the lowest multiple among the Magnificent Seven. Physical AI has emerged as a key growth lever, with revenue projected to reach 25 billion dollars in fiscal 2027, up from 6 billion dollars in fiscal 2026, as clients including Caterpillar, Boston Dynamics, and LG Electronics deploy its robotics solutions.",
+      "summary_zh": "英伟达在2026年表现为“七巨头”中表现最差的股票，股价较年初下跌约20%，并面临联邦、州及内部调查带来的持续不确定性。 公司联合创始人兼首席执行官黄仁勋在11月中旬曾短暂辞职但在不到两周内复职，期间交易波动加剧。 尽管短期面临压力，其核心运营表现依然稳健，2027财年第三季度营收同比翻倍，前九个月净利润从去年的77.11 billion攀升至183.3 billion。 受益于三个月内增加500 billion并达到2.5万亿美元的云行业订单积压，公司将2028财年营收增长指引上调至75%。 英伟达占全球AI芯片市场75%的份额，其远期市盈率为15.4倍。 作为被忽视的增长杠杆，物理AI业务收入预计将从2026财年的6 billion跃升至2027财年的25 billion，卡特彼勒、波士顿动力和LG电子等客户已部署其机器人解决方案。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T22:08:44+09:00",
-      "headline": "中国人形机器人产线方案获联合国“可部署解决方案奖” 已在多条量产线运行",
+      "published_at": "2026-11-27T02:15:00+09:00",
+      "headline": "Micropolis AI Robotics Gets NYSE American Extension to File Delayed 2025 Form 20-F",
+      "source": "Minichart",
+      "url": "https://www.minichart.com.sg/2026/11/26/mc-hkex-1a21c5ed2b62adb52b8f0d44c69ed09b-micropolis-ai-robotics-gets-nyse-american-extension-to-file-delayed-2025-form-20-f/",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Micropolis AI Robotics disclosed in a Form 6-K filed with the U. S. Securities and Exchange Commission that NYSE Regulation accepted its request for an extension to regain compliance with continued listing standards. The filing notes that the extension was granted in a letter received on November 11, 2026. Micropolis previously received a notice on May 18, 2026, for failing to timely file its annual report on Form 20-F for the fiscal year ended December 31, 2025, by the May 15, 2026 due date. Although the company was initially given a six-month cure period through November 15, 2026, it was unable to resolve the filing delinquency. The newly accepted plan period extends through December 13, 2026, with the maximum 12-month cure period reaching May 15, 2027. Micropolis remains out of compliance with Sections 134 and 1101 of the NYSE American Company Guide. Its ordinary shares continue to be listed and traded on the NYSE American during the plan period, subject to adherence to milestones, while exchange staff will initiate delisting proceedings if the company fails to make progress or complete the delayed filings by May 15, 2027.",
+      "summary_zh": "微城AI机器人向美国证券交易委员会提交的6-K表格显示，纽交所监管局已接受该公司关于延长合规期限的请求，以重新符合纽交所美股的持续上市标准。 该延期于2026年11月11日收到的一封信函中获批。 此前，微城因未能按2026年5月15日的截止日期提交截至2025年12月31日财年的20-F表格年报，于2026年5月18日收到不合规通知。 尽管公司获得了截至2026年11月15日的最初六个月整改期，但未能在此期间解决违规问题。 新的整改计划期延长至2026年12月13日，最长12个月的整改期则延续至2027年5月15日。 微城目前仍不符合纽交所美国公司指南的相关章节。 在其遵循计划里程碑的前提下，其普通股在计划期内将继续在纽交所美国挂牌交易，若未能在2027年5月15日前完成延迟文件的提交，交易所员工将启动退市程序。"
+    },
+    {
+      "date": "2026.11.26",
+      "published_at": "2026-11-26T20:34:45+09:00",
+      "headline": "Citi recommended buying shares of robotics developer Agility on a pullback. Why?",
+      "source": "Oninvest",
+      "url": "https://en.oninvest.com/article/citi-recommended-buying-shares-of-robotics-developer-agility-on-a-pullback-why",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Citi analyst Andrew Kaplowitz initiated coverage on humanoid robot maker Agility Robotics with a \"buy\" rating and a target price of $8 per share, representing a 23% upside from Wednesday's close. Agility shares previously fell around 44% from their November 5 market debut following a merger with special purpose acquisition company Churchill Capital Corp XI. Kaplowitz estimates the U. S. market for Agility's products could reach approximately $1 trillion by 2032. Agility develops Digit, a bipedal humanoid robot capable of navigating obstacles independently. Key investors include Nvidia and Amazon, and the company has signed multiyear contracts with Toyota, GXO Logistics, MercadoLibre, and Schaeffler. Publications place the order book for the newest Digit 5 robot at over $300 million. Other Wall Street analysts have issued two \"buy\" ratings and one \"neutral\" rating, with an average target price of $11.33 per share. TD Cowen also initiated coverage with a \"buy\" rating and a target price of $15 per share.",
+      "summary_zh": "花旗分析师安德鲁·卡普洛维茨给予人形机器人制造商敏捷机器人“买入”评级，目标价为每股8美元，较周三收盘价有23%的上涨空间。 敏捷机器人自11月5日通过与特殊目的收购公司丘吉尔资本十一号合并上市以来，股价已下跌约44%。 卡普洛维茨估计，到2032年，敏捷机器人的美国市场规模可能达到约$1 trillion。 该公司开发了能够独立行走的双足人形机器人Digit，其主要投资者包括英伟达和亚马逊，并已与丰田、GXO物流、美客多和舍夫勒签署了多年期合同。 据出版物显示，其最新机器人Digit 5的订单总额超过3.0亿美元。 华尔街其他分析师给出了两个“买入”评级和一个“中性”评级，平均目标价为每股11.33美元。 TD考恩此前也给予“买入”评级，目标价为每股15美元。"
+    },
+    {
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T19:00:00+09:00",
+      "headline": "大摩最新中国人形机器人产业链48家全景：大脑提速，供应商先受益",
       "source": "Sohu",
-      "url": "https://m.sohu.com/a/1107370137_120823584?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "url": "https://m.sohu.com/a/1107640128_489960?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "The award ceremony for the 2026 Sustainable Industrial AI Solutions Global Call was held at the Vienna International Centre, where Agibot received the Deployable Solution Award in the embodied AI, industrial robots, and intelligent manufacturing track for its Elf G2 humanoid robot production line loading and unloading solution. The call was co-initiated by UNIDO, the World Robot Cooperation Organization, UNCTAD, the UN Office for Digital and Emerging Technologies, the ITU, and the UN Development Coordination Office, with submissions evaluated jointly by sponsoring organizations and external technical experts. Winning solutions are displayed at the AIM Global Action Forum in Vienna and permanently included in the AIM Global solution library and center of excellence network. According to UNIDO and organizers, the Deployable Solution Award evaluates solutions capable of pilot deployment in new regions rather than mere concept proofs or prototype demonstrations.",
-      "summary_zh": "2026年可持续工业AI解决方案全球征集获奖项目颁奖仪式在维也纳国际中心举行，智元凭借精灵G2人形机器人产线上下料方案，获得具身智能、工业机器人与智能制造赛道可部署解决方案奖。 本次征集由联合国工业发展组织、世界机器人合作组织、联合国贸易和发展会议、联合国数字与新兴技术办公室、国际电信联盟及联合国发展协调办公室共同发起，申报方案由发起机构与外部技术专家联合评审。 入选方案在维也纳AIM Global行动论坛集中展示，并长期纳入AIM Global解决方案库和卓越中心网络。 评审评判的是已具备在新区域开展试点部署条件的方案，而非概念验证或样机演示。"
-    },
-    {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T15:48:34+09:00",
-      "headline": "地平线(09660)被列入大摩中国人形机器人产业链名单 与百度同为“大脑”层级-证券之星",
-      "source": "证券之星",
-      "url": "https://hk.stockstar.com/IG2026112700021517.shtml",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "Morgan Stanley released its latest research report titled Progress on Brains; Update on China's Value Chain, updating its humanoid robot industry chain list to include 48 enterprises across three tiers: Brain, Body and components, and Integrator. Baidu, iFlytek, and Horizon Robotics (09660) were included in the Brain tier. Horizon Robotics recently released two technical achievements: the native video geometry foundation model LoFT on November 18 and the embodied operation foundation model HoloBrain-0.5 on November 24. HoloBrain-0.5 underwent over 1,000 hours of pre-training data covering 15 robot body types and completed 30 long-horizon precision operation tasks on dual-arm robot platforms. Furthermore, Horizon's fourth-generation BPU architecture Riemann targets general robot computing needs. Its Journey series chips have accumulated over 15 million shipments, and its joint venture DiDi Robotics has empowered over 100 downstream robot categories and more than 400 customers.",
-      "summary_zh": "摩根士丹利发布人形机器人行业最新研究报告《Progress on Brains； Update on China's Value Chain》，更新中国人形机器人产业链名单，共纳入48家企业，划分为大脑、本体及零部件、系统集成商三个层级。 百度、科大讯飞、地平线机器人（09660）三家企业入选大脑层级。 地平线近期发布两项技术成果：11月18日发布原生视频几何基础模型LoFT，11月24日发布具身操作基座模型HoloBrain-0.5。 HoloBrain-0.5的预训练数据超过1万小时，覆盖15种机器人本体类型，在双臂机器人平台上完成了30项长程精细操作任务。 此外，地平线第四代BPU架构黎曼面向通用机器人计算需求，其征程系列芯片累计出货已突破1500万套，其联营公司地瓜机器人已赋能超100种下游机器人品类、客户超400家。"
+      "summary": "Morgan Stanley released a 15-page research report on China's humanoid robotics industry on November 24, updating its tracked industry value chain to 48 companies, which includes 3 brain developers, 32 body and component enterprises, and 13 system integrators. Seven new companies were added and three were removed. The report notes advancements in AI robot brains, citing XDOF's Ember-0 benchmark test where Astra 6.2 doubled task success rates compared to its predecessor and reduced average prediction delay by a third. Key developments include increased corporate spending on data, training equipment, and customer deployments, alongside expanding supplier orders for components like sensors, actuators, and dexterous hands. Third-party data providers have delivered 1.5 million hours of human behavioral data, with revenue expected to multiply significantly by 2027. Companies such as UBTECH, Unitree, and various traditional manufacturers are scaling production capacities, while market participants watch for commercialization metrics, repeat orders, and operational efficiency.",
+      "summary_zh": "摩根士丹利于11月24日发布了一份15页的人形机器人行业研究报告，将中国人形机器人产业链跟踪名单更新为48家公司，其中包括3家负责“大脑”的企业、32家本体及零部件企业和13家系统集成商，期间新增7家并移出3家。 报告指出机器人“大脑”取得进展，引用XDOF的Ember-0基准测试显示，Astra 6.2的任务成功率较上一代提升了一倍，平均预测延迟缩短了约三分之一。 核心发展包括企业在数据、训练设备和客户部署上加大投入，以及传感器、执行器和灵巧手等零部件供应商订单的增加。 第三方数据服务商已交付150万小时人类行为数据，预计2027年相关收入将大幅增长。 优必选、宇树科技及多家传统制造企业正扩大产能，市场参与者则密切关注商业化指标、复购订单和实际工作效率。"
     },
     {
       "date": "2026.11.28",
-      "published_at": "2026-11-28T13:13:46+09:00",
-      "headline": "联合国工发组织颁发“可部署解决方案奖”，中国具身智能产线方案入选",
-      "source": "广州日报新花城",
-      "url": "https://huacheng.gz-cmc.com/pages/2026/11/28/ff82c1faee1a4e1d9bb101e416907b0b.html",
+      "published_at": "2026-11-28T15:43:17+09:00",
+      "headline": "何小鹏称IRON机器人中国交付后一季度进欧洲",
+      "source": "手机新浪网",
+      "url": "https://k.sina.com.cn/article_1826017320_6cd6d02804001zxk5.html?from=tech",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "11月27日，2026年可持续工业AI解决方案全球征集获奖项目颁奖仪式在维也纳国际中心举行。 智元创新凭借“精灵G2人形机器人产线上下料方案”获得具身智能、工业机器人与智能制造赛道“可部署解决方案奖”。 该征集由联合国工业发展组织等多家机构发起。 该方案已在龙旗科技南昌制造中心落地，多台精灵G2接入平板电脑量产线自主完成上下料和分拣。 此外，其应用正向喇叭BOX安装等复杂工序延伸，并已在蓝思科技及长电科技上海临港工厂开展部署或试运行。",
-      "summary_zh": "11月27日，2026年可持续工业AI解决方案全球征集获奖项目颁奖仪式在维也纳国际中心举行。 智元创新凭借“精灵G2人形机器人产线上下料方案”获得具身智能、工业机器人与智能制造赛道“可部署解决方案奖”。 该征集由联合国工业发展组织等多家机构发起。 该方案已在龙旗科技南昌制造中心落地，多台精灵G2接入平板电脑量产线自主完成上下料和分拣。 此外，其应用正向喇叭BOX安装等复杂工序延伸，并已在蓝思科技及长电科技上海临港工厂开展部署或试运行。"
+      "summary": "11月26日至28日广州车展期间，小鹏集团董事长兼CEO何小鹏表示，小鹏机器人IRON在中国市场交付后一个季度，就会进入欧洲市场。 他透露，目前有500至1000名海外合作伙伴在咨询进入欧洲销售的时间。 何小鹏强调，IRON在研发、安全和数据隐私等方面，均是同时针对中国和欧洲等多个国家及区域进行开发的。",
+      "summary_zh": "11月26日至28日广州车展期间，小鹏集团董事长兼CEO何小鹏表示，小鹏机器人IRON在中国市场交付后一个季度，就会进入欧洲市场。 他透露，目前有500至1000名海外合作伙伴在咨询进入欧洲销售的时间。 何小鹏强调，IRON在研发、安全和数据隐私等方面，均是同时针对中国和欧洲等多个国家及区域进行开发的。"
+    },
+    {
+      "date": "2026.11.27",
+      "published_at": "2026-11-27T15:37:40+09:00",
+      "headline": "美国以安全为由禁止进口中国的人形机器人",
+      "source": "朝鮮日報中文版",
+      "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1003&nNewsNumb=20260765146&nidx=65147",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "当地时间28日，美国联邦通信委员会（FCC）宣布限制外国产人形机器人和四足行走机器人的新机型在美国销售，理由是担心敏感数据遭监视或通信网络遭黑客攻击。 同时，美国政府也将连接太阳能和电池的数据中心外国产电力逆变器纳入监管。 此次措施延续了美国对华为、TikTok及中国无人机等尖端产业的精准打击。 英国《金融时报》分析指出，美国的对华政策已转向针对特定产业实施精准打击的监管措施。",
+      "summary_zh": "当地时间28日，美国联邦通信委员会（FCC）宣布限制外国产人形机器人和四足行走机器人的新机型在美国销售，理由是担心敏感数据遭监视或通信网络遭黑客攻击。 同时，美国政府也将连接太阳能和电池的数据中心外国产电力逆变器纳入监管。 此次措施延续了美国对华为、TikTok及中国无人机等尖端产业的精准打击。 英国《金融时报》分析指出，美国的对华政策已转向针对特定产业实施精准打击的监管措施。"
+    },
+    {
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T19:27:52+09:00",
+      "headline": "王兴兴：未来中国生产的机器人，可能比汽车还多？",
+      "source": "手机新浪网",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bj0hx.html?from=tech",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "11月26日，在北京举行的WISE2026大会上，宇树科技创始人王兴兴预测，未来5至10年中国机器人年产量有望超过2000万台，甚至超过汽车。 他认为，机器人具备体积小、机型少等特点，若技术和制造工艺成熟，工厂有望实现更高整机产量。 王兴兴指出，中国已建立较为完整的制造体系，但通用机器人目前缺乏支撑千万台销量的成熟应用场景，产业跨越规模化需要克服技术可靠性、使用成本以及市场需求与产业利润三道门槛。",
+      "summary_zh": "11月26日，在北京举行的WISE2026大会上，宇树科技创始人王兴兴预测，未来5至10年中国机器人年产量有望超过2000万台，甚至超过汽车。 他认为，机器人具备体积小、机型少等特点，若技术和制造工艺成熟，工厂有望实现更高整机产量。 王兴兴指出，中国已建立较为完整的制造体系，但通用机器人目前缺乏支撑千万台销量的成熟应用场景，产业跨越规模化需要克服技术可靠性、使用成本以及市场需求与产业利润三道门槛。"
+    },
+    {
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T13:42:00+09:00",
+      "headline": "见证中国力量！国产具身智能方案登上联合国国际领奖台",
+      "source": "Sohu",
+      "url": "https://m.sohu.com/a/1107585021_120046696?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "北京时间11月27日，2026年可持续工业AI解决方案全球征集获奖项目颁奖仪式在维也纳国际中心举行。 智元创新凭借“精灵G2人形机器人产线上下料方案”荣获具身智能、工业机器人与智能制造赛道的“可部署解决方案奖”。 该评选由联合国工业发展组织等多家机构及专家共同发起。 智元创新的获奖方案目前已应用于龙旗科技南昌制造中心，多台精灵G2接入平板电脑量产线，在测试工位自主完成上下料并按检测结果分拣产品。",
+      "summary_zh": "北京时间11月27日，2026年可持续工业AI解决方案全球征集获奖项目颁奖仪式在维也纳国际中心举行。 智元创新凭借“精灵G2人形机器人产线上下料方案”荣获具身智能、工业机器人与智能制造赛道的“可部署解决方案奖”。 该评选由联合国工业发展组织等多家机构及专家共同发起。 智元创ンの获奖方案目前已应用于龙旗科技南昌制造中心，多台精灵G2接入平板电脑量产线，在测试工位自主完成上下料并按检测结果分拣产品。"
     },
     {
       "date": "2026.11.27",
@@ -134,41 +134,8 @@
       "url": "https://www.logi-today.com/1026135",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "M&Aアステリアとレッドクリフは27日、ロボットソリューション事業で資本業務提携を締結したと発表した。 アステリアは米テキサス州の完全子会社アステリアAI＆ロボティクスを通じ、レッドクリフのシリーズCラウンドの第三者割当増資を引き受け株式を取得した。 出資額は非開示であり、シリーズCには楽天キャピタル、パソナグループ、博報堂、カヤックなども参加している。 両社は世界各国のロボットメーカーの製品を調査し、日本の利用環境に適した機体を選定して提供する計画である。 レッドクリフがエンターテインメント分野、アステリアが企業・自治体向けを担当し、警備や物流などの用途を想定する。 アステリアのデータ連携ツールやAI・IoTプラットフォームなどのソフトウェアを活用し、複数のロボットを協調させるソフトウェアや運用ツールの共同研究・開発も行う。",
-      "summary_zh": "M&Aアステリア与雷德克里夫（Red Cliff）于27日宣布就机器人解决方案业务建立资本和业务联盟。 阿斯特里亚通过其位于美国德克萨斯州的全资子公司Asteria AI & Robotics认购了雷德克里夫C轮融资的第三方定向增发并获得了股份，出资额未公开，该轮C轮融资还有乐天资本、保圣那集团、博报堂和Kayac等参与。 两家公司将调查世界各国的机器人制造商的产品，选择并提供适合日本使用环境的机体。 雷德克里夫负责娱乐领域，阿斯特里亚负责企业和地方政府领域，设想的用途包括安保和物流等。 双方还将利用阿斯特里亚的数据链接工具和AI/IoT平台等软件，联合研究和开发协调多个机器人的软件及运营工具。"
-    },
-    {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T19:15:03+09:00",
-      "headline": "AI・ロボット働く無人実験室ツアー…日本科学未来館12/19（リセマム）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/a32c6b2433f8977f45b505d28b9b169c58d63c74",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "日本科学未来館は2026年12月19日、中高生を対象に「AIとロボットが働く無人実験室をのぞきに行こう！ 」を開催する。 東京科学大学ロボット未来創造センターを訪問し、見学や操作の疑似体験などを行う。 参加費は無料であり、定員は12人で事前申込による抽選となる。 申込締切は12月8日である。 訪問先では、iPS細胞の培養や細胞内のタンパク質の分析などの実験を自律的に行える実験ロボット「まほろ」を見学する。 当日は研究者から実験自律化の研究について話を聞き、「まほろ」と同じ操作の疑似体験を通じてAIロボットの認識や行動の仕組みを理解する。 対象は中学生・高校生であり、保護者の付き添い条件や18歳未満の参加に関する同意要件が定められている。",
-      "summary_zh": "日本科学未来馆将于2026年12月19日面向中学生和高中生举办“去看看AI和机器人工作的无人实验室吧！ ”活动。 参与者将访问东京科学大学机器人未来创造中心，进行参观和操作模拟体验等。 活动费用免费，定额为12人，通过事先报名进行抽签，报名截止日期为12月8日。 在访问地点，参与者将参观能够自主进行iPS细胞培养及细胞内蛋白质分析等生命科学重要实验的实验机器人“马霍罗（Mahoro）”。 当天，参与者在听取研究人员关于实验自主化研究的讲解后，通过参观“马霍罗”以及体验与其相同的操作模拟，来了解AI机器人如何识别周围环境并采取行动。 活动对象为中学生和高中生，并对家长陪同及18岁以下参与者的同意要求作出了规定。"
-    },
-    {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T14:00:01+09:00",
-      "headline": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築",
-      "source": "PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000198.000050444.html",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "AGRIST株式会社は、農林水産省の中小企業イノベーション創出推進事業（SBIRフェーズ3）において、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AGRIST Farming Planner（AFP）」へ連携・可視化するためのデータインフラ基盤を構築した。 農林水産省の「2025年農林業センサス」によると国内の農業経営体数は減少する一方で法人経営体数は増加し、経営耕地面積が拡大する中、現場管理の効率化やデータに基づく営農判断の重要性が高まっている。 しかし現場ではデータが分散し管理に手間がかかる課題があった。 今回構築した基盤により、茨城県常総市の大規模実証農場におけるキュウリ栽培を対象に、ロボットによる客観的な着果状況データと人間による栽培・出荷記録を一つのアプリ上で照らし合わせる土台が整った。 今後は自社実証農場においてデータ連携の安定性、検出精度の向上、現場業務への定着に向けた検証を進める方針である。 代表取締役の秦裕貴氏は、ロボットが巡回して得る詳細な作物の着果状況データを農場の的確な営農判断に活かし、自動化と経営判断をつなぐ重要な一歩にしたいと述べている。",
-      "summary_zh": "AGRIST株式会社在农林水产省的“中小企业创新创出推进事业（SBIRフェーズ3）”中，构建了将收获机器人通过图像识别获取的果实数据与农事支援应用“AGRIST Farming Planner（AFP）”进行联动及可视化的数据基础架构。 根据农林水产省公布的“2025年农林业普查（确切值）”，日本的农业经营体数量呈减少趋势，而法人经营体数量增加，每家经营体的耕地面积不断扩大，这使得现场管理的效率化与基于数据的农事决策变得愈发重要。 然而在实际农业现场，各项数据往往分散在各个表格或管理界面中，存在耗时费力的问题。 此次，AGRIST针对茨城县常总市的大规模实证农场黄瓜栽培，构建了将机器人获取的客观结果情况数据与人工输入的日常记录在单一应用中进行核对的联动基础。 今后该公司将在自有实证农场推进数据联动稳定性、检测精度提升及现场业务定着的验证。 代表取締役秦裕贵表示，此举旨在将机器人在巡回时获得的作物着果情况数据应用于农场的精准农事决策，成为连接自动化与经营判断的重要一步。"
-    },
-    {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T03:11:53+09:00",
-      "headline": "タイ政府、ASEAN教育相会合の成果を報告 日本やGoogleとAI・ロボット教育で連携",
-      "source": "newsclip.be",
-      "url": "https://newsclip.be/thai-news/thai-local/44726",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "タイ政府は11月24日の閣議で、シンガポールで開催された第14回ASEAN教育相会合および関連会合の報告を了承したとパッダーラット・トーンサルアイコーン政府副報道官が発表した。 教育連携の拡大として、タイは3つのパートナーとの協力を推進する。 インドネシアとは職業教育や訓練の連携を深め、「BIPA」や奨学金制度「ダルマシスワ」を通じた学生・教員の相互交流を進める。 日本とは高等専門学校（高専）との協力を拡充し、学生・教員の交流や短期講座を通じてSTEM、ロボット、AI分野の次世代人材を育成するほか、日本型の特別活動「TOKKATSU」の導入や学校給食・クラウドキッチン方式の運営ノウハウ共有を図る。 またグーグル・シンガポールとは、モデル校での教育向けAI「Gemini for Education」の試験導入や教員・生徒のAIスキル向上を協議し、「Google Career Certificates」の修了証をタイの国家資格枠組みや単位銀行制度と連動させ公的な資格取得につなげる仕組みづくりやデジタル学習基盤の開発を進める。 これらの連携は教育の質向上と格差是正を目指す「All for Education」の一環であり、未来の労働市場と経済に対応できる人材を育成していく方針である。",
-      "summary_zh": "泰国政府于11月24日的内阁会议上，批准了在新加坡举办的第14届东盟教育部长会议及相关会议的报告，政府副发言人帕达拉特·通萨尔艾孔透露了这一消息。 作为教育合作扩大的主要成果，泰国将推进与三个伙伴的合作。 通过与印度尼西亚深化职业教育与培训合作，借助印尼语言学习项目“BIPA”及奖学金制度“达尔马西斯瓦”推进学生与教师的相互交流。 通过与日本的高等专科学校（高专、KOSEN）扩充合作，经由学生与教师的交流及短期课程，培养STEM、机器人、AI领域的下一代人才，同时力求引入日本式的特别活动“TOKKATSU”并共享学校供餐及云厨房方式的运营经验。 此外，与新加坡谷歌协商在模范学校试验引入教育类AI“Gemini for Education”以及提升教师和学生的AI技能，推进将在线课程“Google Career Certificates”的结业证书与泰国的国家资格框架及学分银行制度挂钩，建立导向公共资格获取的机制并开发数字学习基础。 帕达拉特副发言人说明，这些合作是旨在提升教育质量并消除差距的方针“All for Education”的一部分，将通过国际交流与掌握尖端技术来培养能够适应未来劳动力市场与经济的人才。"
+      "summary": "阿ステリアとレッドクリフは27日、ロボットソリューション事業で資本業務提携を締結したと発表した。 アステリアは完全子会社を通じ、レッドクリフのシリーズCラウンドの第三者割当増資を引き受けて株式を取得した。 出資額は非開示であり、シリーズCには楽天キャピタル、パソナグループ、博報堂、カヤックなども参加している。 両社は世界各国のロボット製品を共同で調査・評価し、エンターテインメント分野や企業・自治体向けの警備、点検、物流、清掃などの用途に向けてロボットソリューションを展開する計画である。",
+      "summary_zh": "ASTERIA与Redcliff于27日宣布在机器人解决方案业务上建立资本和业务合作关系。 ASTERIA通过其全资子公司参与了Redcliff的C轮第三方配售增资并取得了股份，投资额未公开，C轮融资还加入了乐天资本、保圣那集团、博报堂和KAYAC等企业。 双方将共同调查和评估世界各国的机器人产品，并计划面向娱乐领域以及企业和地方政府的警备、点检、物流搬运、清扫等用途展开机器人解决方案。"
     },
     {
       "date": "2026.11.27",
@@ -178,19 +145,63 @@
       "url": "https://www.ctiweb.co.jp/2026/11/27/%E3%80%90%E8%96%84%E8%82%89%E6%B7%B1%E6%BA%9D%E7%8E%89%E8%BB%B8%E5%8F%97%E3%80%91%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%E3%80%81%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "日本精工（NSK）は2026年11月に薄肉形の深溝玉軸受のラインアップを拡充し、新たに「67シリーズ」を追加するとともに供給体制を整備した。 同シリーズはNSKの単列深溝玉軸受の中で断面が最も薄く、アクチュエータの小型・軽量化に貢献する。 あわせて次世代ロボット向け製品カタログを公開し、2026年12月2日～4日にインテックス大阪で開催される「RoboNext2026」に出展する。 NSKは次世代ロボット市場の本格化が見込まれる中、2036年度に同シリーズで年間100億円の売上を目指す。 近年ヒューマノイドロボットなどの次世代ロボットの開発が世界的に加速しており、NSKではヒューマノイドロボットの生産台数が2036年に数百万台規模に成長すると予測している。 ヒューマノイドロボットには滑らかな動きや高い応答性に加え、限られたスペースへの部品搭載や軽量化・省電力化が求められており、その実現には関節や脚・腕を担うアクチュエータの小型・軽量化が重要となる。 「67シリーズ」はNSK従来品の同一内径品と比較してサイズに応じて外径寸法を約5～21％、幅寸法を約14～43％縮小し、重量を約24～65％軽量化した。 さらにトライボロジー技術によるロボット用アクチュエータに適した高性能グリースを採用し、微小振動環境下での耐久性向上や回転中の発塵量低減を実現している。",
-      "summary_zh": "日本精工（NSK）于2026年11月扩充了薄壁深沟球轴承的产品线，新加入了“67系列”并完善了供应体制。 该系列是NSK单列深沟球轴承中截面最薄的系列，有助于实现致动器的轻量化与小型化。 同时，NSK公开了面向下一代机器人的产品目录，并将于2026年12月2日至4日在大阪国际展览中心举办的“RoboNext2026”上展出该系列。 在预计下一代机器人市场全面兴起的背景下，NSK力争在2036年度实现该系列年销售额100亿日元的目标。 近年来，以人形机器人为代表的下一代机器人开发在全球范围内加速，NSK预测人形机器人产量将在2036年成长至数百万台规模。 人形机器人需要具备类似人类的流畅动作与高响应性，同时在有限空间内搭载部件并实现长时间运行所需的轻量化与省电化，为此关节与腿臂所采用的致动器的小型轻量化至关重要。 与NSK同内径的传统产品相比，“67系列”根据尺寸将外径缩小了约5%至21%，宽度缩小了约14%至43%，重量减轻了约24%至65%。 此外，该轴承采用了由摩擦学技术开发、适合机器人致动器的高性能润滑脂，提升了微小振动环境下的耐久性并减少了旋转时的发尘量。"
+      "summary": "日本精工（NSK）は、2026年11月に薄肉形の深溝玉軸受のラインアップを拡充し、新たに「67シリーズ」を追加するとともに供給体制を整備した。 同シリーズは、NSKの単列深溝玉軸受の中で断面が最も薄いシリーズであり、アクチュエータの小型・軽量化に貢献する。 同社は、2026年12月2日～4日にインテックス大阪で開催される「RoboNext2026」に出展する。 ヒューマノイドロボットなどの次世代ロボット市場の本格化が見込まれるなか、NSKでは同シリーズの売上として2036年度に年間100億円を目指す。 また、NSK従来品（68シリーズ）の同一内径品と比較して、サイズに応じて外径寸法を約5～21％、幅寸法を約14～43％縮小し、重量を約24～65％軽量化した。 軸受には、ロボット用アクチュエータに適した高性能グリースを採用し、微小振動環境下における耐久性を向上させた。",
+      "summary_zh": "日本精工（NSK）于2026年11月扩充了薄壁深沟球轴承的产品线，新增了“67系列”并完善了供应体制。 该系列是NSK单列深沟球轴承中截面最薄的系列，有助于实现致动器的轻量化和小型化。 NSK将于2026年12月2日至4日在大阪国际展览中心举办的“RoboNext2026”上展出该系列产品。 随着下一代机器人市场的正式兴起，NSK计划在2036财年实现该系列产品100亿元的年销售额。 与NSK传统产品（68系列）的同内径产品相比，根据尺寸不同，外径尺寸缩小了约5%至21%，宽度尺寸缩小了约14%至43%，重量减轻了约24%至65%。 轴承采用了适合机器人致动器的高性能润滑脂，提高了微小振动环境下的耐用性。"
+    },
+    {
+      "date": "2026.11.26",
+      "published_at": "2026-11-26T19:15:03+09:00",
+      "headline": "AI・ロボット働く無人実験室ツアー…日本科学未来館12/19（リセマム）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/a32c6b2433f8977f45b505d28b9b169c58d63c74",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "日本科学未来館は2026年12月19日に、中高生を対象としたイベント「AIとロボットが働く無人実験室をのぞきに行こう！ 」を開催する。 東京都文京区にある東京科学大学ロボット未来創造センターを訪問し、生命科学実験の自律化に取り組む実験ロボット「まほろ」の見学や操作の疑似体験を行う。 当日は、研究者から実験自律化の研究について話を聞き、AIロボットが周囲の状況を認識し行動している仕組みを学ぶ。 対象は中学生・高校生で、定員は12人、参加費は無料。 事前申込制による抽選となり、申込締切は2026年12月8日。 保護者の付き添いや同意に関する条件が設定されている。",
+      "summary_zh": "日本科学未来馆将于2026年12月19日举办面向中学生的名为“去看看AI与机器人工作的无人实验室吧！ ”的活动。 参与者将访问位于东京都文京区的东京科学大学机器人未来创造センター，参观致力于生命科学实验自主化的实验机器人“まほろ”并体验操作。 当天，参与者将聆听研究人员关于实验自主化研究的介绍，了解AI机器人如何识别周围环境并采取行动。 活动对象为中学生和高校生，名额为12人，参加费免费。 活动采取事前报名抽签制，报名截止日期为2026年12月8日。 活动对家长陪同及同意书设置了相应条件。"
+    },
+    {
+      "date": "2026.11.26",
+      "published_at": "2026-11-26T14:00:01+09:00",
+      "headline": "AGRIST、収穫ロボットの画像認識で得た果実データを営農支援アプリ「AFP」へ連携する基盤インフラを構築",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000198.000050444.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "農林水産省「中小企業イノベーション創出推進事業（SBIRフェーズ3）」において、AGRIST株式会社はキュウリ・ピーマンのAI搭載自動収穫ロボットが画像認識で得た果実データを、営農支援アプリ「AGRIST Farming Planner（AFP）」へ連携・可視化するためのデータインフラ基盤を構築した。 茨城県常総市の大規模実証農場などを中心に実証試験を進めており、収穫ロボットが取得した着果状況データと人間が入力する日々の栽培・収穫・出荷記録をひとつのアプリ上で照合わせる土台を整えた。 今後はデータ連携の安定性や検出精度の向上、現場業務への定着に向けた検証を進める。 同社は2019年10月設立のスタートアップで、宮崎県新富町に本社を置く。",
+      "summary_zh": "在农林水产省的“中小企业创新创出推进事业（SBIRフェーズ3）”中，AGRIST株式会社构建了数据基础设施，用于将黄瓜、青椒AI搭载自动收获机器人通过图像识别获取的果实数据，联动并可视化至农事支援应用“AGRIST Farming Planner（AFP）”。 该公司以茨城县常总市的大规模示范农场为中心推进示范试验，完善了将收获机器人获取的着果状况数据与人类输入的日常栽培、收获、发货记录在单一应用中进行比对的基础。 未来将推进数据联动稳定性、检测精度提升以及在现场业务中普及的验证。 该公司是一家成立于2019年10月的初创企业，总部位于宫崎县新富町。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T19:55:00+09:00",
-      "headline": "TDK、ヒューマノイドロボット向けTMRセンサー増産に約1,000億円を投入",
-      "source": "BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/abe053d3-4bf1-4202-b384-8183fdb704e4",
+      "published_at": "2026-11-27T20:06:50+09:00",
+      "headline": "【アクチュエータ】日本精工、ロボット向けを開発。「RoboNext2026」で展示",
+      "source": "www.ctiweb.co.jp",
+      "url": "https://www.ctiweb.co.jp/2026/11/27/%E3%80%90%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A8%E3%83%BC%E3%82%BF%E3%80%91%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%E3%80%81%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%90%91%E3%81%91%E3%82%92%E9%96%8B/",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "日本精工（NSK）は、ヒューマノイドロボットなどのロボティクス領域向けロータリーアクチュエータおよびリニアアクチュエータについて、新たに小型・大型サイズを開発した。 また、素早い動作となめらかな動作を両立するQDD方式のロータリーアクチュエータ（QDDアクチュエータ）を新たに開発した。 これにより、ロボットメーカーの用途や要求特性に応じて幅広い選択肢を提案できるようになった。 これらの製品は2026年12月2日～4日に「RoboNext2026」に出展された後、順次サンプル提供を開始し、2027年度までの市場投入を目指す。 NSKは今回発表したアクチュエータを含め、2036年度にロボット事業で年間1000億円の売上高を目指す。",
+      "summary_zh": "日本精工（NSK）针对人形机器人等机器人领域的旋转致动器和直线致动器，新开发了小型和大型尺寸。 同时，新开发了兼具快速动作与平稳动作的QDD方式旋转致动器（QDD致动器）。 由此，该公司能够根据机器人制造商的用途和性能要求提供广泛的选择。 这些产品将在2026年12月2日至4日的“RoboNext2026”上展出，随后将依次开始提供样品，并力争在2027财年前投入市场。 包含此次发布的产品在内，NSK的目标是在2036财年实现机器人业务年销售额1000亿元。"
+    },
+    {
+      "date": "2026.11.27",
+      "published_at": "2026-11-27T16:51:59+09:00",
+      "headline": "日本精工がヒューマノイド向けアクチュエータを拡充 準ダイレクトドライブ方式(QDD)を新開発 ロボット事業で売上高1,000億円へ",
+      "source": "ロボスタ",
+      "url": "https://robotstart.info/article/2026/11/27/382679.html",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Japanese electronics manufacturer TDK is investing 6億3,500万ドル (approximately 1,000 billion yen) to double the production capacity of high-precision magnetic sensors by 2031, targeting growing demand in humanoid robots and AI data centers. Announced on the 27th, the expansion will be handled by a new plant in Niigata Prefecture scheduled for operation in 2029, driven by customer requests for secondary production sites alongside the existing Nagano factory. The investment focuses on Tunnel Magnetoresistance (TMR) sensors, which provide high precision with low power consumption. TDK holds about an 80% share of global TMR supply, largely driven by smartphone optical image stabilization. TDK sensor division head Takao Tsutsui noted that demand exceeds current capacity and that the company could expand investments further if growth accelerates. TMR sensors are critical for physical AI, with dozens used in humanoid robots for joint movement and obstacle avoidance, as well as in AI data centers for power regulation and liquid cooling system monitoring. Goldman Sachs predicts global humanoid shipments will reach about 6.5 million units annually by 2035, while competitors like Infineon have also entered the magnetic current sensor market. TDK traces its roots back to magnetic tape technology from the 1950s, establishing TMR technology in 2009.",
-      "summary_zh": "日本电子零部件制造商TDK宣布投资6億3,500万ドル（约合1,000亿日元），用于在2031年之前将高精度磁性传感器的产能提高一倍，以应对人形机器人和AI数据中心激增的需求。 该增产计划于27日公布，增产部分将由计划于2029年投入运营的新潟县新工厂承担，设立新厂的背景是客户希望在现有长野工厂之外寻找其他生产基地。 此次投资针对的是“隧道磁阻”（TMR）传感器，该产品具有高精度且低功耗的特点，TDK生产了全球约80%的TMR传感器供应量。 TDK传感器部门负责人筒井高男表示，目前的需求已经超过了现有产能，如果增长进一步加速，公司可以追加扩大投资。 TMR传感器是“具身AI”的关键部件，每个中高端人形机器人搭载数十个，用于关节位置和旋转的精密检测，并在AI数据中心用于调整电力流动及监控液冷系统状态。 高盛预测，到2035年全球人形机器人年出货量将达到约650万台。 尽管德国英飞凌等竞争对手进入了磁性电流传感器领域，但TDK凭借其市场份额和工程工艺知识表现出信心。 TDK的技术根基源于20世纪50年代的磁性材料技术，并在2009年确立了TMR传感器的核心技术。"
+      "summary": "On November 26, 2026, Japanese manufacturer NSK announced the expansion of its humanoid robot actuator lineup by adding small and large sizes to its existing medium 2025 models, alongside newly developed Quasi-Direct Drive (QDD) rotary actuators. The QDD actuators combine a low reduction ratio planetary gear mechanism with high responsiveness and back-drivability. NSK will exhibit the products at RoboNext2026 from December 2 to 4, 2026, begin sequential sample delivery, and target market introduction by the 2027 fiscal year. Furthermore, NSK aims to achieve 100 billion yen in annual robot business sales by the 2036 fiscal year, supported by recent collaborations with Delta Electronics and Atom, as well as a newly established robot business division.",
+      "summary_zh": "日本精工（NSK）于2026年11月26日宣布，对其面向人形机器人等的旋转驱动装置和直动驱动装置在2025年中型尺寸的基础上，新增开发了小型和大型尺寸，并新开发了QDD方式（准ダイレクトドライブ方式）旋转驱动装置。 QDD减速机构实现了高响应性与逆作动性。 NSK将于2026年12月2日至4日在インテックス大阪举行的“RoboNext2026”上展出该产品，随后依次提供样品，力争在2027年度实现市场投入。 NSK目标是在2036年度实现机器人业务年销售额1,000亿日元。"
+    },
+    {
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T19:01:07+09:00",
+      "headline": "In Ukraine, Fedorov wants a humanoid robot in combat within 6 months",
+      "source": "Meta-Defense",
+      "url": "https://meta-defense.fr/en/2026/11/28/robot-humanoide-ukraine-combat/",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "In September 2026, former Ukrainian Defence Minister Mykhailo Fedorov set a 6-month goal for his Robot Army initiative to achieve a confirmed battlefield result using a humanoid robot, aiming to pave the way for robotic military operations without infantry during 2027. Presented at the IT Arena conference in Lviv, the project connects Ukrainian units with startups and engineers using proven technologies. Ukraine already deploys unmanned ground vehicles extensively, recording 25,143 logistics and evacuation missions in August 2026. Additionally, technology accelerator Brave1 has announced a grant competition for military humanoid robots, while US-based Foundation Robotics has reportedly delivered two Phantom Mk1 robots to Ukrainian forces for testing under $24 million in US research contracts.",
+      "summary_zh": "2026年9月，乌克兰前国防部长米哈伊洛·费多罗夫为其“机器人军队”倡议设定了目标，即在6个月内利用人形机器人取得经确认的战场成果，为2027年由机器人完全替代步兵的军事行动铺平道路。 该项目在利沃夫的IT Arena会议上展示，旨在将乌克兰部队的需求与采用成熟技术的工程师和初创公司结合起来。 乌克兰部队此前已广泛运用无人地面车辆，2026年8月执行了25,143次后勤与疏散任务。 此外，技术加速器Brave1已宣布为军用人形机器人设立赠款竞赛，美国Foundation Robotics公司据报道已向乌克兰部队交付了两台Phantom Mk1机器人进行测试。"
     },
     {
       "date": "2026.11.28",
@@ -200,19 +211,8 @@
       "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Chinese technology company XPeng unveiled the latest generation of its general-purpose humanoid robot, Iron, at its AI Day 2026 event in Guangzhou, with mass production scheduled to begin in January 2027. XPeng Chairman and CEO He Xiaopeng stated that the industry must move beyond demonstrations to prove robots can create value in the real world through reliable products, high-quality data, and scalable manufacturing. The robot is powered by the Turing physical AI architecture, featuring 76 degrees of freedom, a dexterous hand with 21 degrees of freedom, over 1,500 tactile sensing points, 3D vision, and three proprietary Turing AI chips delivering 2,250 trillion operations per second. It includes five layers of safety protection, such as collision detection and torque limits. XPeng utilizes its automotive manufacturing infrastructure, establishing a 50,000 square meter Robot Data Factory covering over 250 scenarios and an automated humanoid production line designed to produce one Iron robot every 2.5 minutes at full capacity. Initially, Iron will begin training as a store assistant in XPeng retail stores in the first quarter of 2027 to welcome customers and provide product guidance, with potential future applications in reception, education, exhibition guidance, and industrial operations under a commercial model combining hardware sales, software subscriptions, and an open ecosystem.",
-      "summary_zh": "中国科技公司小鹏汽车在广州举行的AI Day 2026活动上发布了其通用人形机器人最新一代产品“Iron”，并计划于2027年1月开始大规模生产。 小鹏汽车董事长兼CEO何小鹏表示，人形机器人行业正到达必须超越展示阶段、证明机器人能够在真实世界创造价值的时刻，这需要可靠的产品、高质量的数据和可扩展的制造能力。 该机器人搭载图灵具身智能架构，具备76个自由度、拥有21个自由度的灵巧手、超过1500个触觉传感点、3D视觉，并由三颗专有的图灵AI芯片提供每秒2250万亿次的综合有效算力。 它还包含碰撞检测、扭矩限制和紧急停止等五层安全保护。 小鹏汽车利用其汽车制造经验，建立了一个占地5万平方米、涵盖250多个场景的机器人数据工厂，以及一条专用的自动化人形机器人生产线，在满负荷运转时设计为每2.5分钟生产一台Iron机器人。 最初，Iron计划于2027年第一季度开始在小鹏零售店培训担任店面助理，负责迎接客户和提供产品指引，未来潜在应用还包括接待、教育、展会引导和工业作业，商业模式结合了硬件销售、软件订阅和开放机器人生态系统。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T01:15:42+09:00",
-      "headline": "Xpeng unveils Iron humanoid robot, targets tens of thousands of sales in 2027",
-      "source": "Mezha.net",
-      "url": "https://mezha.net/eng/news/mezha-086abddc62fb5c1da515c843_xpeng_unveils_iron/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "Xpeng showcased the latest generation of its Iron humanoid robot during its AI day event, announcing plans to start mass production in January 2027 and target tens of thousands of sales that year. According to company executives including co-president Brian Gu, the robot could potentially perform household chores in one or two years and be deployed into home settings after initial use. Xpeng intends to train the general-purpose robot as a store assistant in its retail locations during the first quarter of 2027. Gu told Bloomberg that Iron could be sold to consumers in China for the average price range of Xpeng's electric vehicles, which generally cost from 119,800 yuan (around $18,000 / £14,000 / AU$27,000) to 309,800 yuan (around $46,500 / £35,000 / AU$70,000). Gu described 2027 as a critical year for scaling up and commercializing the business and noted to CNBC that achieving profitability for the robotics business is much easier than for the autos business. The unveiling generated mixed online reactions, including user discussions regarding its glowing design and broader questions around legal implications and the transition of humanoid robots from manufacturing tasks to home environments.",
-      "summary_zh": "小鹏汽车在其AI日活动中展示了最新一代Iron人形机器人，并宣布计划于1月开始量产，目标是在2027年实现“数万台”的销售量。 公司联席总裁布赖恩·顾（Brian Gu，音译）等高管表示，该机器人在一两年内可能从事家务劳动，并在初期应用后部署到家庭环境中。 小鹏计划在2027年第一季度将这款通用机器人培训为零售门店的店面助理。 顾在接受彭博社采访时表示，Iron在中国的售价可能与小鹏电动汽车的平均价格相当，这些汽车通常售价在119,800元（约合$18,000 / £14,000 / AU$27,000）至309,800元（约合$46,500 / £35,000 / AU$70,000）之间。 顾将2027年描述为业务规模化和商业化的关键一年，并向CNBC表示，机器人业务比汽车业务更容易实现盈利。 此次发布在网络上引发了不同的反应，包括用户对其发光设计的讨论，以及关于人形机器人从制造任务过渡到家庭环境所带来的法律问题和更广泛的质疑。"
+      "summary": "At its AI Day 2026 event in Guangzhou, Chinese technology company XPeng unveiled the latest generation of its general-purpose humanoid robot, Iron, with mass production scheduled to begin in January 2027. Chairman and CEO He Xiaopeng outlined the company's strategy. The robot features the Turing physical AI architecture, 76 degrees of freedom including a 21-DOF dexterous hand, over 1,500 tactile sensing points, 3D vision, 360-degree perception, and three proprietary Turing AI chips delivering 2,250 trillion operations per second. XPeng utilizes a 50,000 sq m Robot Data Factory and an automated production line designed to produce one robot every 2.5 minutes. Iron is initially scheduled to begin training as a retail store assistant in the first quarter of 2027.",
+      "summary_zh": "中国科技公司小鹏在广州举行的AI Day 2026活动上发布了最新一代通用人形机器人Iron，并计划于2027年1月开始大规模生产。 董事长兼CEO何小鹏阐述了相关战略。 该机器人采用图灵物理AI架构，拥有76个自由度（包含含21个自由度的灵巧手）、1,500多个触觉传感点、3D视觉、360度环境感知能力，并配备三颗自主图灵AI芯片，提供每秒2,250万亿次的有效算力。 小鹏汽车建设了面积达50,000平方米的机器人数据工厂，其自动化产线在满负荷运转下每2.5分钟可生产一台Iron人形机器人。 Iron计划于2027年第一季度开始在零售店进行店员培训。"
     },
     {
       "date": "2026.11.26",
@@ -222,19 +222,19 @@
       "url": "https://shattered.io/figure-ai-figure-03-apple-demo-41-seconds-musk-nov-26/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Figure AI founder and CEO Brett Adcock posted a 41-second video on November 23 showing a Figure 03 robot running the Helix AI system, picking up an apple, reacting when the table beneath it was moved, finding the apple at its new position, and returning it to the table. The demonstration was described by Adcock as zero-shot and fully autonomous, acting as a direct reply to Elon Musk's public criticisms that most humanoid robot demonstrations are staged and rely on pre-programmed movements. Musk previously used an apple-and-table scenario to define what a real test of robot autonomy should involve, arguing that shifting the table tests whether a robot can locate an apple after its position changes through perception rather than memory. Musk also stated that Tesla was making progress on Optimus and expected an authentic demonstration without staging within a month or two. The video prompted varied interpretations among observers, with supporters viewing it as a clear rebuttal to staging criticisms and skeptics noting it represents an edited take from a company showcasing its best run.",
-      "summary_zh": "Figure AI创始人兼CEO布雷特·阿德科克（Brett Adcock）于11月23日发布了一段41秒的视频，展示了运行Helix AI系统的Figure 03机器人拿起一个苹果，在底下的桌子被移开时做出反应，并在新位置找到苹果后将其放回桌子上。 阿德科克将此次演示描述为“零样本且完全自主”，以此直接回应埃隆·马斯克关于大多数人形机器人演示均属摆拍并依赖预编程运动的公开批评。 马斯克此前曾用苹果和桌子的场景来定义真正的机器人自主测试，认为移动桌子可以测试机器人在位置改变后是通过感知而非记忆来定位苹果。 马斯克还表示，特斯拉在Optimus上取得了进展，并预计在一两个月内进行没有摆拍的真实演示。 这段视频在观察者中引发了不同的解读，支持者认为这是对摆拍批评的清晰反驳，而怀疑论者则指出这代表了一家展示其最佳运行状态的公司所发布的一个经过剪辑的镜头。"
+      "summary": "On November 23, Figure AI founder and CEO Brett Adcock posted a 41-second video on social media featuring a Figure 03 robot running Helix software. The demonstration shows the humanoid robot picking up an apple from a table, walking to the apple after a person moves the table, and returning it to the table. Adcock described the performance as zero-shot and fully autonomous, which followed criticism from Tesla's Elon Musk regarding staged humanoid robot demonstrations and the use of pre-programmed movements. Notebookcheck and other outlets reported on the demonstration, noting that the video highlights perception, path planning, and whole-body coordination.",
+      "summary_zh": "Figure AI创始人兼CEO布雷特·阿德科克于11月23日在社交媒体上发布了一段41秒的视频，展示了搭载Helix软件的Figure 03机器人。 演示显示该人形机器人从桌上拿起一个苹果，在有人移动桌子后走到苹果的新位置将其捡起，并将其放回桌上。 阿德科克将该演示描述为零样本且完全自主，此举回应了特斯拉埃隆·马斯克此前对人形机器人演示涉嫌摆拍及依赖预编程动作的批评。 Notebookcheck等媒体对该演示进行了报道，指出该视频突出了感知、路径规划以及全身协调能力。"
     },
     {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T03:00:03+09:00",
-      "headline": "Markets & Stocks - Agility Robotics, Inc. - Ordinary Shares (Nasdaq:AGLT) Stock Quote",
-      "source": "FinancialContent",
-      "url": "https://markets.financialcontent.com/wral/quote?Symbol=537%3A20053592",
+      "date": "2026.11.27",
+      "published_at": "2026-11-27T12:31:00+09:00",
+      "headline": "AgiBot demonstrates advances in humanoid robot coordination and swarm intelligence",
+      "source": "Mid-Day",
+      "url": "https://www.mid-day.com/news/world-news/article/chinas-agibot-showcases-coordinated-dance-by-multiple-humanoid-robots-23661538",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Agility Robotics, Inc. ordinary shares trade on the Nasdaq Stock Market under the ticker symbol AGLT. As of the market session ending November 27, 2026, at 01:00 PM ET, the current stock price was 6.650. The company's stock has recorded a 52-week low of 5.14 and a 52-week high of 12.15, placing the latest price 45.3% below its 52-week high. Over a 1-week period, the stock traded within a low of 5.14 and a high of 7.59, sitting 12.4% below its 1-week high. In terms of volume and liquidity, the daily trading volume reached 2,736,475 shares, which is 0.83 times its 3-month average of 3.3 million shares. Over the past 12 months, the stock performance stood at -42.2%, compared to market benchmarks such as the Dow Jones Industrial Average (DIA) at +6.4%, the S&P 500 (SPY) at +6.6%, the Nasdaq 100 (QQQ) at +5.1%, and the Russell 2000 (IWM) at +10.1%.",
-      "summary_zh": "Agility Robotics, Inc. 的普通股在纳斯达克股票市场交易，股票代码为AGLT。 截至2026年11月27日下午01:00（美国东部时间）的市场交易时段，当前股价为6.650。 该公司的股票记录了5.14的52周最低价和12.15的52周最高价，最新价格比其52周最高价低45.3%。 在为期1周的区间内，该股票的交易价格在5.14的低点和7.59的高点之间波动，较1周高点低12.4%。 在成交量和流动性方面，当日成交量达到2,736,475股，为其3个月平均成交量330万股的0.83倍。 在过去12个月中，该股票的表现为-42.2%，相比之下，道琼斯工业平均指数（DIA）为+6.4%，标普500指数（SPY）为+6.6%，纳斯达克100指数（QQQ）为+5.1%，罗素2000指数（IWM）为+10.1%。"
+      "summary": "Chinese robotics company AgiBot demonstrated a coordinated dance performance featuring multiple X2 humanoid robots. The display highlighted advancements in robotic fleet control, environmental perception, and swarm intelligence. Unlike conventional systems using rigid pre-programmed sequences, the machines dynamically shifted formations, utilized environmental sensing to avoid obstacles, and autonomously returned to designated positions without manual intervention.",
+      "summary_zh": "中国机器人公司智元机器人（AgiBot）展示了多台X2人形机器人协同进行的舞蹈表演。 此次展示突出了机器人在车队控制、环境感知和群体智能方面的进展。 与依赖僵硬预编程序列的传统展示不同，这些机器动态变换了队形，利用环境感知避开障碍物，并在无需人工干预的情况下自主返回指定位置。"
     }
   ]
 }
