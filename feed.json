@@ -1,36 +1,31 @@
 {
   "kind": "robot",
-  "updated_at": "2026-11-29T12:41:22.225593+09:00",
+  "updated_at": "2026-11-30T04:12:40.531170+09:00",
   "status": {
-    "state": "partial",
-    "checked_at": "2026-11-29T12:41:22.225593+09:00",
-    "latest_article_at": "2026-11-29T12:36:35+09:00",
-    "articles": 19,
+    "state": "ok",
+    "checked_at": "2026-11-30T04:12:40.531170+09:00",
+    "latest_article_at": "2026-11-30T03:50:00+09:00",
+    "articles": 20,
     "sections": {
-      "美国 / United States": 4,
+      "美国 / United States": 5,
       "中国 / China": 5,
       "日本 / Japan": 5,
       "Humanoid Robotics": 5
     },
-    "shortfalls": {
-      "美国 / United States": {
-        "target": 5,
-        "actual": 4
-      }
-    },
+    "shortfalls": {},
     "translations_missing": 0
   },
   "articles": [
     {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T12:36:35+09:00",
-      "headline": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T01:15:00+09:00",
+      "headline": "Samsung enters humanoid robot race against Tesla and Boston Dynamics",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/videos/tbs-english/samsung-enters-humanoid-robot-race-against-tesla-and-boston-dynamics-1617981",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "South Korean firm Samsung plans to showcase a humanoid robot prototype at the Consumer Electronics Show in Las Vegas, entering a market that includes Tesla, Unitree, and Boston Dynamics. The planned debut follows the July creation of Samsung's Robotics eXperience unit, which is overseen by co-CEO TM Roh and manages robotics research, long-term strategy, and commercialization. A demonstration at Samsung's Seoul research hub, attended by Roh, focused on full-body control and object manipulation using arms and hands. Samsung's long-term goals include consumer robots for household chores and assisting older people, transforming factories into AI-driven plants by 2030, and introducing humanoid robots into manufacturing at a new production line in Gumi, South Korea. Samsung also holds a stake in Rainbow Robotics, becoming its largest shareholder in 2024.",
-      "summary_zh": "韩国三星公司计划在拉斯维加斯举行的消费电子展上展示一款人形机器人原型，从而进入一个包含特斯拉、宇树科技和波士顿动力等对手在内的日益拥挤的市场。 此次计划中的首秀是在三星于7月成立机器人eXperience（RX）部门之后进行的，该部门直接向联席首席执行官卢泰文汇报，负责机器人研发、长期战略和商业化。 卢泰文出席了三星首尔机器人研究中心的一次演示，重点关注全身控制以及机器人使用手臂和手部抓取和操纵对象的能力。 三星的长期目标包括推出能够做家务和协助老人的消费级机器人，在2030年将工厂转型为由人工智能驱动的工厂，并在韩国龟尾的新生产线上将人形机器人引入制造流程。 三星还在2024年成为韩国机器人公司Rainbow Robotics的最大股东。"
+      "summary": "Samsung Electronics is entering the global humanoid robot market with its first humanoid robot prototype and plans to showcase the robot at CES 2027 in Las Vegas, targeting AI-powered factories by 2030. The company's robotics ambitions are driven by its Robotics eXperience (RX) unit, led by co-CEO TM Roh, and supported by an investment in Rainbow Robotics. Samsung is also planning a dedicated humanoid robot production line in Gumi, South Korea. The company is positioning itself against competitors such as Tesla, Boston Dynamics, and Unitree across industrial automation, household assistance, and eldercare.",
+      "summary_zh": "三星电子正凭借其首个人形机器人原型进军全球人形机器人市场，计划在拉斯维加斯举行的2027年CES上展示该机器人，并将目标锁定在2030年实现AI驱动的工厂。 该公司的机器人雄心由联席CEO卢泰文（TM Roh）领导的机器人体验（RX）部门推动，并得到了对彩虹机器人的投资支持。 三星还计划在韩国龟尾市建立一条专门的人形机器人生产线。 该公司在工业自动化、家庭协助和老年护理等领域将自己定位为特斯拉、波士顿动力和宇树科技等竞争对手的对标者。"
     },
     {
       "date": "2026.11.28",
@@ -40,41 +35,52 @@
       "url": "https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-assets-to-build-optimus-robots/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "On November 23, 2026, Germany’s Federal Cartel Office listed a filing titled “Tesla / EMAG-Gruppe (Vermögenserwerb)”, showing Tesla seeking to acquire assets from EMAG, a private German machine maker in Salach that builds gear-cutting and grinding machines. The filing surfaced on November 27, coinciding with Tesla closing up 5.22% at $400.00 and reaching a market cap of about $1.58 trillion. The deal covers precision metal parts and laser processing machinery, with a regulatory review deadline around December 23. EMAG produces gear-cutting machinery critical for manufacturing rotary actuators required by humanoid robots. Reports indicate Tesla formed Tesla Machining Technologies Management SE at EMAG’s headquarters, and potential asset transfers involve around 220 workers, though financial terms and prices were not disclosed by either company.",
-      "summary_zh": "2026年11月23日，德国联邦卡特尔局列出一份题为“Tesla / EMAG-Gruppe (Vermögenserwerb)”的文件，显示特斯拉寻求收购德国萨拉赫私营机械制造商EMAG的资产，该公司主要制造齿轮切削和磨削机械。 该文件于11月27日曝光，当日特斯拉收盘上涨5.22%至$400.00，市值达到约$$1.58 trillion。 该交易涵盖精密金属零件和激光加工机械，监管审查截止日期在12月23日左右。 EMAG生产对制造人形机器人所需旋转执行器至关重要的齿轮切削机械。 报道显示，特斯拉在EMAG总部成立了Tesla Machining Technologies Management SE，潜在的资产转让涉及约220名员工，但双方均未披露财务条款和价格。"
+      "summary": "Germany's Federal Cartel Office listed a filing on November 23, 2026, regarding Tesla seeking to acquire assets from EMAG, a private German group based in Salach that builds gear-cutting and grinding machines. Reports tie the asset purchase to Tesla's Optimus humanoid robot. EMAG's robotics page notes that humanoid robots require at least 14 rotary actuators, involving demanding gear-cutting tasks for flexsplines and planetary gear wheels. Tesla has stated targets of producing 1 million robots per year in Fremont and 10 million robots per year in Texas. Financial reports from Handelsblatt indicate EMAG reported 496 million euros in 2024 revenue with a loss of 42 million euros, alongside planned job cuts in Germany. Neither Tesla nor EMAG has disclosed financial terms or commented on the filing.",
+      "summary_zh": "德国联邦卡特尔局于2026年11月23日公示了一项关于特斯拉寻求收购EMAG资产的备案。 EMAG是一家总部位于萨拉赫的德国私人集团，制造齿轮切割和磨削机械。 报道将此次资产收购与特斯拉的Optimus人形机器人联系起来。 EMAG的机器人网页指出，人形机器人至少需要14个旋转执行器，涉及柔轮和行星齿轮等要求极高的齿轮切削任务。 特斯拉已设定在弗里蒙特每年生产100万台机器人、在德克萨斯州每年生产1000万台机器人的目标。 Handelsblatt的财务报告显示，EMAG 2024年营收为4.96亿欧元，亏损4200万欧元，并计划在德国裁员。 特斯拉和EMAG均未透露财务条款或对该备案发表评论。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T22:39:26+09:00",
-      "headline": "Elon Musk Struggles To Get Chips As Tesla’s First AI5 Chips Will Reportedly Go To Optimus Humanoid Robots, With Scarce TSMC Capacity Allocated To Microsoft And Google",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/",
+      "published_at": "2026-11-27T17:00:00+09:00",
+      "headline": "CLOBOT Unveils Boston Dynamics Spot Live Demo Room in South Korea, Expands Industrial Robotics Business",
+      "source": "로봇신문",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49803",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Tesla's next-generation AI5 chip is reportedly unlikely to enter mass shipping in 2027, with the first batch expected to be allocated to Optimus humanoid robots. Due to higher profitability and stable order visibility, Tesla's design partner Global Unichip Corporation is allocating limited TSMC manufacturing capacity to cloud service provider chips from Microsoft and Google instead. Additionally, Tesla previously cut the memory used by the chip to 96GB from 144GB amid global memory shortages and surging prices, and the AI5 quota remains insufficient to meet the demand of Tesla's electric vehicles.",
-      "summary_zh": "特斯拉的下一代人工智能计算芯片AI5据报道预计不会在2027年实现大规模出货，首批芯片预计将用于Optimus人形机器人。 由于盈利能力更高且订单可见度稳定，特斯拉的设计合作伙伴创意电子正将从台积电获得有限的制造产能分配给微软和谷歌的云服务商芯片。 此外，在全球内存市场持续短缺和价格飙升的背景下，特斯拉此前已将该芯片使用的内存从144GB削减至96GB，且AI5的配额仍不足以满足特斯拉电动汽车的需求。"
+      "summary": "South Korean robotics service provider CLOBOT unveiled its new Spot Live Demo Room at its headquarters in Seongnam on November 25. Led by CEO Chang-gu Kim and Field Robotics Division Director Jin-seok Choi, the company presented its strategy using Boston Dynamics' Spot quadruped robot. The facility replicates real-world industrial settings like manufacturing plants and power generation facilities. During a seven-minute demonstration, Spot executed nine autonomous tasks from a docking station, including rough terrain navigation, crosswalk checks, visual alarm and exit sign inspections, thermal imaging, stair climbing, compressed air leak detection, analog gauge reading, and abnormal motor vibration detection. Data is managed via Orbit software. CLOBOT installed four surveillance cameras for remote sales demonstrations and expects to sell 30 Spot robots in 2026 across industrial inspection, security patrol, and public safety markets.",
+      "summary_zh": "韩国机器人服务提供商CLOBOT于11月25日在其位于韩国京畿道城南市的总部向韩国媒体揭幕了全新的“Spot Live Demo Room”，展示基于波士顿动力四足机器人Spot的工业巡检与安防机器人业务。 公司首席执行官金昌具与现场机器人部门负责人崔镇锡出席并介绍了机器人业务战略与部署案例。 该展示间占地并模拟真实工业环境，Spot在约七分钟内自主完成九项任务，包括崎岖地形导航、人行横道避障、视觉报警与安全出口标志检查、热成像检测、楼梯导航、压缩空气泄漏检测、模拟仪表读取以及电机异常振动检测。 数据由Orbit软件管理。 展厅内装有四台监控摄像头以支持远程演示，CLOBOT期望在2026年售出30台Spot机器人，瞄准工业巡检、安全巡逻及公共安全市场。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T02:15:00+09:00",
-      "headline": "Micropolis AI Robotics Gets NYSE American Extension to File Delayed 2025 Form 20-F",
-      "source": "Minichart",
-      "url": "https://www.minichart.com.sg/2026/11/26/mc-hkex-1a21c5ed2b62adb52b8f0d44c69ed09b-micropolis-ai-robotics-gets-nyse-american-extension-to-file-delayed-2025-form-20-f/",
+      "published_at": "2026-11-27T05:18:15+09:00",
+      "headline": "UPDATE: YYForce (NASDAQ: YFOR) Launches Trained Humanoid Robot for Hotel Concierge Service Using NVIDIA Jetson and Isaac Sim",
+      "source": "www.aap.com.au",
+      "url": "https://www.aap.com.au/aapreleases/globenewswire9885544/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Micropolis AI Robotics disclosed in a Form 6-K that NYSE Regulation accepted its request for an extension to regain compliance with NYSE American continued listing standards. The non-compliance stemmed from the company's failure to timely file its annual report on Form 20-F for the fiscal year ended December 31, 2025, by the May 15, 2026 due date. The company was granted a plan period through December 13, 2026 to file the delayed report, with the maximum 12-month cure period extending through May 15, 2027. Micropolis remains out of compliance with Sections 134 and 1101 of the NYSE American Company Guide, and its ordinary shares continue to be listed and traded during the plan period while it works with auditors and advisors to complete the filing.",
-      "summary_zh": "Micropolis AI Robotics在向美国证券交易委员会提交的Form 6-K文件中披露，纽约证券交易所监管部门已接受该公司关于延长宽限期以重新符合纽约证券交易所美国分部持续上市标准的请求。 此次不合规源于该公司未能按2026年5月15日的截止日期及时提交截至2025年12月31日财年的Form 20-F年度报告。 交易所授予该公司至2026年12月13日的计划期以提交延迟的报告，最长12个月的整改期延至2027年5月15日。 该公司目前仍不符合纽约证券交易所美国分部公司指南的第134条和第1101条规定，在其与审计师和顾问合作完成备案期间，其普通股在计划期内将继续上市交易。"
+      "summary": "YYForce Inc. announced on November 26, 2026, the launch of a proprietary-trained humanoid robot built for live hospitality concierge operations, utilizing NVIDIA Jetson edge AI computing and NVIDIA Isaac Sim simulation workflows. The first humanoid concierge will be deployed in Singapore later this year. Integrated into YYForce's Workforce OS architecture, the humanoid combines conversational intelligence with local knowledge to handle hotel and dining concierge tasks, Singapore-wide travel guidance, and interactive storytelling. Developed and validated using NVIDIA Isaac Sim and Jetson, the robot aims to address frontline staffing challenges in hospitality. Chairman and CEO Mike Fu stated that the deployment shows humanoid robotics can deliver warmth, accuracy, and operational value. The rollout builds upon YYForce's robotics training initiatives in Singapore and Malaysia.",
+      "summary_zh": "YYForce于2026年11月26日宣布推出专为酒店礼宾服务打造的自研训练人形机器人，采用NVIDIA Jetson边缘AI计算和NVIDIA Isaac Sim仿真工作流。 首款人形礼宾机器人将于今年晚些时候在新加坡部署。 该机器人集成在YYForce的Workforce OS架构中，结合了对话智能与物业及本地知识，提供全方位酒店与餐饮礼宾服务、新加坡全境旅游指引以及互动式讲故事体验。 通过NVIDIA Isaac Sim进行物理AI模拟与合成训练，并配合NVIDIA Jetson实现低延迟板载边缘AI推理，该机器人旨在解决前线人员配备挑战。 公司董事长兼首席执行官Mike Fu表示，此次部署将展示人形机器人能够在酒店前台提供真正的温暖、准确性与运营价值。 此次部署建立在YYForce在新加坡和马来西亚的机器人培训与数据收集举措基础之上。"
     },
     {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T11:36:06+09:00",
-      "headline": "宇树机器人杀进美国达人秀总决赛 中国团队首秀惊艳",
-      "source": "中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261129/49916305.html",
+      "date": "2026.11.28",
+      "published_at": "2026-11-28T01:27:15+09:00",
+      "headline": "Nvidia Expects Physical AI Revenue To Top $25 Billion In Fiscal 2027",
+      "source": "Dataconomy",
+      "url": "https://dataconomy.com/2026/11/27/nvidia-expects-physical-ai-revenue-to-top-25-billion-in/",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Nvidia expects revenue from physical AI to exceed $25 billion in fiscal 2027, according to its November 17 third-quarter earnings call. The fiscal year ends in late January 2027. Physical AI includes robotics, autonomous vehicles, and industrial systems. Revenue nearly tripled year over year, up from an annual rate of roughly $10 billion earlier in 2026. Interim CEO and CFO Colette Kress led the call, noting physical AI may become a standalone reported segment. Nvidia reported quarterly revenue of $115.8 billion, up 103% from a year earlier, with Data Center revenue at $107.6 billion and Edge Computing at $8.2 billion. Nvidia raised its fiscal 2028 revenue-growth target to about 75% year over year. Nvidia's physical AI products include the Isaac robotics platform and Jetson and Thor hardware. Jensen Huang was reinstated as CEO earlier in November.",
+      "summary_zh": "英伟达在11月17日的第三季度财报电话会议上表示，预计在2027财年物理AI营收将超过$25 billion。 该财年将于2027年1月下旬结束。 物理AI涵盖机器人、自动驾驶汽车和工业系统。 在该季度中，英伟达的物理AI营收较去年同期近乎三倍增长，而2026年早些时候的年化运行速率约为$10 billion。 当时的临时首席执行官兼首席财务官Colette Kress主持了电话会议，并指出物理AI未来可能作为独立业务部门进行披露。 英伟达公布的季度营收为$115.8 billion，较去年同期增长103%，其中数据中心营收为$107.6 billion，边缘计算营收为$8.2 billion。 英伟达将2028财年营收增长目标从先前的70%上调至同比增长约75%。 其物理AI产品包括Isaac机器人平台以及Jetson和Thor硬件。 Jensen Huang已于11月早些时候复任首席执行官。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T03:37:00+09:00",
+      "headline": "优必选发布工业人形机器人Walker S3：融合VLA大模型与纯视觉空间智能方案",
+      "source": "Sohu",
+      "url": "https://m.sohu.com/a/1108082721_447547?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "In the 21st season of America's Got Talent, Unitree Robotics teamed up with Chengdu Homies Dance Troupe and dancer Wu Yufei to reach the grand finals, marking the first time a Chinese team and a humanoid robot made it to that stage. The robots showcased high-difficulty routines, including traditional water sleeve dances, squats, rolls, and front flips, while introducing autonomous positioning systems for stage movement and formation changes. Although the team did not win the championship, Unitree went public on the Sci-Tech Innovation Board on August 19 with an issuance price of 150.80 yuan per share and total fundraising of nearly 6.1 billion yuan, and later released the UnifoLM-X2-1.0 world action large model in September to achieve autonomous robot combat.",
-      "summary_zh": "在第21季《美国达人秀》中，宇树科技携手成都厚米丝舞团和舞者吴宇飞晋级总决赛，成为该节目开播以来首支晋级总决赛的中国团队，这也是人形机器人首次亮相该舞台。 机器人展示了传统水袖舞、跪地、翻滚和前空翻等高难度动作，并引入了自主定位系统用于舞台走位和队形变换。 尽管未能夺冠，但宇树科技已于8月19日登陆科创板，发行价为150.80元/股，募资总额近61亿元，并于9月7日发布了UnifoLM-X2-1.0世界动作大模型以实现机器人全自主搏击。"
+      "summary": "Ubtech released its next-generation industrial humanoid robot, Walker S3, on November 29. The robot integrates a VLA large model, the Thinker-RSI self-evolution mechanism, and the Co-Agent swarm brain network 3.0, alongside the world's first industrial humanoid pure vision spatial intelligence solution. This setup handles perception, decision-making, and execution, allowing the robot to translate visual information and language instructions into actions, iteratively improve during tasks, and manage multi-machine collaboration without extra sensors. Walker S3 features an anthropomorphic hip joint structure designed for motion flexibility and operational rigidity, along with a modular and localized engineering design. Ubtech did not disclose specific mass-production timelines, pricing, or customer deployment plans for Walker S3.",
+      "summary_zh": "优必选于11月29日发布全新一代工业人形机器人Walker S3，宣称其实现了智能、感知与本体工程能力的全面进化。 该产品融合了VLA大模型、Thinker-RSI自进化机制与Co-Agent群脑网络3.0，并搭载了全球首个工业人形机器人纯视觉空间智能方案。 这套系统覆盖感知、决策到执行全链路，VLA大模型负责将视觉与语言转化为动作，自进化机制支撑持续迭代，群脑网络支撑多机协同，纯视觉方案则不依赖额外传感器即可完成空间理解与定位。 本体采用更拟人的髋关节结构设计以兼顾运动灵活与作业刚性，并采用高度模块化国产化工程设计。 优必选此次未披露Walker S3的具体量产时间、售价及客户部署计划。"
     },
     {
       "date": "2026.11.28",
@@ -84,41 +90,41 @@
       "url": "https://k.sina.com.cn/article_1826017320_6cd6d02804001zxk5.html?from=tech",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "During the 2026 Guangzhou Auto Show, Xpeng Chairman and CEO He Xiaopeng stated that the Xpeng IRON humanoid robot will enter the European market one quarter after its delivery in the Chinese market. He noted that between 500 and 1000 overseas partners have inquired about selling the robot in Europe. He emphasized that the development of IRON, including aspects of safety and data privacy, was conducted concurrently for China, Europe, and multiple other countries and regions.",
-      "summary_zh": "在2026广州车展期间，小鹏集团董事长兼CEO何小鹏表示，小鹏IRON人形机器人在中国市场交付后一个季度，就会进入欧洲市场。 他指出，有500至1000名海外合作伙伴询问何时能在欧洲销售该机器人。 他强调，IRON在研发、安全以及数据隐私等方面的开发，都是同时针对中国和欧洲等多个国家及区域进行的。"
+      "summary": "During the 2026 Guangzhou Auto Show on November 27, Xpeng Group Chairman and CEO He Xiaopeng toured the exhibition alongside the company's IRON humanoid robot. In media statements reported by Sina Tech regarding overseas market entry, He Xiaopeng stated that IRON will enter Europe one quarter after its delivery in the Chinese market. He noted that 500 to 1,500 overseas partners have inquired about sales in Europe, but the company prioritizes Chinese market delivery first. He emphasized that the development of IRON, including research, safety, and data privacy, was conducted concurrently with consideration for China, Europe, and multiple other countries and regions.",
+      "summary_zh": "在11月27日举行的2026广州车展期间，小鹏集团董事长兼CEO何小鹏与小鹏机器人IRON共同巡展。 据新浪科技报道，在谈及海外市场进入时间时，何小鹏表示，在中国市场交付后一个季度，IRON就会进入欧洲市场。 他提到有500-1000名海外合作伙伴在询问何时赴欧洲销售，但公司决定先在中国市场交付，过一个季度再往海外出口。 何小鹏强调，IRON在研发、安全、数据隐私等方面的开发均同时考虑了中国和欧洲等多个国家及区域。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T16:15:37+09:00",
-      "headline": "地平线入选大摩中国人形机器人产业链名单，一周内连发两项基础模型_公司新闻",
+      "published_at": "2026-11-27T13:25:12+09:00",
+      "headline": "2027年中国家庭清洁机器人十大洞察——跳出参数内卷，驶向全场景智能",
+      "source": "IDC | Trusted Tech Intelligence",
+      "url": "https://www.idc.com/resource-center/blog/2027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%AE%B6%E5%BA%AD%E6%B8%85%E6%B4%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%8D%81%E5%A4%A7%E6%B4%9E%E5%AF%9F-%E8%B7%B3%E5%87%BA%E5%8F%82%E6%95%B0%E5%86%85/",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "IDC predicts that the global home cleaning robot market will ship 39,660,000 units in 2026, an increase of 16.2% year-over-year. The Chinese market is expected to reach 7,390,000 units in 2027, growing 2.8% year-over-year, with robotic window cleaners leading growth rates and robotic vacuums remaining flat. In 2027, over 18% of robotic vacuums in China will feature complex environmental understanding and autonomous task planning. Meanwhile, 84% of global robotic vacuum shipments will be overseas, where multi-story cleaning breakthroughs address multi-level homes. IDC also notes that robotic pool cleaners will integrate water quality management, reaching over 4,000,000 global units, and window cleaning robots will ship 4,050,000 units globally following new standard implementations. Commercial cleaning robots in China are projected to approach 50,000 units by 2027 with a 36.7% compound annual growth rate.",
+      "summary_zh": "IDC预计2026年全球家庭清洁机器人市场出货3966万台，同比增长16.2%。 2027年中国家庭清洁机器人出货预计达739万台，同比增长2.8%，其中扫地机器人市场预计出货550万台。 IDC预计2027年中国市场18%以上的扫地机器人产品将具备复杂家庭环境理解与自主任务规划能力，海外市场将占全球家用扫地机器人市场出货的84%。 泳池机器人整体家用出货预计超400万台，全球家用擦窗机器人出货预计达405万台，同比增长8.8%。 中国商用清洁机器人出货预计接近5万台，未来五年复合增长率达36.7%。 激光雷达加视觉融合导航机型出货占比预计超60%。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T19:56:03+09:00",
+      "headline": "优必选发布全新一代人形机器人Walker S3_财经报道_财经",
       "source": "证券之星",
-      "url": "http://stock.stockstar.com/IG2026112700021774.shtml",
+      "url": "https://wap.stockstar.com/detail/IG2026112900008206",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "Morgan Stanley updated its China humanoid robotics value chain list, including 48 companies categorized into Brain, Body and components, and Integrators, with Horizon Robotics placed in the Brain tier alongside Baidu and iFlytek. Horizon recently released two foundation models: the LoFT native video geometry foundation model for spatial perception on November 18, and the HoloBrain-0.5 embodied operation base model using joint-centric 3D representations on November 24. Horizon is developing Riemann, its fourth-generation BPU architecture for general robot computing, while its Journey series chips have achieved cumulative shipments exceeding 15 million sets in smart driving.",
-      "summary_zh": "摩根士丹利更新了中国人形机器人产业链名单，共纳入48家企业，划分为大脑、本体及零部件、系统集成商三个层级，地平线机器人与百度、科大讯飞一同入选大脑层级。 地平线近期连续发布两项基础模型：11月18日发布了聚焦空间感知的原生视频几何基础模型LoFT，11月24日发布了使用以关节为中心的三维具身表示的具身操作基座模型HoloBrain-0.5。 地平线正面向通用机器人计算需求研发第四代BPU架构黎曼，其征程系列芯片在智能驾驶领域的累计出货量已突破1500万套。"
+      "summary": "Ubtech released its new generation humanoid robot, Walker S3, on November 29. The robot features a pure visual spatial intelligence solution, an edge chip computing power of 2070 TOPS, and a 50% improvement in task adaptation efficiency. Standing 1.74 meters tall and weighing 59.3 kilograms, Walker S3 has 51 degrees of freedom, operates continuously for up to 8 hours with uninterrupted battery swapping, and achieves over 93% localization rate for key components with a 40% reduction in assembly complexity.",
+      "summary_zh": "优必选于11月29日发布全新一代人形机器人Walker S3。 该产品搭载纯视觉空间智能方案，端侧芯片算力达到2070 TOPS，面对全新作业任务的适配效率提升50%以上。 Walker S3身高1.74米，整机重量59.3公斤，拥有51个自由度，单次作业最长可达8小时，支持不断电换电。 关键零部件全链条国产化率超93%，总装复杂度降低40%。"
     },
     {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T15:37:40+09:00",
-      "headline": "美国以安全为由禁止进口中国的人形机器人",
-      "source": "朝鮮日報中文版",
-      "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1003&nNewsNumb=20260765146&nidx=65147",
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T19:09:14+09:00",
+      "headline": "优必选发布新一代人形机器人：可自主拆解和分配任务，支持作业技能自进化",
+      "source": "ThePaper.cn",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34587961",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "当地时间28日，美国联邦通信委员会宣布限制外国产人形机器人和四足行走机器人的新机型在美国销售，理由是其收集的敏感数据可能被用于监视美国人或工业设施，且控制系统遭黑客攻击时存在令工厂和军事设施功能瘫痪的风险。 市场有观点认为这是以技术安全为借口重组供应链的战略布局。 此外，美国还将连接太阳能和电池的数据中心的外国产电力逆变器纳入监管。 此前，美国已对5G设备、TikTok和无人机等中国尖端产业实施了精准监管。",
-      "summary_zh": "当地时间28日，美国联邦通信委员会宣布限制外国产人形机器人和四足行走机器人的新机型在美国销售，理由是其收集的敏感数据可能被用于监视美国人或工业设施，且控制系统遭黑客攻击时存在令工厂和军事设施功能瘫痪的风险。 市场有观点认为这是以技术安全为借口重组供应链的战略布局。 此外，美国还将连接太阳能和电池的数据中心的外国产电力逆变器纳入监管。 此前，美国已对5G设备、TikTok和无人机等中国尖端产业实施了精准监管。"
-    },
-    {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T17:00:00+09:00",
-      "headline": "扎克伯格牌机器人，中国造- 产业链",
-      "source": "光通信Pro",
-      "url": "https://www.c114.net.cn/industry/140557.html",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "Meta正推进人形机器人研发，并与中国机器人企业傅利叶合作，仅用三个月便完成了一台名为Max的原型机，目前已启动第二代产品研发。 Max身高约1.5米，重约48公斤，搭载英伟达Jetson Thor芯片，具备运动和人机交互能力。 Meta利用傅利叶GR系列机器人的硬件和研发经验进行定制开发，旨在为AI智能体Muse提供物理载体，测试模型在真实环境中的表现。 Meta发言人表示合作仅用于内部研究，无销售计划。 同时，美国联邦通信委员会在7月和8月提出限制进口中国新型人形机器人的提案，这可能增加Meta的合作成本。",
-      "summary_zh": "Meta正推进人形机器人研发，并与中国机器人企业傅利叶合作，仅用三个月便完成了一台名为Max的原型机，目前已启动第二代产品研发。 Max身高约1.5米，重约48公斤，搭载英伟达Jetson Thor芯片，具备运动和人机交互能力。 Meta利用傅利叶GR系列机器人的硬件和研发经验进行定制开发，旨在为AI智能体Muse提供物理载体，测试模型在真实环境中的表现。 Meta发言人表示合作仅用于内部研究，无销售计划。 同时，美国联邦通信委员会在7月和8月提出限制进口中国新型人形机器人的提案，这可能增加Meta的合作成本。"
+      "summary": "Ubtech released its new humanoid robot Walker S3 on November 29. The robot stands 1.74 meters tall, weighs 59.3 kilograms, has 51 degrees of freedom, a maximum walking speed of 2 meters per second, and up to 8 hours of continuous operation with hot-swappable batteries. It features a pure visual spatial intelligence solution with a 2070TOPS edge chip, VLA large model integration, and Co-Agent group brain network 3.0. According to Ubtech's 2026 interim report, first-half revenue reached 1.269 billion RMB, an increase of 104.2% year-over-year, with full-size embodied intelligent humanoid robot revenue hitting 590 million RMB and sales totaling 921 units. Ubtech's stock closed at 59.35 HKD per share on November 27.",
+      "summary_zh": "优必选于11月29日发布新一代人形机器人Walker S3，机型身高1.74米，整机重59.3公斤，全身拥有51个自由度，最高行走速度为每秒2米，单次作业最长可达8小时。 Walker S3采用纯视觉空间智能方案，端侧芯片算力达到2070TOPS，并应用VLA大模型与Co-Agent群脑网络3.0。 优必选2026年中报显示，上半年实现营收12.69亿元，同比增长104.2%，全尺寸具身智能人形机器人收入达5.90亿元，销量为921台。 截至11月27日收盘，优必选股价报收59.35港元/股。"
     },
     {
       "date": "2026.11.29",
@@ -128,8 +134,8 @@
       "url": "https://eiga.com/movie/102826/review/07270691/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "映画レビューにおいて、投稿者のDさんは日本人の怪獣愛とロボットへの好意を語っている。 前作同様に非現実的な内容でありながら、戦後の日本や人間模様が違和感なく織り込まれている点を評価している。 脅威を取り除くために怪獣への対処に悩む様子が良いとしつつ、キングギドラがカッコいいと言及している。 また、いつ襲ってくるか分からない大脅威への対処や、災害として予測できれば戦場に誘導できるかもしれないという考察から、典子の存在がますます貴重になると述べている。",
-      "summary_zh": "在电影评论中，投稿者D表达了对日本人怪兽喜爱以及对机器人的好感。 评论认为，影片虽然像前作一样非常不现实，却自然地融入了战后的日本与人物关系。 D赞赏影片中在消除威胁时面对怪兽处理方式的犹豫与挣扎，并称赞了王者基多拉的帅气。 同时，评论思考了如何应对随时可能袭击的大威胁，并推测如果灾害能够被一定程度预测并引导至战场，典子的存在将会变得更加珍贵。"
+      "summary": "映画「ゴジラ-1.0」のレビューにおいて、日本人の怪獣やロボットへの愛着が語られている。 非現実的な設定でありながら戦後の日本や人間模様が違和感なく織り込まれており、脅威を取り除くための苦悩を描いた点が評価されている。 また、キングギドラの格好良さや、いつ襲ってくるか分からない大脅威への対処法、災害としての怪獣を予測して戦場に誘導できれば典子の存在がますます貴重になるという感想が述べられている。",
+      "summary_zh": "在电影《哥斯拉-1.0》的评价中，作者谈到了日本人对怪兽和机器人的喜爱。 虽然设定极不现实，但作品将战后的日本与人际关系自然地融入其中毫无违和感，描绘了为消除威胁而陷入苦恼的过程获得了好评。 同时，文章也提及了基多拉的帅气、面对不知何时袭来的巨大威胁该如何应对，以及如果能将作为灾害对待的怪兽进行预测并引导至所谓战场，则典子的存在将会变得更加珍贵等感想。"
     },
     {
       "date": "2026.11.27",
@@ -139,8 +145,8 @@
       "url": "https://www.logi-today.com/1026135",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "M&Aアステリアとレッドクリフは27日、ロボットソリューション事業での資本業務提携を発表した。 アステリアは完全子会社を通じ、レッドクリフのシリーズC第三者割当増資を引き受けて株式を取得した。 出資額は非開示。 シリーズCには楽天キャピタル、パソナグループ、博報堂、カヤックなども参加している。 両社は世界各国の先端ロボットを調査し、日本の利用環境に合う機体を選定して企業・自治体市場やエンターテインメント分野へ展開する。 今後はレッドクリフの機体制御・運用技術とアステリアのデータ連携・シミュレーション技術を組み合わせ、複数のロボットを協調させるソフトウエアや運用ツールも共同で研究・開発する。",
-      "summary_zh": "M&A Asteria与RedCliff于27日宣布在机器人解决方案业务上建立资本与业务合作。 Asteria通过全资子公司认购RedCliff的C轮第三方定向增资并获取其股份，出资额未公开，C轮其他参与方还包括乐天资本、保圣那集团、博报堂及Kayac等。 双方将调查全球各地的高端机器人，甄选适合日本使用环境的机体，向企业、地方政府市场及娱乐领域拓展。 未来，双方将结合RedCliff的机体控制与运营技术以及Asteria的数据集成与仿真技术，联合研发使多个机器人协同工作的软件与运营工具。"
+      "summary": "M&Aアステリアとレッドクリフは27日、ロボットソリューション事業で資本業務提携を締結したと発表した。 アステリアは完全子会社を通じ、レッドクリフのシリーズCラウンドの第三者割当増資を引き受けた。 両社は世界の先端ロボットを共同で調査・評価し、日本の利用環境に適した機体を選定して導入から保守までを包括的に提供する。 レッドクリフがエンターテインメント分野、アステリアが企業・自治体向けを担当し、警備や物流などの用途を想定している。 今後は両社の技術を組み合わせ、複数のロボットを協調させるソフトウエアや運用ツールの共同研究・開発も行う予定である。",
+      "summary_zh": "M&A Asteria与RedCliff于27日宣布在机器人解决方案业务上建立资本与业务合作关系。 Asteria通过其全资子公司认购了RedCliff的C轮第三者定向增发股份。 双方将共同调查和评估全球尖端机器人，筛选适合日本使用环境的机体，并提供从引入前验证到运营维护的综合服务。 RedCliff负责娱乐领域，Asteria负责企业和地方政府市场，应用场景涵盖安保巡逻、物流搬送等。 未来，双方还将结合各自的技术，共同研究和开发使多个机器人相互协调的软件及运营工具。"
     },
     {
       "date": "2026.11.27",
@@ -150,30 +156,30 @@
       "url": "https://www.ctiweb.co.jp/2026/11/27/%E3%80%90%E8%96%84%E8%82%89%E6%B7%B1%E6%BA%9D%E7%8E%89%E8%BB%B8%E5%8F%97%E3%80%91%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%E3%80%81%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "日本精工（NSK）は2026年11月に薄肉形の深溝玉軸受のラインアップを拡充し、新たに「67シリーズ」を追加して供給体制を整備した。 同シリーズはNSKの単列深溝玉軸受で最も断面が薄く、アクチュエータの小型・軽量化に貢献する。 あわせて次世代ロボット向け製品カタログを公開し、2026年12月2日～4日にインテックス大阪で開催される「RoboNext2026」に出展する。 NSKは次世代ロボット市場の本格化を見込み、2036年度に同シリーズで年間100億円の売上を目指す。 ヒューマノイドロボット向けの67シリーズは、従来品と比較して外径寸法や幅寸法を縮小し軽量化を実現したほか、ロボット用アクチュエータに適した高性能グリースを採用し微小振動下での耐久性などを向上させた。",
-      "summary_zh": "日本精工（NSK）于2026年11月扩充了薄壁深沟球轴承的产品线，新增“67系列”并完善了供应体制。 该系列是NSK单列深沟球轴承中断面最薄的系列，有助于实现致动器的小型化与轻量化。 NSK同时公开了面向下一代机器人的产品目录，并将于2026年12月2日至4日在Intex大阪举办的“RoboNext2026”上参展。 随着下一代机器人市场的全面兴起，NSK力争在2036年度实现该系列年销售额100亿日元的目标。 面向人形机器人的67系列与传统产品相比缩小了外径及宽度尺寸并实现了轻量化，同时采用了适合机器人致动器的高性能润滑脂，提高了微小振动环境下的耐久性等性能。"
+      "summary": "日本精工（NSK）は2026年11月に薄肉形の深溝玉軸受のラインアップを拡充し、新たに「67シリーズ」を追加するとともに供給体制を整備した。 同シリーズはNSKの単列深溝玉軸受の中で断面が最も薄く、アクチュエータの小型・軽量化に貢献する。 ヒューマノイドロボットの生産台数が2036年に数百万台規模に成長すると予測される中、アクチュエータの小型化によるロボットの設計自由度向上や消費電力低減のニーズに対応する。 従来品と比較して外径寸法や幅寸法、重量が縮小され、微小振動環境下における耐久性などを高めた高性能グリースが採用されている。 NSKは同シリーズを「RoboNext2026」に出展し、2036年度に年間100億円の売上を目指す。",
+      "summary_zh": "日本精工（NSK）于2026年11月扩充了薄壁深沟球轴承的产品线，新增“67系列”并完善了供应体制。 该系列是NSK单列深沟球轴承中截面最薄的系列，有助于实现执行器的轻量化和小型化。 在预测人形机器人产量将于2036年增长至数百万台规模的背景下，此举旨在满足通过执行器小型化来提升机器人设计自由度并降低功耗的需求。 与传统产品相比，该系列的外径尺寸、宽度尺寸和重量均有所缩减，并采用了可提高微小振动环境下耐久性等特性的高性能润滑脂。 NSK将在“RoboNext2026”上展出该系列，并力争在2036年度实现该系列年销售额100亿元。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T18:45:26+09:00",
-      "headline": "「みんなのハロ」外郭モデル、福島・大阪で初の一般公開へ国際宇宙ステーション「きぼう」日本実験棟 滞在ミッションを目指す宇宙ロボット！",
-      "source": "Infoseek",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000000019_000157421/",
+      "published_at": "2026-11-27T20:06:50+09:00",
+      "headline": "【アクチュエータ】日本精工、ロボット向けを開発。「RoboNext2026」で展示",
+      "source": "www.ctiweb.co.jp",
+      "url": "https://www.ctiweb.co.jp/2026/11/27/%E3%80%90%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A8%E3%83%BC%E3%82%BF%E3%80%91%E6%97%A5%E6%9C%AC%E7%B2%BE%E5%B7%A5%E3%80%81%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%90%91%E3%81%91%E3%82%92%E9%96%8B/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "スペースエントリーは、国際宇宙ステーション「きぼう」日本実験棟への長期滞在を目指す自律型宇宙ロボット「みんなのハロ」の外郭モデルを、「第12回ロボット・航空宇宙フェスタふくしま2026」および大阪の「RoboNext2026」で一般公開する。 「RoboNext2026」では代表取締役CEOの熊谷亮一による特別セミナーも開催される。 「みんなのハロ」はメカニックデザイナーの大河原邦男氏がデザインし、クラウドファンディングで集まった962人の支援者と共に開発が進められている。 つくばスタートアップパークでの特別内覧会なども経て、福島と大阪での展示を通じて宇宙を身近に感じてもらい、同社の技術や宇宙分野への興味関心を深めるきっかけとすることを目指す。",
-      "summary_zh": "Space Entry宣布，旨在长期进驻国际空间站“希望”号日本实验舱的自主型太空机器人“大家的哈罗”外壳模型，将在“第12届机器人·航空航天博览会福岛2026”以及大阪的“RoboNext2026”上首次向公众公开。 在“RoboNext2026”期间，代表取締役CEO熊谷亮一还将举办特别研讨会。 “大家的哈罗”由机械设计师大河原邦男设计，正与通过众筹聚集的962名支持者共同推进开发。 在举办筑波初创公园特别内览会等活动之后，该公司希望通过在福岛和大阪的展示，让大众切身感受太空，并以此加深对公司机器人技术及太空领域的兴趣。"
+      "summary": "日本精工（NSK）は、ヒューマノイドロボットなどのロボティクス領域向けロータリーアクチュエータおよびリニアアクチュエータについて、中型サイズに加えて新たに小型・大型サイズを開発した。 さらに、高い応答性となめらかな動作を両立するQDD方式のロータリーアクチュエータも開発した。 これによりロボットの多様な関節や可動部に適した選択肢を提案可能となった。 これらの製品は2026年12月2日～4日開催の「RoboNext2026」に出展され、順次サンプル提供を開始して2027年度までの市場投入を目指す。 NSKは、今回発表分を含め2036年度にロボット事業で年間1000億円の売上高を目指している。",
+      "summary_zh": "日本精工（NSK）针对人形机器人等机器人领域的旋转执行器和直线执行器，在原有中型尺寸的基础上，新开发了小型和大型尺寸。 此外，还开发了兼具高响应性与平稳动作的QDD方式旋转执行器。 这使得NSK能够针对机器人的各种关节和可动部位提供更合适的选择。 这些产品将在2026年12月2日至4日举办的“RoboNext2026”上展出，并将陆续开始提供样品，力争在2027年度之前投入市场。 包含此次发布的产品在内，NSK的目标是在2036年度实现机器人业务年销售额1000亿元。"
     },
     {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T19:15:03+09:00",
-      "headline": "AI・ロボット働く無人実験室ツアー…日本科学未来館12/19（リセマム）",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/a32c6b2433f8977f45b505d28b9b169c58d63c74",
+      "date": "2026.11.27",
+      "published_at": "2026-11-27T17:47:01+09:00",
+      "headline": "アステリアとレッドクリフ、国内ロボット事業で資本業務提携",
+      "source": "Infoseek",
+      "url": "https://news.infoseek.co.jp/amp/article/zaikei_879525/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "日本科学未来館は2026年12月19日、中高者を対象としたイベント「AIとロボットが働く無人実験室をのぞきに行こう！ 」を開催する。 東京都文京区の東京科学大学ロボット未来創造センターを訪問し、生命科学実験の自律化に取り組む実験ロボット「まほろ」の見学や操作の疑似体験を行う。 「まほろ」はiPS細胞の培養や細胞内タンパク質の分析などの生命科学実験を自律的に行えるロボットである。 当日は研究者からの研究解説を聞いたのち、見学や疑似体験を通じてAIロボットの認識や行動を学び、研究者との交流や振り返りを通じて未来について考える。 対象は中高生で、定員は12人、事前申込による抽選制となり、申込締切は12月8日、参加費は無料である。",
-      "summary_zh": "日本科学未来馆将于2026年12月19日面向中高生举办名为“去参观AI与机器人工作的无人实验室吧！ ”的活动。 参与者将访问位于东京都文京区的东京科学大学机器人未来创造中心，参观致力于生命科学实验自主化的实验机器人“真幌”并进行操作模拟体验。 “真幌”是能够自主进行iPS细胞培养及细胞内蛋白质分析等生命科学实验的机器人。 活动当天，参与者在聆听研究人员关于实验自主化研究的讲解后，通过参观和模拟体验了解AI机器人的环境识别与行动方式，并通过与研究人员的交流及总结来思考AI机器人活跃的未来。 活动对象为中高生，名额为12人，通过事先报名进行抽签，报名截止日期为12月8日，参加费用免费。"
+      "summary": "アステリアとレッドクリフは、日本市場での先端ロボット普及に向けた資本業務提携を発表した。 アステリアは米国100%子会社を通じ、レッドクリフのシリーズCラウンド最終段階で第三者割当増資を引き受けて株式を取得した（出資額は非開示）。 営業・マーケティングにおいて、レッドクリフは人型ロボットによるショーやスポーツ、展示会などの娯楽市場を担当し、アステリアは警備・巡回、設備点検、物流・搬送、清掃などの企業・自治体市場を担当する。 両社は国内外メーカーのロボットを共同調査して利用環境に適した機体を選び、ソフトウェアと組み合わせて導入から保守まで一体で提供する。 レッドクリフのドローンショー制御ノウハウとアステリアのデータ連携技術を組み合わせ、複数台のロボットを連携させるソフトウェアや運用ツールを共同研究・開発する。",
+      "summary_zh": "Asteria与Redcliff宣布建立资本与业务合作伙伴关系，旨在推进先进机器人在日本市场的普及。 Asteria通过美国全资子公司认购Redcliff C轮融资最终阶段的第三方定向增发并取得股份，出资额未公开。 在销售与市场方面，Redcliff负责娱乐市场，利用人形机器人开展演出、体育及展会等活动；Asteria负责企业及地方政府市场，应用场景涵盖安防巡逻、设备点检、物流搬运、清洁及现场数据收集等。 双方将共同调研评估国内外制造商的机器人，挑选适合日本使用环境的机体，并结合双方软件，一体化提供从导入前验证、业务系统对接至导入后运维的服务。 Redcliff拥有在2025年大阪关西世博会闭幕日实施3,000架无人机表演的集群控制与运营经验，Asteria则拥有数据集成工具等技术，双方将结合机体运营经验与数据集成仿真技术，共同研发可使多台机器人协同的软件与运营工具。"
     },
     {
       "date": "2026.11.27",
@@ -183,52 +189,52 @@
       "url": "https://robotstart.info/article/2026/11/27/382679.html",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "On November 26, 2026, Japan's NSK announced the development of new small and large rotary and linear actuators for humanoid robots, alongside a newly developed Quasi-Direct Drive (QDD) rotary actuator. The QDD actuator uses a low-reduction-gear planetary gear system to achieve high responsiveness and back-drivability. NSK will exhibit these products at RoboNext2026 from December 2 to 4, 2026, at Intex Osaka, begin sample shipments sequentially, and aims for market entry by fiscal 2027. The company targets an annual sales revenue of 100 billion yen in its robotics business by fiscal 2036.",
-      "summary_zh": "日本精工（NSK）于2026年11月26日宣布，针对人形机器人等领域开发出中型之外的全新小型和大型旋转与直线驱动装置，并新开发出准ダイレクトドライブ方式（QDD）的旋转驱动装置。 QDD驱动装置采用低减速比的行星齿轮机构，兼顾高响应性与逆作动性。 NSK将在2026年12月2日至4日于大阪国际展览中心举办的“RoboNext2026”上展出这些产品，随后将依次开始提供样品，并力争在2027年度实现市场投放。 NSK计划在2036年度实现机器人业务年营业收入达到1,000亿日元的总目标。"
+      "summary": "日本精工（NSK）は2026年11月26日、ヒューマノイドロボット向けアクチュエータのサイズ展開を拡充し、新たに小型・大型サイズに加え、準ダイレクトドライブ方式（QDD）のロータリーアクチュエータを開発したと発表した。 QDDアクチュエータは低減速比の遊星歯車機構を採用し、高い応答性と逆作動性を両立している。 2026年12月2日から4日まで「RoboNext2026」に出展し、その後順次サンプル提供を始めて2027年度までの市場投入を目指す。 薄肉深溝玉軸受のラインアップ拡充もあわせて発表され、2036年度にはロボット事業で年間1,000億円の売上高を目指す方針を掲げている。",
+      "summary_zh": "日本精工（NSK）于2026年11月26日宣布，针对人形机器人等应用，在2025年发布的中型尺寸旋转和直线执行器基础上，新开发了小型和大型尺寸产品，并同步开发了采用准直驱方式（QDD）的旋转执行器。 QDD执行器采用低减速比行星齿轮机构，兼具高响应性与逆向驱动性。 NSK将于2026年12月2日至4日在“RoboNext2026”上展出该产品，随后逐步开始提供样品，目标是在2027年度前投放市场。 结合同时宣布扩充的薄壁深沟球轴承产品线，NSK设定了到2036年度实现机器人业务年销售额1,000亿日元的目标。"
     },
     {
-      "date": "2026.11.27",
-      "published_at": "2026-11-27T06:48:42+09:00",
-      "headline": "OpenAI Model Tops Humanoid Robotics Benchmark",
-      "source": "Wisevoter",
-      "url": "https://wisevoter.com/world/2026/11/26/openai-astra-tops-humanoid-robotics-benchmark",
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T03:50:00+09:00",
+      "headline": "Xpeng’s IRON humanoid robot to cost about the same as an EV",
+      "source": "Jing Daily",
+      "url": "https://jingdaily.com/posts/xpengs-iron-humanoid-robot-to-cost-about-the-same-as-an-ev",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "On November 25, 2026, Artificial Analysis released the AA-Robotics-Sim v0.1 benchmark, testing nine language models directing a simulated Unitree G1 humanoid robot across 10 household and industrial assignments. OpenAI's GPT-6.2 Astra finished 13.5 points ahead of its closest competitor on a 100-point scale, and OpenAI claimed two of the top three spots. However, all nine models struggled with manipulation-heavy chores, failing to successfully place laundry in the washing machine.",
-      "summary_zh": "Artificial Analysis于2026年11月25日发布了AA-Robotics-Sim v0.1基准测试，评估了指挥模拟宇树科技G1人形机器人的9个语言模型在10项家庭和工业任务中的表现。 在百分制评分中，OpenAI的GPT-6.2 Astra比最接近的竞争对手高出13.5分，且OpenAI占据了前三名中的两个席位。 不过，所有模型在涉及复杂操作的家务上均表现不佳，没有一个模型成功将衣物放入洗衣机。"
-    },
-    {
-      "date": "2026.11.26",
-      "published_at": "2026-11-26T22:34:58+09:00",
-      "headline": "Figure AI Fires Back at Musk With 41-Second Apple Demo",
-      "source": "shattered.io",
-      "url": "https://shattered.io/figure-ai-figure-03-apple-demo-41-seconds-musk-nov-26/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "Figure AI founder and CEO Brett Adcock posted a 41-second video on November 23, 2023, featuring a Figure 03 robot running Helix software to pick up an apple, locate it again after a table was moved, and return it. Adcock described the demonstration as zero-shot and fully autonomous. The video served as a direct response to criticism from Tesla's Elon Musk regarding staged humanoid robot demonstrations, using an apple-and-table test scenario similar to one Musk had proposed to evaluate robot perception versus memory.",
-      "summary_zh": "Figure AI创始人兼首席执行官Brett Adcock于2023年11月23日发布了一段41秒的视频，展示了运行Helix软件的Figure 03机器人拿起一个苹果、在桌子被移走后重新定位苹果并将其放回的全过程。 Adcock将此次演示描述为zero shot和完全自主。 这段视频直接回应了特斯拉埃隆·马斯克关于人形机器人演示多为摆拍的批评，并使用了类似于马斯克此前提出、用于评估机器人感知与记忆能力的苹果与桌子测试场景。"
+      "summary": "Xpeng says its humanoid robot will cost about the same as an EV. The carmaker will train its IRON robot as a retail assistant before a public launch in the second quarter, as it looks beyond stalling EV sales for growth. A visitor high-fives Xpeng’s IRON humanoid robot at a company event. The carmaker plans to train IRON as a retail assistant before it goes on sale to the public.",
+      "summary_zh": "小鹏汽车表示，其人形机器人的售价将与电动汽车大致相当。 这家汽车制造商计划在第二季度公开发布之前，将IRON机器人训练成零售助理，以此在电动汽车销量停滞的背景下寻找新的增长点。 在公司的一场活动中，一名参观者与小鹏的IRON人形机器人击掌。 该汽车制造商计划在IRON向公众销售之前，先对其进行零售助理方面的培训。"
     },
     {
       "date": "2026.11.29",
-      "published_at": "2026-11-29T11:05:00+09:00",
-      "headline": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First Be Put to Work in Its Own Factories",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/b0ae1525-a4a4-4d02-9155-e3c52ef891a2",
+      "published_at": "2026-11-29T19:24:39+09:00",
+      "headline": "Samsung to unveil its first humanoid robot: Tesla Optimus gets a new rival",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/samsung-to-unveil-its-first-humanoid-robot-tesla-optimus-gets-a-new-rival-3049631-2026-11-29",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Samsung Electronics plans to publicly showcase its self-developed humanoid robot at CES 2027 in Las Vegas next January, marking the first deliverable from its Robot Experience Business Promotion Office. On November 26, Samsung board members viewed a live demonstration of the robot focusing on full-body control and precise grasping. The robot uses hand technologies adapted from Galaxy foldable hinges, AI control systems for scene and speech understanding, and patented capabilities for navigating environments such as elevators and doors. Samsung intends to first deploy the robot in its own semiconductor and home appliance production lines.",
-      "summary_zh": "三星电子计划于明年1月在拉斯维加斯举行的CES 2027上首次公开展示其自主研发的人形机器人，这也是机器人体验业务促进办公室的首个交付成果。 11月26日，三星电子董事会成员观看了该机器人全身控制与精准抓取功能的现场演示。 该机器人运用了从Galaxy折叠屏铰链量产中积累的超精密加工和组装工艺所打造的机器人手部、理解场景与语音的AI控制系统，以及针对电梯和门禁等环境的专利导航技术。 三星计划首先将其投入自身的半导体和家电生产线中工作。"
+      "summary": "Samsung is reportedly preparing to unveil its first humanoid robot at CES 2027 in Las Vegas. The South Korean giant is focusing on improving robotic hand movements and reliability as it enters a market dominated by players such as Tesla, Unitree and Boston Dynamics. According to Reuters, Samsung presented its humanoid robot prototype to its board last week and plans to unveil it at the Consumer Electronics Show (CES) 2027 in Las Vegas. Kris Hauser, head of the robotics lab at Samsung's RX unit, explained the reliability challenge in September, noting that success rates must reach 99.99% for factory deployment.",
+      "summary_zh": "据报道，三星正准备在拉斯维加斯举行的CES 2027上发布其首款人形机器人。 这家韩国科技巨头在进入由特斯拉、宇树科技和波士顿动力等企业主导的市场时，正专注于提升机器人的手部动作和可靠性。 据路透社报道，三星上周向董事会展示了其人形机器人原型机，并计划于2027年1月在拉斯维加斯的消费电子展（CES）上进行公开展示。 三星RX单元机器人实验室负责人Kris Hauser在9月份解释这一可靠性挑战时指出，要真正在工厂生产线上部署机器人，成功率必须达到99.99%。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T17:48:02+09:00",
+      "headline": "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "UBTECH Robotics formally introduced Walker S3 as its new-generation industrial humanoid robot on November 29, 2026, describing lighter movement, faster responses, steadier task execution and smarter decision-making. UBTECH’s initial public reveal came on November 26, 2026, in a demonstration showing rappelling, sprinting, crawling, vaulting and coordinated movement, with UBTECH stating Walker S3 was the world’s first humanoid robot to rappel. The intended work targets precision material handling and complex task execution in manufacturing and logistics, supported by an open SDK ecosystem for deployment, customization and scaling.",
+      "summary_zh": "优必选科技于2026年11月29日正式推出新一代工业人形机器人Walker S3，官方称其具备更轻盈的结构与运动、更快的响应速度、更稳定的任务执行能力以及更聪明的决策能力。 优必选于2026年11月26日通过演示首次公开展示了Walker S3，内容涵盖速降、冲刺、爬行、翻越和协同运动，并称其为全球首款能够速降的人形机器人。 该机器人的应用目标锁定在制造业与物流领域的精密物料搬运和复杂任务执行，并依托开放的SDK生态系统来支持部署、定制和规模化应用。"
     },
     {
       "date": "2026.11.27",
-      "published_at": "2026-11-27T12:31:00+09:00",
-      "headline": "AgiBot demonstrates advances in humanoid robot coordination and swarm intelligence",
-      "source": "Mid-Day",
-      "url": "https://www.mid-day.com/news/world-news/article/chinas-agibot-showcases-coordinated-dance-by-multiple-humanoid-robots-23661538",
+      "published_at": "2026-11-27T21:53:14+09:00",
+      "headline": "Tesla (TSLA) lays Giga Press foundations for Optimus robot production at Giga Texas",
+      "source": "Tesla Oracle",
+      "url": "https://www.teslaoracle.com/2026/11/27/tesla-tsla-lays-giga-press-foundations-for-optimus-production-at-giga-texas/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Chinese robotics company AgiBot demonstrated a coordinated dance performance featuring multiple X2 humanoid robots. The performance highlighted advancements in fleet control, environmental perception, and swarm intelligence. Unlike conventional displays using rigid, pre-programmed sequences, the robots dynamically shifted formations, used environmental sensing to avoid obstacles, and autonomously returned to designated positions without manual intervention.",
-      "summary_zh": "中国机器人公司智元机器人（AgiBot）展示了多台X2人形机器人协同进行的舞蹈表演，凸显了机器人在车队控制、环境感知和群体智能方面的进展。 与依赖僵硬的预编程序列的传统展示不同，这些机器能够动态切换队形、利用环境感知避开障碍物，并在无需人工干预的情况下自主返回指定位置。"
+      "summary": "Tesla (TSLA) is making speedy progress on the construction of the Optimus humanoid robot factory at Giga Texas, with drone footage showing four foundations being built on the northeast side. Tesla has installed Giga Press machine frame mounts on these foundations to accelerate Optimus robot production. IDRA is contracted to design and develop Giga Presses for Optimus, which is significantly smaller than a Cybertruck. Musk stated in the Q3 2026 Earnings Call that early production has started with the vast majority of the 1 million unit/year line installed at Fremont, while expecting AI and electromechanical design issues to be solved by the end of next year.",
+      "summary_zh": "特斯拉（TSLA）正在德克萨斯超级工厂（Giga Texas）快速推进Optimus人形机器人工厂的建设，最新无人机航拍显示东北侧正在建设四个地基。 特斯拉已在这些地基上安装了巨型压铸机（Giga Press）机架支架，以加速Optimus机器人的生产。 IDRA已被签约为Optimus设计和开发巨型压铸机，该机器尺寸比赛博越野旅行车（Cybertruck）显著更小。 马斯克在2026年第三季度财报电话会议上表示，已开始早期生产，年产100万台生产线的绝大部分已在弗里蒙特工厂安装完毕，并预计人工智能和机电设计等问题将在明年年底前得到解决。"
     }
   ]
 }
