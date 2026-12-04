@@ -1,10 +1,10 @@
 {
   "kind": "robot",
-  "updated_at": "2026-12-04T07:04:23.652591+09:00",
+  "updated_at": "2026-12-04T20:30:57.022666+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-12-04T07:04:23.652591+09:00",
-    "latest_article_at": "2026-12-04T06:28:46+09:00",
+    "checked_at": "2026-12-04T20:30:57.022666+09:00",
+    "latest_article_at": "2026-12-04T19:56:12+09:00",
     "articles": 20,
     "sections": {
       "美国 / United States": 5,
@@ -18,14 +18,36 @@
   "articles": [
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T04:13:02+09:00",
-      "headline": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes",
-      "source": "Robotics & Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
+      "published_at": "2026-12-04T18:37:45+09:00",
+      "headline": "Altera And NVIDIA Certify FPGAs For Physical AI",
+      "source": "Bisinfotech",
+      "url": "https://www.bisinfotech.com/altera-joins-nvidia-halos-ai-systems-inspection-lab-to-advance-physical-ai/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Boston Dynamics announced that its Stretch warehouse robots have autonomously unloaded over 50 million boxes across commercial customer sites, with the global fleet currently unloading approximately 800,000 cases weekly. Installations span North America and Europe for customers including DHL, Gap, Otto Group, NFI, Arvato, Maersk, Asics, DSV, Puma, ODW Logistics, and CEVA Logistics. Brian Donnelly noted the milestone aligns with peak holiday shipping strains, offering a reliable solution to physically demanding and unsafe manual unloading conditions. Stretch operates within existing warehouse infrastructure without major modifications, using real-time computer vision to handle boxes up to 50 pounds (22.7 kg), reach heights of 10.5 feet (3.2 meters), operate for up to 16 hours on a single charge, and unload up to 1,000 cases an hour. Operators can be trained within an hour, and new installations become operational within days. The company recently introduced a second-generation Stretch with hardware improvements and notes Stretch is part of a portfolio alongside Spot and Atlas.",
-      "summary_zh": "波士顿动力公司宣布，其Stretch仓库机器人在各个商业客户现场已累计自主卸载超过5000万个纸箱，目前全球车队每周卸载约80万箱。 其安装覆盖北美和欧洲，客户包括DHL、Gap、Otto Group、NFI、Arvato、Maersk、Asics、DSV、Puma、ODW Logistics和CEVA Logistics。 布赖恩·唐纳利指出，这一里程碑正值假日货运高峰期，为体力消耗大且存在安全隐患的人工卸货作业提供了可靠的自动化解决方案。 Stretch可在无需重大改造的现有仓库基础设施内运行，利用实时计算机视觉处理重达50磅（22.7公斤）的箱子，触及10.5英尺（3.2米）的高度，单次充电可运行长达16小时，每小时可卸载多达1000个箱子。 操作员在一小时内即可学会驾驶，新设备在抵达几天内即可投入使用。 该公司上个月推出了第二代Stretch，并对硬件进行了改进，同时指出该机器人与其Spot和Atlas构成产品组合。"
+      "summary": "Altera Corporation announced it has joined the NVIDIA Halos AI Systems Inspection Lab to assess how its FPGA-based designs integrate NVIDIA safety technologies. Altera is testing the NVIDIA Holoscan Sensor Bridge to add accelerated high-speed sensor fusion on its Agilex 5 FPGA system, with future testing planned for NVIDIA IGX Thor. Farhad Shafai stated that this collaboration helps customers build autonomous robotics solutions with confidence using Altera's FPGA portfolio, which delivers deterministic real-time control and safety functions for industrial and robotic systems.",
+      "summary_zh": "Altera 公司宣布加入 NVIDIA Halos AI 系统检查实验室，以评估其基于 FPGA 的设计如何集成英伟达的安全技术。 Altera 正在测试 NVIDIA Holoscan Sensor Bridge，以便在其 Agilex 5 FPGA 系统上添加加速的高速传感器融合，并计划未来对 NVIDIA IGX Thor 进行测试。 法尔哈德·沙法伊（Farhad Shafai）表示，此次合作有助于客户利用 Altera 的 FPGA 产品组合充满信心地构建自主机器人解决方案，该产品组合可为工业和机器人系统提供确定的实时控制和安全功能。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T11:06:36+09:00",
+      "headline": "PETMAN returns: Boston Dynamics’ robot moves with greater agility",
+      "source": "NeoTeo",
+      "url": "https://www.neoteo.com/en/petman-the-robot-returns-even-more-agile",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Boston Dynamics released a new video of its PETMAN robot, originally developed for the U. S. Army as a test platform for protective suits including chemical, biological, and radioactive gear. The robot is designed to move realistically, adjust to terrain, and simulate human sweating and body heating. Standing 1.75 meters tall and weighing 80 kilograms, PETMAN has shown improved movement agility, with Boston Dynamics expressing confidence in delivering the finished product next year prior to adding a head and articulated neck.",
+      "summary_zh": "波士顿动力公司发布了一段关于其 PETMAN 机器人的新视频。 该机器人最初是为美国陆军开发的防护服测试平台，用于测试化学、生物和放射性装备。 该机器人旨在逼真地移动、适应地形并模拟人类出汗和身体产热。 PETMAN 身高 1.75 米，重 80 公斤，展现出了更高的运动敏捷性，波士顿动力公司对在明年交付成品充满信心，后续还将为其添加头部和关节式颈部。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T10:12:00+09:00",
+      "headline": "65-pound-deadlifting humanoid robot heads to US Air Force aircraft inspections",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/us-air-force-digit-humanoid-robot-aircraft-inspections",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "The US Air Force is preparing to integrate Agility Robotics' Digit humanoid robot into aircraft maintenance operations at Robins Air Force Base in Georgia. Pennsylvania-based Asylon Robotics secured a multi-million-dollar, 18-month Small Business Innovation Research Direct-to-Phase II contract to lead the initiative, connecting Digit to its DroneIQ command-and-control platform. Digit will join existing Guardian aerial systems and DroneDog quadruped robots to perform detailed, hands-on inspection tasks that are difficult for other platforms to reach. The program aims to reduce aircraft inspection times from days or weeks to just hours, targeting a reduction of up to 50 percent in task completion times. The partnership originated at the 2026 Pennsylvania Defense and Innovation Summit after US Senator Dave McCormick's office introduced the companies.",
+      "summary_zh": "美国空军正准备将Agility Robotics公司的Digit人形机器人引入佐治亚州罗宾斯空军基地的飞机维护作业中。 总部位于宾夕法尼亚州的Asylon Robotics公司获得了一份价值数百万美元的空军合同，主导这项为期18个月的小企业创新研究直接第二阶段计划，并将Digit连接至其DroneIQ指挥控制平台。 Digit将与现有的Guardian空中系统和DroneDog四足机器人一起工作，执行其他平台难以触及的详细、亲自动手的检查任务。 该计划旨在将飞机检查时间从几天或几周缩短至数小时，并将任务完成时间缩短多达50%。 该合作伙伴关系源于2026年宾夕法尼亚州国防与创新峰会，当时美国参议员戴夫·麦考密克的办公室介绍了两家公司。"
     },
     {
       "date": "2026.12.02",
@@ -35,96 +57,96 @@
       "url": "https://www.thehindubusinessline.com/news/science/amazon-to-invest-up-to-100-million-in-ai-robotics-labs-to-develop-new-materials/article71766925.ece",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Amazon. com plans to allocate up to $100 million toward artificial intelligence and robotics laboratories operated by startup Lila Sciences to accelerate the search for new materials under the Amazon Discovery Labs program launched on Tuesday. The initiative will initially address four problems: lower-energy cooling for data centers, lower-carbon fuels for aviation and heavy transport, heat-sealable coatings for packaging, and material flaws causing errors in quantum computers. Three of the projects focus on sustainability and align with Amazon's Climate Pledge to achieve net-zero carbon emissions by 2040. Andy Perkins, director and global head of frontier AI startups at Amazon Web Services, stated that solving these issues will drive business growth and confirmed that Amazon will own all intellectual property generated.",
-      "summary_zh": "亚马逊公司计划向初创公司Lila Sciences运营的人工智能和机器人实验室投入最高100米元资金，以加速寻找新材料。 该项目名为Amazon Discovery Labs，于周二启动。 该计划最初将解决四个关键问题：数据中心能耗更低的冷却技术、用于航空和重型运输的低碳燃料、用于包装的热封涂层以及导致量子计算机出错的微小材料缺陷。 其中三个项目聚焦于可持续性，契合亚马逊在2040年实现净零碳排放的气候宣言目标。 亚马逊网络服务前沿AI初创企业全球负责人兼总监安迪·珀金斯表示，解决这些问题将推动业务增长，并确认亚马逊将拥有通过该项目发现的所有知识产权。"
+      "summary": "Amazon. com plans to spend up to $100 million on AI and robotics laboratories run by startup Lila Sciences to accelerate the search for new materials under a program launched on Tuesday, executives from both companies told Reuters. Named Amazon Discovery Labs, the program will initially address four problems: lower-energy cooling for data centers, lower-carbon fuels for aviation and heavy transport, heat-sealable coatings for packaging, and tiny material flaws causing errors in quantum computers. Three projects focus on sustainability, tying into Amazon's Climate Pledge to reach net-zero carbon emissions by 2040. Andy Perkins, director and global head of frontier AI startups at Amazon Web Services, stated that solving these problems will drive business growth, and Amazon will own the intellectual property for anything discovered through the program.",
+      "summary_zh": "亚马逊公司的高管在周二告诉路透社，该公司计划向初创公司Lila Sciences运营的人工智能和机器人实验室投资高达$100 million，以在一项新启动的计划下加速搜寻新材料。 该计划名为Amazon Discovery Labs，最初将解决四个问题：数据中心的低能耗冷却、航空和重型运输的低碳燃料、包装的热封涂层以及导致量子计算机错误的微小材料缺陷。 其中三个项目聚焦于可持续性，并与亚马逊旨在2040年实现净零碳排放的《气候承诺》相挂钩。 亚马逊网络服务公司前沿AI初创企业全球负责人兼总监安迪·帕金斯表示，解决这些问题将推动业务增长，且亚马逊将拥有通过该计划发现的所有内容的知识产权。"
     },
     {
-      "date": "2026.12.01",
-      "published_at": "2026-12-01T19:07:45+09:00",
-      "headline": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "source": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T04:13:02+09:00",
+      "headline": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes",
+      "source": "Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Robots are increasingly taking on demanding work across American industries backed by physical AI and safety platforms like NVIDIA Halos, which combines the IGX Thor industrial-grade edge AI platform with safety software. The IGX Thor system-on-a-chip achieved IEC 61508 conformity certification from TÜV Rheinland. In industrial automation, Agility utilizes NVIDIA Isaac Lab and Sim to train the Digit humanoid for deployment at Schaeffler and GXO facilities, while integrating Halos into Digit 5. Boston Dynamics, Figure, GrayMatter Robotics, LG Electronics, Skild AI, and Windmill AI are leveraging NVIDIA technologies, open models, and simulation tools for warehouse tasks, general-purpose humanoids, surface finishing, factory assembly, and edge navigation. In agriculture, Carbon Robotics employs NVIDIA GPUs to target weeds and reduce herbicide costs by up to 80%, Aigen powers solar Element robots with the Jetson Orin NX module, Bonsai Robotics uses Bonsai World simulation, and Burro uses Isaac Sim across 800 robots in 17 countries. In construction, Caterpillar is adopting Jetson Thor, Alpamayo 2 Edge, and Omniverse libraries for operator assistance and site simulation.",
-      "summary_zh": "在物理人工智能以及由NVIDIA Halos等安全平台的推动下，机器人正在美国各行各业承担高要求的重体力工作，Halos将IGXThor工业级边缘AI平台与安全软件相结合。 IGXThor片上系统已获得TÜV莱茵的IEC61508一致性认证。 在工业自动化领域，Agility利用NVIDIAIsaacLab和Sim技术在模拟中训练Digit人形机器人的行为，并将其部署在Schaeffler和GXO的工厂中，同时将Halos集成到Digit5中。 波士顿动力、Figure、GrayMatterRobotics、LG电子、SkildAI和WindmillAI均利用NVIDIA技术、开放模型和仿真工具来支持仓库作业、通用人形机器人、表面精加工、工厂装配及边缘导航。 在农业领域，Carbon Robotics使用NVIDIAGPU精准定位杂草并使除草成本降低高达80%，Aigen利用JetsonOrinNX模块驱动太阳能Element机器人，BonsaiRobotics使用BonsaiWorld模拟应用，Burro则在17个国家的800多个机器人上使用IsaacSim。 在建筑领域，卡特彼勒正在采用JetsonThor、Alpamayo2Edge和Omniverse库来实现操作员辅助和工地仿真。"
+      "summary": "Boston Dynamics announced that its Stretch warehouse robots have autonomously unloaded more than 50 million boxes across commercial customer sites in North America and Europe, with the global fleet currently unloading approximately 800,000 cases a week. Customers using the robots include DHL, Gap, Otto Group, NFI, Arvato, Maersk, Asics, DSV, Puma, ODW Logistics, and CEVA Logistics. Brian Donnelly, vice president and general manager of logistics applications at Boston Dynamics, noted the milestone as retailers face increased freight volumes during peak holiday shipping. Stretch operates within existing warehouse infrastructure, uses real-time computer vision to handle boxes of varying sizes without advance SKU programming, can handle boxes up to 50 pounds, reach 10.5 feet, operate for up to 16 hours on a single charge, and unload up to 1,000 cases an hour.",
+      "summary_zh": "波士顿动力公司宣布，其Stretch仓库机器人已在北美和欧洲的商业客户现场自主卸载了超过5000万个纸箱，其全球机器人车队目前每周大约卸载800,000个箱子。 使用该机器人的客户包括DHL、Gap、Otto Group、NFI、Arvato、Maersk、Asics、DSV、Puma、ODW Logistics和CEVA Logistics。 波士顿动力公司物流应用副总裁兼总经理布赖恩·唐纳利指出，在零售商面临假日航运高峰期货运量增加之际，这一里程碑意义重大。 Stretch在现有仓库基础设施内运行，利用实时计算机视觉处理各种尺寸的箱子而无需预先编程SKU，能够处理重达50磅的箱子，高度可达10.5英尺，单次充电可运行长达16小时，每小时最多可卸载1000个箱子。"
     },
     {
-      "date": "2026.12.01",
-      "published_at": "2026-12-01T18:59:54+09:00",
-      "headline": "NVIDIA Research Internship Program in Singapore: Kickstart Your Career Opportunity in AI, Robotics and Agentic Intelligence",
-      "source": "Global South Opportunities",
-      "url": "https://www.globalsouthopportunities.com/2026/12/01/nvidia-4/",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "NVIDIA Research is seeking a full-time Research Intern in Robotics for its team in Pasir Panjang, Singapore, targeting PhD candidates in relevant technical disciplines. The role focuses on advancing fundamental and applied robotics research, with a strong emphasis on agentic robotics where AI agents independently develop, improve, and generalize robotic capabilities through reasoning, programming, experimentation, and feedback. Key responsibilities include conducting advanced research in agentic robotics, exploring foundation models and robot learning, developing and evaluating robotic algorithms, conducting simulation and physical robot experiments, and collaborating with researchers across artificial intelligence and robotics to share findings through scientific publications, technical demonstrations, open-source contributions, and presentations.",
-      "summary_zh": "NVIDIA Research正在新加坡巴西班让（Pasir Panjang）为其研究团队招募机器人全职研究实习生，面向攻读相关技术学科博士学位的候选人。 该职位聚焦于推进基础与应用机器人研究，重点关注具身智能体机器人，即AI智能体通过推理、编程、实验和反馈独立开发、改进和泛化机器人能力。 主要职责包括开展具身智能体机器人领域的高级研究、探索基础模型与机器人学习、开发和评估机器人算法、进行仿真与实体机器人实验，并通过科学出版物、技术演示、开源贡献和演讲与人工智能及机器人领域的其他研究人员合作并分享研究成果。"
-    },
-    {
-      "date": "2026.12.02",
-      "published_at": "2026-12-02T06:49:00+09:00",
-      "headline": "Tesla-SpaceX Merger To Boost Musk's AI, Robotics Ambitions",
-      "source": "RTTNews",
-      "url": "https://www.rttnews.com/amp/3719627/tesla-spacex-merger-to-boost-musk-s-ai-robotics-ambitions.aspx",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "Tesla and SpaceX shares rose on Monday following a Wall Street Journal report indicating the companies could reach an all-stock merger agreement before the end of the year. The proposed deal would combine Tesla's autonomous driving and robotics businesses with SpaceX's rocketry, satellite connectivity, and AI operations. Analysts estimate SpaceX may need to offer $500 per Tesla share, representing about a 25 percent premium over last week's closing price. Both companies formed special committees in October to evaluate the potential combination, which could strengthen Elon Musk's voting control and accelerate entry into the S&P 500, though it may also draw regulatory scrutiny due to SpaceX's role as a military contractor.",
-      "summary_zh": "特斯拉与SpaceX股价于周一上涨，此前《华尔街日报》报道称这两家公司可能在年底前达成一项全股票合并协议。 拟议的合并将把特斯拉的自动驾驶与机器人业务同SpaceX的火箭制造、卫星连接及AI运营结合起来。 分析师估计，SpaceX可能需要按每股特斯拉股票500美元的等价物进行出价，较上周收盘价溢价约25%。 这两家公司已于10月份分别成立特别委员会来评估潜在的合并，该交易可能会增强埃隆·马斯克的投票控制权并加速进入标普500指数，但也可能因SpaceX作为军事承包商的角色而招致监管审查。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T20:48:41+09:00",
-      "headline": "优必选以多层次实践积极推动机器人伦理治理",
-      "source": "具身之家",
-      "url": "https://www.jushenhome.com/news/2779",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T19:40:31+09:00",
+      "headline": "马斯克：特斯拉机器人对手都在中国 高度评价中国制造业",
+      "source": "中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261204/50004637.html",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "优必选围绕国家科技伦理委员会人工智能伦理分委员会发布的《智能机器人研发伦理指引》，通过研发治理、行业共治和公众科普三个层面积极推进科技伦理相关工作。 在研发治理方面，优必选完成全国首个企业级人工智能与机器人科技伦理委员会正式登记，开展多轮专家评审并通过地方科技伦理审查督查，发布《人形机器人科技伦理治理白皮书》，并在产品中落实用户自主控制与脆弱群体保护。 在行业共治方面，优必选牵头或参与29项伦理安全相关标准研制，筹建人形机器人伦理治理专项工作组，开展40余次外部交流并签署多项自律倡议。 在公众科普方面，优必选推进素养实践教育基地申报建设，结合教育课程和研学活动提升公众对机器人功能、能力边界及风险的认知。",
-      "summary_zh": "优必选围绕国家科技伦理委员会人工智能伦理分委员会发布的《智能机器人研发伦理指引》，通过研发治理、行业共治和公众科普三个层面积极推进科技伦理相关工作。 在研发治理方面，优必选完成全国首个企业级人工智能与机器人科技伦理委员会正式登记，开展多轮专家评审并通过地方科技伦理审查督查，发布《人形机器人科技伦理治理白皮书》，并在产品中落实用户自主控制与脆弱群体保护。 在行业共治方面，优必选牵头或参与29项伦理安全相关标准研制，筹建人形机器人伦理治理专项工作组，开展40余次外部交流并签署多项自律倡议。 在公众科普方面，优必选推进素养实践教育基地申报建设，结合教育课程和研学活动提升公众对机器人功能、能力边界及风险的认知。"
+      "summary": "At Tesla's 2026 annual shareholder meeting, Elon Musk praised China's manufacturing sector and stated that Tesla's main competitors in scaled robot production are located in China. Musk noted he knows of no company outside China with the capacity to mass-produce robots. He emphasized that the hardest part of the Optimus humanoid robot is scaling production, which is 10 to 100 times harder than designing a prototype. Addressing an investor's point about harmonic drives, Musk acknowledged the challenge and stated Tesla is redesigning manufacturing processes for certain parts, noting the company may need to design nearly all production equipment itself to reach an annual output of 10 million robots. Tesla is currently building an Optimus production line in Fremont with a target annual capacity of 1 million units, aiming for volume production by the fourth quarter of 2027.",
+      "summary_zh": "在特斯拉2026年的年度股东大会上，马斯克赞扬了中国的制造业，并表示特斯拉在机器人规模化生产方面的主要竞争对手都在中国。 马斯克指出，他不知道中国以外有哪家公司具备大规模生产机器人的能力。 他强调，Optimus人形机器人最困难的部分是实现规模化量产，这比设计原型机难10到100倍。 针对投资者关于谐波减速器的观点，马斯克承认了这一挑战，并表示特斯拉正在重新设计某些零部件的制造工艺，并指出为了实现年产1000万台机器人的目标，公司几乎需要自行设计所有的生产设备。 特斯拉目前正在弗里蒙特建造一条目标年产能为100万台的Optimus生产线，计划在2027年第四季度实现量产。"
     },
     {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T19:33:45+09:00",
-      "headline": "AI机器人周报：小米、宇树等正将研发中心搬去二线城市；乐聚智能IPO中止满两月尚未恢复审核；何小鹏称IRON售价超30万，利润率约50%…",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T13:43:30+09:00",
+      "headline": "Counterpoint发布Q3人形机器人追踪数据，宇树第二",
       "source": "Sohu",
-      "url": "https://m.sohu.com/a/1109996645_350699?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "url": "https://m.sohu.com/a/1110271670_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "小米和宇树等企业正将研发中心搬迁至二线城市。 乐聚智能IPO中止满两月且尚未恢复审核。 小鹏汽车相关负责人称IRON售价超过30万元，利润率约50%。 安克创新两款充电宝的3C证书被暂停。 宇树机器人进入美国达人秀总决赛但未夺冠。 腾讯混元研究员谭旭加入智元机器人。 优必选发布Walker S3，支持30秒不断电换电。 众擎发布两款基础模型、巡检方案和全身遥操平台。 小鹏人形机器人IRON采用纯视觉方案。 小米发布机器人多视角编辑模型U1。",
-      "summary_zh": "小米和宇树等企业正将研发中心搬迁至二线城市。 乐聚智能IPO中止满两月且尚未恢复审核。 小鹏汽车相关负责人称IRON售价超过30万元，利润率约50%。 安克创新两款充电宝的3C证书被暂停。 宇树机器人进入美国达人秀总决赛但未夺冠。 腾讯混元研究员谭旭加入智元机器人。 优必选发布Walker S3，支持30秒不断电换电。 众擎发布两款基础模型、巡检方案和全身遥操平台。 小鹏人形机器人IRON采用纯视觉方案。 小米发布机器人多视角编辑模型U1。"
+      "summary": "12月4日消息，根据Counterpoint Research人形机器人追踪数据，2026年第三季度全球人形机器人出货量突破16000台，带动全年累计出货量超过38000台。 消费与在线服务部署场景贡献了绝大部分增量。 2026年第三季度，智元以28.8%的出货份额位居全球第一，其在长隆主题公园的部署规模预计年底扩展至约1000台，并与龙旗科技、均胜电子合作推进工业场景；宇树科技以26.1%的份额位列第二，核心出货主力为G1系列，在科研教育与开发者社群中具先发优势，但商业服务类客户比较少，需求仍以小批量娱乐与研究采购为主。",
+      "summary_zh": "12月4日消息，根据Counterpoint Research人形机器人追踪数据，2026年第三季度全球人形机器人出货量突破16000台，带动全年累计出货量超过38000台。 消费与在线服务部署场景贡献了绝大部分增量。 2026年第三季度，智元以28.8%的出货份额位居全球第一，其在长隆主题公园的部署规模预计年底扩展至约1000台，并与龙旗科技、均胜电子合作推进工业场景；宇树科技以26.1%的份额位列第二，核心出货主力为G1系列，在科研教育与开发者社群中具先发优势，但商业服务类客户比较少，需求仍以小批量娱乐与研究采购为主。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T13:18:30+09:00",
+      "headline": "马斯克：量产机器人对手都在中国",
+      "source": "汽车之家",
+      "url": "https://chejiahao.autohome.com.cn/info/27041765",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "特斯拉年度股东大会上，马斯克直言能大规模量产机器人的对手都在中国，且目前不知道中国以外有哪家企业具备大规模生产机器人的能力。 马斯克表示自己是中国的忠实粉丝，特斯拉只是希望在美国制造产品。 他指出Optimus人形机器人最难的是规模化量产，难度可能比原型机高出不少，特斯拉正在重新设计部分零部件制造工艺，并规划在弗里蒙特工厂建设年产能100万台的生产线。 马斯克预计2027年第四季度实现规模化生产，并从长期看预计Optimus将贡献特斯拉约80%的营收。",
+      "summary_zh": "特斯拉年度股东大会上，马斯克直言能大规模量产机器人的对手都在中国，且目前不知道中国以外有哪家企业具备大规模生产机器人的能力。 马斯克表示自己是中国的忠实粉丝，特斯拉只是希望在美国制造产品。 他指出Optimus人形机器人最难的是规模化量产，难度可能比原型机高出不少，特斯拉正在重新设计部分零部件制造工艺，并规划在弗里蒙特工厂建设年产能100万台的生产线。 马斯克预计2027年第四季度实现规模化生产，并从长期看预计Optimus将贡献特斯拉约80%的营收。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T13:15:00+09:00",
+      "headline": "中国首个深海机器人研究院成立，陈晓博任院长",
+      "source": "紫牛新闻",
+      "url": "https://www.yzwb.net/news/ch/202612/t20261204_419110.html",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "11月27日，哈尔滨工程大学深海机器人研究院成立，这是由国家队成立的中国首个深海机器人研究院，由世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 研究院聚焦深海机器人、新概念海洋机器人、深海信息和感知、深海资源探索等前沿方向。 10余位海洋领域两院院士出席见证。 同期，全球首个海洋通用基座大模型“沧穹 CEORION”发布。 常态化深海作业在控制、通信、耐压等环节仍是难题，人类直接视觉观测过的海底占比不到0.001%。 陈晓博拥有丰富科研经历与百余项专利，曾主导20余项国家级和省部级重大专项。",
+      "summary_zh": "11月27日，哈尔滨工程大学深海机器人研究院成立，这是由国家队成立的中国首个深海机器人研究院，由世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。 研究院聚焦深海机器人、新概念海洋机器人、深海信息和感知、深海资源探索等前沿方向。 10余位海洋领域两院院士出席见证。 同期，全球首个海洋通用基座大模型“沧穹 CEORION”发布。 常态化深海作业在控制、通信、耐压等环节仍是难题，人类直接视觉观测过的海底占比不到0.001%。 陈晓博拥有丰富科研经历与百余项专利，曾主导20余项国家级和省部级重大专项。"
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T18:34:00+09:00",
-      "headline": "中国地平线发布人形机器人全身控制模型HoloMotion-2",
-      "source": "维度网",
-      "url": "https://www.wedoany.com/shortnews/533984.html",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "中国地平线机器人实验室于12月1日发布人形机器人生成式全身控制基础模型HoloMotion-2，支持在同一控制模型下执行完整动作轨迹及低频、稀疏的身体部位控制指令。 该模型已与具身操作模型HoloBrain-0.5在宇树G1人形机器人上开展联合测试，其中开冰箱取水任务成功率为80%，衣物搬运与递送任务成功率为85%。 HoloMotion-2采用Transformer稀疏先验编码、潜变量路由混合专家及流匹配解码架构，并引入可微世界模型开展闭环强化学习训练。 在动作跟踪性能测试中，HumanTracker评测平均成功率为76.78%，平均关节位置误差由0.1231弧度降至0.0580弧度。 在宇树G1真机测试中，两项自主移动操作任务各开展20次测试，开冰箱取水成功16次，衣物搬运与递送成功17次。 研究团队还完成了单腿踩踏垃圾桶踏板与上肢投递动作协同控制测试，并在乒乓球真机测试中实现最长连续18次回球。 地平线已形成覆盖空间感知、操作规划及全身运动控制的三类具身智能基础模型。",
-      "summary_zh": "中国地平线机器人实验室于12月1日发布人形机器人生成式全身控制基础模型HoloMotion-2，支持在同一控制模型下执行完整动作轨迹及低频、稀疏的身体部位控制指令。 该模型已与具身操作模型HoloBrain-0.5在宇树G1人形机器人上开展联合测试，其中开冰箱取水任务成功率为80%，衣物搬运与递送任务成功率为85%。 HoloMotion-2采用Transformer稀疏先验编码、潜变量路由混合专家及流匹配解码架构，并引入可微世界模型开展闭环强化学习训练。 在动作跟踪性能测试中，HumanTracker评测平均成功率为76.78%，平均关节位置误差由0.1231弧度降至0.0580弧度。 在宇树G1真机测试中，两项自主移动操作任务各开展20次测试，开冰箱取水成功16次，衣物搬运与递送成功17次。 研究团队还完成了单腿踩踏垃圾桶踏板与上肢投递动作协同控制测试，并在乒乓球真机测试中实现最长连续18次回球。 地平线已形成覆盖空间感知、操作规划及全身运动控制的三类具身智能基础模型。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T16:12:38+09:00",
-      "headline": "王兴兴最新判断：家庭机器人是下一站，模型泛化、算力与数据是关键卡点",
+      "published_at": "2026-12-03T00:48:19+09:00",
+      "headline": "中签率0.0181%！宇树科技今天打新，机器人产业链迎来估值锚点",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2549052",
+      "url": "https://www.cls.cn/detail/2450388",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "在2026年11月30日举行的第九届中国企业论坛上，王兴兴分享了对机器人产业的几项核心判断。 他表示，未来几年机器人在家庭场景的落地空间和发展速度可能会超过其他行业。 当前困扰机器人大规模推广的核心问题是泛化能力不足，原因在于AI模型输出指令到控制机器人硬件执行动作的最后环节存在误差且尚未动态修正。 他预测明后年很有希望将一台机器人放到80%左右的陌生场景里，靠语音指令就能完成80%的任务。 随着AI能力增强，未来最重要的是数据和算力，算力上下游产业链将成为前景最好的产业。 他指出当前芯片产能远远不够，并计划通过边缘-云端协同的算力网络将单台机器人的训练成本降低至万元级。 此外，国家市场监督管理总局公布的无条件批准经营者集中案件列表中，中国石油集团昆仑制造有限公司与宇树科技股份有限公司、北京泛界智能科技有限公司新设合营企业案正式获批，三方将共同控制该经营主体，聚焦工业具身智能机器人解决方案。",
-      "summary_zh": "在2026年11月30日举行的第九届中国企业论坛上，王兴兴分享了对机器人产业的几项核心判断。 他表示，未来几年机器人在家庭场景的落地空间和发展速度可能会超过其他行业。 当前困扰机器人大规模推广的核心问题是泛化能力不足，原因在于AI模型输出指令到控制机器人硬件执行动作的最后环节存在误差且尚未动态修正。 他预测明后年很有希望将一台机器人放到80%左右的陌生场景里，靠语音指令就能完成80%的任务。 随着AI能力增强，未来最重要的是数据和算力，算力上下游产业链将成为前景最好的产业。 他指出当前芯片产能远远不够，并计划通过边缘-云端协同的算力网络将单台机器人的训练成本降低至万元级。 此外，国家市场监督管理总局公布的无条件批准经营者集中案件列表中，中国石油集团昆仑制造有限公司与宇树科技股份有限公司、北京泛界智能科技有限公司新设合营企业案正式获批，三方将共同控制该经营主体，聚焦工业具身智能机器人解决方案。"
+      "summary": "宇树科技正式开启申购，发行价定为150.80元/股，发行股份数量为4044.6434万股，对应上市时市值约609.93亿元，预计募集资金总额约60.99亿元。 网上最终发行数量为970.7000万股，网上发行最终中签率为0.01809759%。 宇树董事长王兴兴表示公司2025年已实现人形机器人出货量全球第一。 创始人王兴兴合计持股比例超33. %，个人身家超过203亿元；美团系持股9.65%为最大外部机构股东，小米、腾讯、阿里、字节及多方国资和产业基金也参与投资。 科创板年内新股首日涨幅与打新收益表现显著，但内部分化及估值高企带来的波动也在加剧。",
+      "summary_zh": "宇树科技正式开启申购，发行价定为150.80元/股，发行股份数量为4044.6434万股，对应上市时市值约609.93亿元，预计募集资金总额约60.99亿元。 网上最终发行数量为970.7000万股，网上发行最终中签率为0.01809759%。 宇树董事长王兴兴表示公司2025年已实现人形机器人出货量全球第一。 创始人王兴兴合计持股比例超33. %，个人身家超过203亿元；美团系持股9.65%为最大外部机构股东，小米、腾讯、阿里、字节及多方国资和产业基金也参与投资。 科创板年内新股首日涨幅与打新收益表现显著，但内部分化及估值高企带来的波动也在加剧。"
     },
     {
-      "date": "2026.12.02",
-      "published_at": "2026-12-02T10:13:32+09:00",
-      "headline": "人形机器人出口管制12月29日落地 宇树股价早盘跌逾8%",
-      "source": "亿邦动力",
-      "url": "https://www.ebrun.com/20261202/727531.shtml",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "中国商务部与海关总署于周一晚间发布联合公告，宣布自12月29日起对人形机器人及相关的专门技术知识实施出口管制，主要依据国家安全，指向可能被他国用于军民两用用途的物项，清单内机器人的出口需要向商务部申请许可证。 管制以重量为首要门槛，覆盖带腿或轮式移动、含电池重量不低于80公斤（约177磅）或不含电池不低于65公斤的机器人，以及能在131华氏度（约55摄氏度）以上高温或零下22华氏度（约零下30摄氏度）及以下低温环境中运行、移动速度超过规定标准的机器人和特定类型的机器人关节。 新规还覆盖相关软件与技术，包括数据采集与模型训练系统，以及面向带腿机器人和具备灵巧手能力机器人的操作系统。 宇树科技官网显示其R1人形机器人含电池重量不足30公斤。 公告发布后，宇树股价周二早盘跌逾8%，优必选股价下跌超过3%，同期中国市场整体走走弱。 美国联邦通信委员会曾在7月底宣布出于网络安全担忧限制从外国进口人形机器人及其他先进机器人设备。",
-      "summary_zh": "中国商务部与海关总署于周一晚间发布联合公告，宣布自12月29日起对人形机器人及相关的专门技术知识实施出口管制，主要依据国家安全，指向可能被他国用于军民两用用途的物项，清单内机器人的出口需要向商务部申请许可证。 管制以重量为首要门槛，覆盖带腿或轮式移动、含电池重量不低于80公斤（约177磅）或不含电池不低于65公斤的机器人，以及能在131华氏度（约55摄氏度）以上高温或零下22华氏度（约零下30摄氏度）及以下低温环境中运行、移动速度超过规定标准的机器人和特定类型的机器人关节。 新规还覆盖相关软件与技术，包括数据采集与模型训练系统，以及面向带腿机器人和具备灵巧手能力机器人的操作系统。 宇树科技官网显示其R1人形机器人含电池重量不足30公斤。 公告发布后，宇树股价周二早盘跌逾8%，优必选股价下跌超过3%，同期中国市场整体走弱。 美国联邦通信委员会曾在7月底宣布出于网络安全担忧限制从外国进口人形机器人及其他先进机器人设备。"
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "headline": "日本の現場力に期待 Qualcommがロボット開発拠点設立へ：半導体からソフトウェアまで提供（1/2 ページ）",
+      "source": "EE Times Japan",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/04/news041.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "クアルコムジャパンは、ロボット開発拠点「Qualcomm Japan Robotics Center（QJRC）」のオープニングセレモニーを開催した。 セレモニーには38のパートナー企業／団体から130人が参加した。 QJRCは東京近郊で候補地を検討中であり、日本のロボット産業が培ってきた技術や現場のノウハウを生かし、国内企業などとフィジカルAIの開発や実証に取り組む。 QualcommでExecutive Vice Presidentを務めるNakul Duggal氏は、自動車分野で培った技術や経験を生かせる点を説明した。 日本を選んだ理由として、ロボットの導入や活用に関するノウハウの蓄積と、システム全体で課題を解決する文化の2点を挙げている。 経済産業省の寺川聡氏は、2040年までに国内で1000万台のAIロボットの導入を目指していると説明した。 QJRCでは、半導体からソフトウェアまでを含むフルスタックの開発環境を提供し、米PickNik Roboticsの買収契約や「Qualcomm Dragonwing」などの技術を活用し、共同開発や実環境での検証を進める方針である。",
+      "summary_zh": "高通日本分公司クアルコムジャパン举办了机器人开发据点“Qualcomm Japan Robotics Center（QJRC）”的开所仪式，有来自38家合作伙伴企业及团体的130人参加。 QJRC目前正在东京近郊探讨候选地址，将利用日本机器人产业积累的技术与现场经验，与国内企业等共同开展物理AI的开发与验证。 高通公司执行副总裁Nakul Duggal解释称，可以将在汽车领域培育的技术和经验应用于物理AI。 选择日本作为据点的理由主要有两个：一是日本在机器人引入和应用方面的知识积累，二是系统性解决问题的文化。 经济产业省商务信息政策局AI机器人室长寺川聪解释称，日本的目标是在2040年前在境内引入1000万台AI机器人。 QJRC将提供涵盖从半导体到软件的全栈开发环境，利用收购美国PickNik Robotics的协议及“Qualcomm Dragonwing”等技术，推进共同开发与实际环境中的验证。"
+    },
+    {
+      "date": "2026.12.03",
+      "published_at": "2026-12-03T20:21:14+09:00",
+      "headline": "ホテル向けAIロボット・自動チェックインシステムを開発する香港Blue Pin社が大阪府に日本拠点を設立",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "url": "https://www.jetro.go.jp/invest/newsroom/2026/3ec40e5712d4c4bf.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "香港に本社を置くBlue Pin社は、ホテル向けの自動化ソリューションを開発するホテルテック企業であり、セルフチェックインや決済、ルームキー発行などを効率化するソリューションを提供している。 主力製品の「GSR」は非接触で処理するサービスロボットである。 2022年に香港のホテルで初の導入プロジェクトを実施し、豪州などにも展開、2024年にはIHG初のグローバル認定キオスクベンダーとなり、20以上の都市で100以上のホテル施設への導入実績を持つ。 日本の宿泊業界における人手不足や業務効率化のニーズを背景に、日本をアジア展開の重要市場と位置付け、2025年12月に大阪府に日本法人「Blue Pin Japan株式会社」を設立した。 ジェトロ対日投資・ビジネスサポートセンターが事業への推薦やオフィス紹介などを実施した。 同社のソリューション導入により、宿泊業界の省人化や生産性向上、観光産業全体のDX推進への貢献が期待されている。",
+      "summary_zh": "总部位于香港的Blue Pin是一家开发面向酒店的自动化解决方案的酒店科技企业，提供提高自助入住、结算及房门钥匙发放等效率的解决方案。 其主力产品“GSR”是进行非接触处理的服务机器人。 该公司于2022年在香港的酒店实施了首个引入项目并扩展至澳大利亚等海外市场，2024年成为IHG首个全球认证自助服务机供应商，在20多个城市的100多家酒店设施有引入业绩。 以日本住宿行业的人手不足和业务效率化需求为背景，该公司将日本定位为亚洲拓展的重要市场，于2025年12月在大阪府设立了日本法人“Blue Pin Japan株式会社”。 日本贸易振兴机构对日投资・商务支援中心实施了事业推荐及办公室介绍等工作。 随着其解决方案在日本国内酒店和商业设施的引入，有望为住宿行业的省人力化、生产力提升以及观光产业整体的数字化转型推进做出贡献。"
     },
     {
       "date": "2026.12.03",
@@ -134,63 +156,74 @@
       "url": "https://aismiley.co.jp/ai_news/asteria-redcliff-robot-partnership/",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "アステリアとレッドクリフは、ロボットソリューション事業における資本業務提携を締結した。 アステリアは米国子会社Asteria AI & Robotics Inc. を通じてレッドクリフのシリーズCラウンド（Final Close）に参加し株式を取得した。 両社は日本市場の利用環境に適した機体を選定し、導入前の検証から運用・保守までをワンストップで提供する。 市場ごとに役割を分担し、エンターテインメント市場はレッドクリフ、自治体を含む企業市場はアステリアが担当する。 さらに、複数台のロボットを協調させるソフトウェアや運用ツールを共同で研究・開発する方針である。",
-      "summary_zh": "Asteria与RedCliff就机器人解决方案业务缔结了资本与业务合作协议。 Asteria通过其美国子公司Asteria AI & Robotics Inc. 参与了RedCliff的C轮融资（Final Close）并取得了股份。 双方将选定适合日本市场使用环境的机体，提供从导入前验证到运营和维护的一站式解决方案。 双方按市场分工，娱乐市场由RedCliff负责，包含地方政府在内的企业市场由Asteria负责。 此外，双方还将共同研究与开发使多台机器人协同的软件及运营工具。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T16:05:07+09:00",
-      "headline": "三菱電機ビルソリューションズ、4地域でビル・ロボット連携サービスを発売へ",
-      "source": "Dellows News",
-      "url": "https://news.dellows.jp/1509213/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "三菱電機ビルソリューションズ株式会社は、ビル設備とサービスロボットを連携させる海外向けサービス「Building-Robot Integration Service」を2027年4月からマレーシア、シンガポール、タイ、台湾で発売する。 オフィスビルやホテル、共同住宅などを対象に、複数メーカーのサービスロボットとエレベーター、入退室管理システム、サイネージとの連携を実現する。 マレーシアの不動産開発会社Chin Hin Group Property Berhadの本社ビルにおける先行導入事例を踏まえ展開し、2027年度内にはビル管理システムと連携したロボット監視機能の提供を開始する予定である。",
-      "summary_zh": "三菱电机建筑解决方案株式会社将于2027年4月在马来西亚、新加坡、泰国和台湾推出面向海外的“Building-Robot Integration Service”服务，该服务可将建筑设备与服务机器人进行联动。 针对写字楼、酒店、公寓等建筑，实现多家制造商的服务机器人与电梯、门禁系统及标识牌的联动。 在参考马来西亚房地产开发商Chin Hin Group Property Berhad总部大楼的先行引入案例基础上进行推广，并计划于2027年度内开始提供与楼宇管理系统联动的机器人监控功能。"
-    },
-    {
-      "date": "2026.12.02",
-      "published_at": "2026-12-02T17:07:37+09:00",
-      "headline": "【資本業務提携】ロボットバンク、東証上場企業のパンチ工業とPhysical AIの社会実装を加速 ～日本発・次世代工場への第一歩。省力化を目指す共創プロジェクトが始動～",
-      "source": "PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000088.000097103.html",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "ロボットバンク株式会社とパンチ工業株式会社は、日本の製造現場の自動化および次世代スマートファクトリー化に向けた資本業務提携契約を締結した。 人間向けに作られた既存工場を改築することなく省力化することを目指し、第一歩としてパンチ工業の宮古工場に自動搬送ロボットを導入する。 両社は次世代ロボット製品の共同開発、既存製造現場を活用した実証と高度化、および国内外への事業展開の三つを共創の柱とする。 ロボットバンクのロボット企画・開発力とフィジカルAI実装力に、パンチ工業の精密加工技術と現場力を融合させ、次世代ロボットの事業化を目指す。",
-      "summary_zh": "机器人银行株式会社与冲工业株式会社就日本制造现场的自动化及次世代智能工厂化缔结了资本与业务合作协议。 旨在不对为人所建造的现有工厂进行改建的情况下实现省力化，作为第一步，将在冲工业的宫古工厂引入自动搬运机器人。 双方以次世代机器人产品的共同开发、利用现有制造现场的验证与高度化、以及国内外业务拓展为共创的三大支柱。 将机器人银行的机器人企划开发力与物理AI实现力，与冲工业的精密加工技术及现场能力相融合，旨在实现次世代机器人的商业化。"
-    },
-    {
-      "date": "2026.12.02",
-      "published_at": "2026-12-02T10:47:33+09:00",
-      "headline": "安川電機、人と働く15軸の双腕AIロボットを発売",
-      "source": "FabScene",
-      "url": "https://fabscene.com/new/news/yaskawa-motoman-next-nhc10de-dual-arm-ai-robot/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "安川電機は2026年12月1日、人と同じ作業場所で働ける双腕のAIロボット「MOTOMAN NEXT-NHC10DE」を発売した。 左右のアームと腰の回転を合わせた15軸で動き、片手で部品を持ちながらもう一方の手で組み立てる作業などの自動化を狙う。 アームは左右各7軸と腰旋回1軸で構成され、可搬質量は片腕10kg、最大到達距離は1091mmである。 胴体のカメラを「視覚」、アーム各軸のトルクセンサーを「力覚」として組み合わせ、対象物の状態や力をとらえながら作業を行う。 価格はオープン価格で、12月2〜4日にインテックス大阪で開催される「RoboNext2026」に出展される。",
-      "summary_zh": "安川电机于2026年12月1日发售了可在与人类相同作业场所工作的双臂AI机器人“MOTOMAN NEXT-NHC10DE”。 该机器人通过左右手臂与腰部旋转相结合的15轴进行动作，旨在实现单手拿零件、另一只手进行组装等作业的自动化。 手臂由左右各7轴与腰部旋转1轴组成，单臂承载质量为10kg，最大到达距离为1091mm。 通过将躯干的摄像头作为“视觉”、手臂各轴的扭矩传感器作为“力觉”进行结合，能够在捕捉对象物状态与力的同时进行作业。 价格为开放价格，并将于12月2日至4日在Intex大阪举办的机器人专业展“RoboNext2026”上展出。"
+      "summary": "アステリア株式会社と株式会社レッドクリフは、ロボットソリューション事業における資本業務提携を締結した。 アステリアは米国子会社を通じてレッドクリフのシリーズCラウンドに参加し株式を取得した。 人手不足の深刻化と生成AIの急速な進化を背景に、両社はロボットの選定から導入、運用・保守までを一貫して支援するソリューションの提供を目指す。 レッドクリフは多数の機体を制御・運用する技術を有し、アステリアはデータ連携ツールやAI/IoTプラットフォームを通じて企業システムとロボットをつなぐソフトウェアを提供する。 両社は日本市場の利用環境に適した機体を共同で選定し、市場ごとに役割を分担し、エンターテインメント市場はレッドクリフ、自治体を含む企業市場はアステリアが担当する。 さらに、複数台のロボットを協調させるソフトウェアや運用ツールを共同で研究・開発し、顧客ニーズや運用データを共有して製品選定やソフトウェアの改善に反映する方針である。",
+      "summary_zh": "阿斯特利亚株式会社与雷克利夫株式会社缔结了关于机器人解决方案业务的资本与业务合作协议。 阿斯特利亚通过美国子公司参与了雷克利夫的C轮融资并取得了股份。 以人手不足加剧与生成式AI快速发展为背景，两家公司旨在提供从机器人选型到引入、运营及维护提供一站式支持的解决方案。 雷克利夫拥有控制与运营多数机体的技术，阿斯特利亚则通过数据连接工具与AI/IoT平台提供连接企业系统与机器人的软件。 双方将共同评选适合日本市场使用环境的机体，并按市场分工，雷克利夫负责娱乐市场，包括地方自治体在内的企业市场由阿斯特利亚负责。 此外，双方将共同研究与开发使多台机器人协同的软件及运营工具，共享客户需求与运营数据并反映到产品选型与软件改善中。"
     },
     {
       "date": "2026.12.03",
       "published_at": "2026-12-03T12:50:45+09:00",
       "headline": "クアルコムが日本にロボット開発拠点をオープン。スマートホームとの関わりとは？",
       "source": "PHILE WEB",
-      "url": "http://www.phileweb.com/review/column/202612/03/3260.html",
+      "url": "https://www.phileweb.com/review/column/202612/03/3260.html",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "クアルコムジャパンは12月1日、東京で世界初のロボティクス特化型開発拠点「Qualcomm Japan Robotics Center（QJRC）」のオープニングイベントを開催した。 産業・IoT向け「Qualcomm Dragonwing」を軸に、ロボットが周囲を認識して自ら判断する開発環境を整える。 日本の製造現場にある自動化のノウハウを活かし、国内のパートナーと共同開発を進め、その知見を世界各地のロボティクスやフィジカルAI導入に展開する考えだ。 イベントではIQ6、IQ8、IQ9に加え最上位のIQ10シリーズの開発キットも展示された。 さらに、9月に買収契約を発表したPickNik Roboticsの「MoveIt Pro」と連携し、開発者による試作から商用導入までを支える開発環境を整えていく方針である。",
-      "summary_zh": "高通日本分公司于12月1日在东京举办了全球首个专注于机器人技术的开发中心“Qualcomm Japan Robotics Center”（QJRC）的开幕活动。 该中心以面向产业和物联网的“Qualcomm Dragonwing”为核心，构建使机器人能够感知周围环境并自主判断的开发环境。 高通计划利用日本制造现场积累的自动化专业知识，与国内合作伙伴推进共同开发，并将相关经验推广至全球各地的人形机器人和具身智能领域。 活动现场展示了IQ6、IQ8、IQ9以及最顶级的IQ10系列开发套件。 此外，高通还将结合于9月宣布收购协议的PickNik Robotics的“MoveIt Pro”软件，为开发者从原型制作到企业商业化引入提供开发环境支持。"
+      "summary": "クアルコムジャパンは12月1日、東京で世界初のロボティクス特化型開発拠点「Qualcomm Japan Robotics Center（QJRC）」のオープニングイベントを開催した。 産業・IoT向けの「Qualcomm Dragonwing」を軸に、日本の企業やスタートアップ、大学・研究機関と共同開発を進め、フィジカルAIの技術を検証して国内外へ展開する。 米クアルコムのナクル・デュガル氏は自動車や産業事業の経験を基盤に挙げ、アハメド・サデク氏はロボット制御から運用基盤までの4層のシステムを説明した。 また、買収契約を発表したPickNik RoboticsのMoveItを活用し、開発から商用導入までを支援する。 さらに、Dragonwingはスマートホームや家庭用ロボットなどのIoT領域にも広がっている。",
+      "summary_zh": "高通日本分公司于12月1日爱东京举行了全球首个专注于机器人技术的开发中心“Qualcomm Japan Robotics Center”（QJRC）的开幕活动。 该中心以面向产业及物联网的“Qualcomm Dragonwing”为核心，与日本企业、初创公司及大学研究机构推进共同开发，验证物理AI技术并向国内外推广。 高通的纳库尔·杜加尔列举了汽车及产业业务的经验作为基础，艾哈迈德·萨德克则解释了从机器人本体控制到运营基底的四层系统。 此外，通过利用已宣布收购协议的PickNik Robotics的MoveIt，支持从开发到商业化引入的环境。 同时，Dragonwing的应用也在向智能家居及家用机器人等物联网领域扩展。"
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T08:30:00+09:00",
+      "published_at": "2026-12-03T12:38:00+09:00",
+      "headline": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点 その狙いは",
+      "source": "ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261203_2000003678",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "米Qualcommの日本法人クアルコムジャパンは12月1日、東京都内で「Qualcomm Japan Robotics Center」（QJRC）の開式イベントを開催した。 QJRCは、AIでロボットを自律的に動かす「フィジカルAI」のロボット研究開発や人材育成を進めるため、日本の企業や大学などと協働する拠点である。 Qualcommで自動車やIoT、ロボティクスの事業を統括する上級副社長のナクル・ドゥガル氏によれば、同社が1つの特定の国に向けてこうした開発拠点を設けるのは今回が初めてである。 ドゥガル氏は、日本が20年以上にわたってロボティクス分野をリードし、政府が2040年までにAIロボット1000万台の国内導入を目標に掲げている点に触れ、日本の製造業などが長年蓄えてきた知見がフィジカルAIの実用化に不可欠であると述べた。",
+      "summary_zh": "美国高通的日本法人高通日本于12月1日在东京都内举行了“Qualcomm Japan Robotics Center”（QJRC）的开所活动。 QJRC是为推进利用AI使机器人自主运转的“物理AI”机器人研发及人才培养，与日本企业及大学等合作的基地。 根据高通负责汽车、物联网及机器人业务的高级副总裁纳库尔·杜加尔所说，该公司针对一个特定国家设立此类开发基地尚属首次。 杜格尔提及日本在机器人领域领先了20多年，且政府已提出到2040年在国内引入1000万台AI机器人的目标，并表示日本制造业等长期积累的知见对于物理AI的实用化是不可或缺的。"
+    },
+    {
+      "date": "2026.12.03",
+      "published_at": "2026-12-03T08:35:09+09:00",
       "headline": "「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由",
-      "source": "ITmedia",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
+      "source": "Infoseek",
+      "url": "https://news.infoseek.co.jp/amp/article/itmedia_news_202612032000003652/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Donuts Robotics held the Donuts Conference 2026 in Tokyo on December 2, introducing a prototype offline inference-optimized AI chip named the donut Gamma chip designed to run on humanoid robots like cinnamon. Developed with researchers Taito Ono, Reona Hidoki, and Yuto Tanaka, the chip uses complex neural networks to reduce data movement, achieving high processing speed and low power consumption. Testing on an FPGA prototype showed a token generation speed about 6 times faster than NVIDIA's H100 and energy efficiency reported at 485 tokens per joule. The chip will incorporate PUF and PQC for hardware security against hacking. Donuts Robotics plans to test the chip on its own robots within about a year and explore mass production within 2 to 3 years.",
-      "summary_zh": "株式会社Donuts Robotics于12月2日在东京日比谷东京中城举行了“Donuts Conference 2026”，发布了面向人形机器人等设备的离线推理专用AI芯片“donut Gamma chip”的试作品。 该芯片由小野泰助社长、日置玲於奈及田中悠斗等人共同推进，采用复数神经网络以减少内存读取量，从而提升处理速度并降低功耗。 在FPGA试作版测试中，其词元生成速度约为NVIDIA H100的6倍，能效达到485词元每焦耳，且量产版功耗预计控制在15至25W。 为应对硬件遭黑客攻击的风险，该芯片计划集成PUF与PQC技术。 该公司计划在约1年内将试作芯片搭载于cinnamon 2等自有机器人上，并在未来2至3年内探讨量产化。"
+      "summary": "On December 2, 2026, Tokyo-based robotics startup Donuts Robotics hosted the Donuts Conference 2026 at Tokyo Midtown Hibiya, unveiling a prototype of its inference-focused AI chip, the donut Gamma chip, designed for offline robot operation. The chip uses a complex neural network calculation method to reduce memory data reads, achieving high processing speed and low power consumption. Tested on an FPGA prototype with the SmolLM2-360M model, the Gamma chip generated 4,834 tokens per second compared to 795 for Nvidia's H100, and achieved an energy efficiency of 485 tokens per joule versus 2.1 to 9.8 for Jetson Thor, leading the company to estimate that mass-produced versions will reduce energy per token to about one-twentieth of Thor. The chip targets an estimated power consumption of 15 to 25W for mass-produced versions and incorporates PUF and PQC technologies for security and hacking resistance. President Taisuke Ono, along with Ryodan Systems CEO Reona Hiki and Fore CEO Yuto Tanaka, discussed development objectives, emphasizing that enhanced security and offline autonomy help mitigate critical physical safety risks associated with humanoid robot hacking.",
+      "summary_zh": "2026年12月2日，东京机器人初创公司Donuts Robotics在东京中城日比谷举办“Donuts Conference 2026”会议，发布了一款专为机器人离线运行设计的推理特化型AI芯片“donut Gamma chip”试作品。 该芯片采用复数神经网络计算方式减少内存数据读取量，以实现高速化和省电化。 在FPGA试作品上使用SmolLM2-360M模型的测试显示，其令トークン生成速度达到每秒4834个，而Nvidia的H100为每秒795个；在能源效率方面，其每焦耳生成的トークン数为485，而Nvidia的Jetson Thor为2.1到9.8，该公司据此推测量产版将把生成1个トークン所需的能量降至Thor的约20分之一。 量产版的功耗预计为15到25W，并且该芯片计划内置PUF和PQC技术以增强防黑客和防篡改能力。 社长小野泰助与Ryodan Systems首席执行官日置玲於奈及フォアー代表田中悠斗共同登台，探讨了开发背景，并强调提高安全性和离线自主性有助于消除人形机器人遭受黑客攻击所带来的严重物理安全风险。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T19:56:12+09:00",
+      "headline": "China unveils a humanoid robot soldier",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/video/shorts/china-unveils-a-humanoid-robot-soldier-274643525519",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "NBC News reported a news segment lineup mentioning that China has unveiled a humanoid robot soldier, alongside other news items covering topics such as Jared Kushner's book, a petrochemical plant fire in Argentina, the Jonas Brothers and Disney Cruise Line announcing JonasCon, California farmers facing $100 million in flood damage, a tourist injured in a crocodile attack in Mexico, an unconscious man rescued from train tracks in Vietnam, Aikman leaving ESPN, a New Jersey murder case, rehabilitated bears released in Colorado, a body found in Arizona floodwaters, Senator Warren questioning Huang's statements, EU naval forces boarding a tanker, a GOP senator stating Nvidia CEO Jensen Huang needs a babysitter, Jensen Huang's testimony before Congress regarding Alice Huang, AI software combating online hate against athletes, the opening of a wildlife crossing in California, and Jensen Huang facing bipartisan questioning in the Senate.",
+      "summary_zh": "NBC News播报了一则新闻节目大纲，其中提到中国已公开一款人形机器人士兵，并涵盖了其他多项新闻内容，包括贾里德·库什纳的书籍相关诉讼、阿根廷石化厂的大火、乔纳斯兄弟与迪士尼邮轮宣布举办JonasCon、加州农民面临100 million美元的洪水损失、一名游客在墨西哥海滩遭遇鳄鱼袭击受伤、越南铁路上一名意识不清的男子获救、艾克曼将不再重返ESPN、新泽西州谋杀案、科罗拉多州放归康复熊、亚利桑那州洪水冲走的车辆中发现遗体、沃伦参议员对黄仁勋言论的可信度提出质疑、欧盟海军登上一艘疑似俄罗斯影子舰队的油轮、共和党参议员称Nvidia首席执行官黄仁勋需要一个保姆、黄仁勋向国会透露的关于爱丽丝·黄的信息、利用AI软件打击针对运动员的网络仇恨、加州启用全球最大的野生动物通道，以及黄仁勋在参议院听证会上面临两党质询。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T16:44:03+09:00",
+      "headline": "Tesla Optimus Robots: 2025 Delivery Launch, 1M Annual Production Target, Elon Musk Claims Zero Global Rivals",
+      "source": "36氪",
+      "url": "https://eu.36kr.com/en/p/4097562911835394",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "At the 2026 Tesla Annual General Meeting, Elon Musk announced that Tesla Optimus humanoid robots are scheduled for official user delivery in about a year, with large-scale mass production targeted for the fourth quarter of next year, aiming for an annual production capacity of 1 million units at the Fremont Factory. Musk noted that high-dexterity durable hands and mechatronic reliability are major technical hurdles, while supply chain constraints require 14 million harmonic reducers for 1 million units, representing six times the current global output. Additionally, Tesla plans to discontinue the Cybertruck to reallocate engineering and manufacturing resources toward the steering-wheel-free Cybercab, FSD V15, the Terafab wafer facility, and 100GW solar production capacity, with Cybercab small batch deliveries expected to begin in the current month.",
+      "summary_zh": "在2026年特斯拉年度股东大会上，埃隆·马斯克宣布特斯拉Optimus人形机器人计划在大约一年后正式向用户交付，并在明年第四季度实现大规模量产，弗里蒙特工厂正着手建设年产100万台的目标生产线。 马斯克指出，高耐用性高灵敏度灵巧手的开发以及机电系统可靠性的提升是目前最大的技术挑战，而供应链方面，生产100万台Optimus总共需要1400万个谐波减速器，相当于当前全球总产量的6倍。 此外，特斯拉决定停产Cybertruck，将工程与制造资源全面转向无方向盘的Cybercab、FSD V15、Terafab晶圆厂以及100GW太阳能生产能力，Cybercab预计在本月开始小批量交付。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T13:25:57+09:00",
+      "headline": "Global Humanoid Robot Shipments Top 16,000 Units in Q3 2026 as Service Scenarios Become the Main Growth Driver",
+      "source": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "According to Counterpoint Research, global humanoid robot shipments exceeded 16,000 units in Q3 2026, bringing cumulative shipments for the year past 38,000 units, with service scenarios acting as the primary growth driver. AGIBOT led the quarter with a 28.8% shipment share, followed by Unitree at 26.1%, UBTECH at 19.8%, Booster Robotics at 5.3%, and Galbot at 5.0%, with the top five vendors accounting for 85% of global shipments. AGIBOT expanded deployments in service and guidance, including theme parks, and advanced in industrial accounts with Longcheer Technology and Joyson Electronics. Unitree's G1 series drove shipments primarily for research, education, and developer communities. UBTECH rose to third place supported by its bionic lineup for service applications alongside its Walker S series targeting manufacturing. Booster Robotics maintained deployment in developer and education sectors, while Galbot scaled retail deployments such as its Galaxy Space Capsule and smart pharmacy collaboration with Meituan.",
+      "summary_zh": "根据Counterpoint Research的数据，2026年第三季度全球人形机器人出货量超过16000台，推动2026年累计出货量超过38000台，服务场景成为主要的增长驱动力。 AGIBOT以28.8%的出货份额领跑本季度，其次是宇树科技占26.1%，优必选占19.8%，Booster Robotics占5.3%，Galbot占5.0%，前五大厂商占全球出货量的85%。 AGIBOT扩大了其在服务和导引领域的部署（包括主题公园），并在与龙旗科技和均胜电子的合作中推进了工业领域的应用。 宇树科技的出货量主要由G1系列驱动，面向研究、教育和开发者社群。 优必选凭借面向服务应用的新仿生系列产品升至第三位，其Walker S系列则主要面向制造领域。 Booster Robotics的出货基数位于开发者、教育和机器人竞赛领域，而Galbot则扩大了零售部署，如其“银河太空舱”无人零售形态以及与美团合作的智能药房。"
     },
     {
       "date": "2026.12.04",
@@ -200,41 +233,8 @@
       "url": "https://www.quiverquant.com/news/Asylon+Robotics+and+Agility+Robotics+Win+U.S.+Air+Force+SBIR+Contract+to+Deploy+Digit+for+Autonomous+Aircraft+Inspections",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Asylon Robotics has secured a multi-million-dollar SBIR Direct-to-Phase II contract from the U. S. Air Force to integrate Agility Robotics' Digit humanoid robot into autonomous aircraft inspections. The 18-month project will deploy Digit alongside drones and quadruped robots at Robins Air Force Base in Georgia, using Asylon's DroneIQ command-and-control platform to coordinate operations. The initiative aims to reduce aircraft inspection times and improve operational readiness. Asylon has completed over 450,000 missions at U. S. Air Force facilities. Meanwhile, Agility Robotics' parent stock AGLIT has experienced insider sales of 600,000 shares totaling approximately $5,046,000 by V GP, LLC DCVC over the past six months, alongside three recent buy ratings from Wall Street firms.",
-      "summary_zh": "Asylon Robotics获得美国空军授予的数百万美元SBIR Direct-to-Phase II合同，将整合Agility Robotics的Digit人形机器人用于自主飞机检查。 这项为期18个月的项目将在佐治亚州的罗宾斯空军基地进行，使用Asylon的DroneIQ指挥控制平台协调空中与地面机器人，旨在缩短飞机检查时间并提高战备状态。 Asylon此前在美军设施完成了超过450,000次任务。 与此同时，Agility Robotics母公司的股票在过去6个月内遭到内部人士V GP, LLC DCVC减持60万股，估值约为$5,046,000美元，华尔街则对其发出了3次买入评级。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T03:22:00+09:00",
-      "headline": "XPeng CEO Prices Its Humanoid Robot Above $45,000, Sees 50% Margin",
-      "source": "Electric Vehicles",
-      "url": "https://eletric-vehicles.com/xpeng/xpeng-ceo-prices-its-humanoid-robot-above-45000-sees-50-margin/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "XPeng founder and CEO He Xiaopeng announced that the company will price its Iron humanoid robot above 300,000 yuan ($45,100), targeting a profit margin of about 50%, and predicts that robots will generate more revenue than cars within three to five years. Approximately 98% of the robots in XPeng's current production plan are allocated to external commercial partners rather than internal operations, with initial deployments as shopping guides and museum tour guides. Hardware mass production is scheduled for January 2027, with store training in the first quarter and official launches in the second quarter, followed by overseas showroom deployment in the second half of 2027. XPeng delivered 118,390 vehicles in the third quarter, reporting a net loss of 0.87 billion yuan ($131 million) and revenue of 24.28 billion yuan ($3.65 billion).",
-      "summary_zh": "小鹏汽车创始人兼CEO何小鹏宣布，其Iron人形机器人售价将在30万元人民币（$45,100美元）以上，预计利润率约为50%，并预测机器人业务在三到五年内带来的收入将超过汽车主业。 当前生产计划中约98%的机器人将提供给外部商业合作伙伴，初期应用于导购和博物馆导览等角色。 Iron的硬件计划于2027年1月进入量产，第一季度在店内进行训练并在第二季度正式发布，海外展厅部署则安排在2027年下半年。 小鹏汽车在第三季度交付了118,390辆汽车，净亏损0.87 billion人民币（$131 million美元），营收达24.28 billion人民币（$3.65 billion美元）。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T06:28:46+09:00",
-      "headline": "Let’s Get Physical (AI) with Humanoid Robotics",
-      "source": "EE Times",
-      "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "The tech industry is experiencing a significant shift toward humanoid robotics and physical AI, expanding from traditional factory automation to autonomous systems embedded with intelligence. Events such as Synaptics' Tech Day, Infineon's OktoberTech, Qualcomm's Dragonwing IoT day, and electronica 2026 in Munich highlighted advancements in sensors, battery power density, and edge computing. Qualcomm's Nakul Duggal noted that the maturation and convergence of automotive electrification, autonomous driving sensing, and AI models have enabled robotics manufacturing. Additionally, companies like Synaptics are launching edge AI MCUs with multimodal compute, while industry discussions emphasize shifting momentum toward edge and physical AI to manage token costs and power budgets.",
-      "summary_zh": "科技行业正朝着人形机器人与物理AI方向大幅迈进，应用场景从传统的工厂自动化扩展至内嵌智能的自主系统。 Synaptics技术日、英飞凌OktoberTech、高通Dragonwing物联网日以及慕尼黑electronica 2026等展会和会议凸显了传感器、电池功率密度与边缘计算的进展。 高通的Nakul Duggal指出，汽车电气化、自动驾驶感测及AI模型这三个维度的技术成熟与融合，推动了机器人制造能力的出现。 此外，Synaptics等公司推出了具备多模态计算功能的边缘AI微控制器，行业讨论亦强调发展重心正转向边缘和物理AI以控制词元成本和功耗预算。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T04:37:17+09:00",
-      "headline": "Mitsubishi Estate Begins Testing AgiBot Humanoid Robots for Logistics Operations",
-      "source": "AI Insider",
-      "url": "https://theaiinsider.tech/2026/12/03/mitsubishi-estate-begins-testing-agibot-humanoid-robots-for-logistics-operations/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "Mitsubishi Estate and the Tokyo Marunouchi Innovation Platform have initiated testing of AgiBot humanoid robots in Japan, in collaboration with INSOL-HIGH and Fuyo General Lease, to evaluate cargo handling and human-robot collaboration in logistics operations. The trials run from November 16 through late February 2027, utilizing AgiBot's bipedal A3 Ultra and wheeled G2 humanoids at Mitsubishi Estate's headquarters, LogiCross facilities, and the Tokyo Ryutsu Center. The A3 Ultra stands 174 centimeters tall, weighs 60 kilograms, and carries 1 kilogram per arm, while the G2 weighs 185 kilograms, supports an adjustable height between 123 and 180 centimeters, and carries 5 kilograms per arm, with both models offering a four-hour operating time. The project aims to assess safety, work quality, efficiency, and costs to integrate robotics into logistics operations.",
-      "summary_zh": "三菱地所与东京丸之内创新平台（TMIP）已在日本开始测试AgiBot人形机器人，以评估其在物流作业中处理货物及与人类安全协作的能力。 该测试与INSOL-HIGH及芙蓉综合租赁合作，于11月16日至2027年2月下旬在三菱地所总部、LogiCross物流设施及东京流通中心展开。 测试采用AgiBot的双足A3 Ultra和轮式G2两款人形机器人，其中A3 Ultra高174厘米、重60公斤、单臂承重1公斤；G2重185公斤、高度可调为123至180厘米、单臂承重5公斤，两款机型的最长运行时间均为四小时。 该项目旨在评估安全性、工作质量、效率和成本，以便将机器人技术引入物流设施。"
+      "summary": "Asylon Robotics has secured a multi-million-dollar SBIR Direct-to-Phase II contract from the U. S. Air Force to integrate Agility Robotics' Digit humanoid robot into autonomous aircraft inspections. The 18-month project will deploy Digit alongside drones and quadruped robots, coordinated by Asylon's DroneIQ command-and-control platform at Robins Air Force Base in Georgia, aiming to reduce inspection times by up to 50% and enhance operational readiness. The initiative highlights defense logistics applications for advanced robotics while allowing human personnel to manage more complex tasks. Concurrently, financial and market data regarding Agility Robotics ($AGLT) noted that insiders traded stock twice in the past six months, with V GP, LLC DCVC selling 600,000 shares for an estimated $5,046,000, while Wall Street analysts from BTIG, Citigroup, and TD Cowen issued buy ratings in recent months.",
+      "summary_zh": "Asylon Robotics获得美国空军授予的数百万美元SBIR Direct-to-Phase II合同，将Agility Robotics的Digit人形机器人集成用于自主飞机检查。 这个为期18个月的项目将在佐治亚州罗宾斯空军基地把Digit与无人机和四足机器人共同部署，由Asylon的DroneIQ指挥控制平台进行协调，旨在将检查时间最多缩短50%并提高作战准备状态。 该计划突显了先进机器人技术在国防后勤中的应用，同时使人员能够专注于更复杂的任务。 与此同时，有关Agility Robotics（$AGLT）的财务和市场数据显示，内部人士在过去6个月内在公开市场上进行了2次股票交易，其中V GP, LLC DCVC出售了600000股，估计价值5046000美元，而来自BTIG、花旗集团和TD Cowen的华尔街分析师在最近几个月内发布了买入评级。"
     }
   ]
 }
