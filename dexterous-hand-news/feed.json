@@ -1,18 +1,84 @@
 {
   "kind": "hand",
-  "updated_at": "2026-12-09T16:35:16.405145+09:00",
+  "updated_at": "2026-12-10T20:11:47.140121+09:00",
   "status": {
-    "state": "ok",
-    "checked_at": "2026-12-09T16:35:16.405145+09:00",
-    "latest_article_at": "2026-12-09T02:25:00+09:00",
+    "state": "partial",
+    "checked_at": "2026-12-10T20:11:47.140121+09:00",
+    "latest_article_at": "2026-12-10T12:49:50+09:00",
     "articles": 8,
     "sections": {
       "Global": 8
     },
     "shortfalls": {},
-    "translations_missing": 0
+    "translations_missing": 2
   },
   "articles": [
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T12:49:50+09:00",
+      "headline": "迪拜首秀出圈：Hyperhands推出F1无销轴仿生手，与全球多家头部客户达成合作",
+      "source": "凤凰网",
+      "url": "https://hainan.ifeng.com/c/8yjhdPSbsr7",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "12月8日，在迪拜举办的GITEX Global展会上，中国科学院背景的品牌Hyperhands（中科慧思）进行了海外首秀，推出无销轴F1腱绳驱动仿生灵巧手。 该产品重不到300克，拥有37个全域自由度，采用1:1人手构型，并以无销轴仿生关节替代传统机械铰链，复刻人手指骨端相对滚动的运动机理，指节具备被动轴向旋转能力。 F1整手操作寿命达100万次，并首创模块化腱绳通道，可实现3分钟快速换绳。 展会期间，Hyperhands与多家全球头部客户达成合作。",
+      "summary_zh": "12月8日，在迪拜举办的GITEX Global展会上，中国科学院背景的品牌Hyperhands（中科慧思）进行了海外首秀，推出无销轴F1腱绳驱动仿生灵巧手。 该产品重不到300克，拥有37个全域自由度，采用1:1人手构型，并以无销轴仿生关节替代传统机械铰链，复刻人手指骨端相对滚动的运动机理，指节具备被动轴向旋转能力。 F1整手操作寿命达100万次，并首创模块化腱绳通道，可实现3分钟快速换绳。 展会期间，Hyperhands与多家全球头部客户达成合作。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T08:55:24+09:00",
+      "headline": "傲意科技推出力反馈两指夹爪，灵巧手技术向工业夹爪下沉",
+      "source": "www.gasgoo.com",
+      "url": "https://www.gasgoo.com/robot/news/70480597-%E5%82%B2%E6%84%8F%E7%A7%91%E6%8A%80%E6%8E%A8%E5%87%BA%E5%8A%9B%E5%8F%8D%E9%A6%88%E4%B8%A4%E6%8C%87%E5%A4%B9%E7%88%AA/",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "傲意科技与奥来德于12月9日签署战略合作协议，并发布双方联合研发的首款触觉力反馈两指夹爪OIG-2F90P，面向3C精密装配、小件分拣搬运和实验室自动化等场景。 该新品集成三维力感知系统，整机重0.7公斤，最大夹持力25牛，最小触发力0.3牛，行程90毫米，重复定位精度±0.1毫米，闭合时间小于0.9秒，可通过标准化通信接口集成至协作机械臂。 新品可实时感知抓取和装配受力并动态调整夹持力，降低工件夹损与滑脱风险。 傲意科技已服务上百家产业链企业，其产品矩阵覆盖多规格灵巧手与夹爪。",
+      "summary_zh": "傲意科技与奥来德于12月9日签署战略合作协议，并发布双方联合研发的首款触觉力反馈两指夹爪OIG-2F90P，面向3C精密装配、小件分拣搬运和实验室自动化等场景。 该新品集成三维力感知系统，整机重0.7公斤，最大夹持力25牛，最小触发力0.3牛，行程90毫米，重复定位精度±0.1毫米，闭合时间小于0.9秒，可通过标准化通信接口集成至协作机械臂。 新品可实时感知抓取和装配受力并动态调整夹持力，降低工件夹损与滑脱风险。 傲意科技已服务上百家产业链企业，其产品矩阵覆盖多规格灵巧手与夹爪。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T04:11:02+09:00",
+      "headline": "Hyperhands Unveils F1 Dexterous Hand With Pin-Free Bionic Joints",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/hyperhands-unveils-f1-dexterous-hand-with-pin-free-bionic-joints/",
+      "language": "English",
+      "section": "Global",
+      "summary": "Hyperhands made its overseas debut at GITEX Global 2026 in Dubai on December 9, 2026, unveiling its F1 Tendon-Driven Bionic Dexterous Hand with 37 degrees of freedom and pin-free bionic joints. The design allows a single tendon to be replaced in approximately three minutes. Hyperhands also showcased the L1 hand, which weighs about 610 grams, supports a payload capacity of up to 25 kilograms, and has a full-hand open-close cycle of 0.2 seconds. During the exhibition, Hyperhands signed cooperation agreements with United Arab Emirates University, Lumos Robotics, and Zense More. The company receives precision-manufacturing support from Lens Technology and strategic investment from Hunan, while its team includes researchers from MIT, Carnegie Mellon University, and Stanford. Chairman Zhang Zhengtao stated that the company combines teleoperation and real-world data feedback with biomimetic hand technology and advanced manufacturing, and plans to exhibit at CES in January 2027.",
+      "summary_zh": "Hyperhands于2026年12月9日在迪拜GITEX Global 2026展会上进行海外首秀，推出拥有37个自由度与无销轴仿生关节的F1腱绳驱动仿生灵巧手。 该设计使单根腱绳的更换时间约为三分钟。 Hyperhands还展示了L1灵巧手，其重量约为610克，负载能力最高可达25公斤，全手开合循环时间为0.2秒。 展会期间，Hyperhands与阿拉伯联合酋长国大学、Lumos Robotics以及Zense More签署了合作协议。 该公司获得蓝思科技的精密制造支持以及湖南的战略投资，其团队成员来自麻省理工学院、卡耐基梅隆大学和斯坦福大学。 董事长张正涛表示，该公司将遥操作及真实世界数据反馈与仿生手技术及先进制造相结合，并计划于2027年1月在CES参展。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T04:00:00+09:00",
+      "headline": "Chinese suppliers have cut robotic hand costs from $7,400 to around $1,000",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/chinese-manufacturers-just-slashed-robotic-hand-prices-down-to-usd1-000-yet-affordable-hardware-wont-unlock-useful-humanoid-robots-until-physical-ai-catches-up",
+      "language": "English",
+      "section": "Global",
+      "summary": "Chinese manufacturers are reducing robotic hand prices toward $1,000, with commentary noting Hyperhands offering robotic hands starting at $1,000 at Dubai's GITEX exhibition. A Shenzhen manufacturer sold over 4,000 dexterous hands in 2026, doubling the previous year's sales, and another manufacturer reported its six-degree-of-freedom robotic hand now costs 6,000 to 8,000 yuan ($900 to $1,200), dropping 84% to 88% from 50,000 yuan ($7,500). Market demand is projected to grow, with China's dexterous-hand sales estimated to reach 70,200 units in 2026, up from 19,200 in 2025, and CCTV-cited forecasts expecting annual sales to surpass 430,000 units by 2030. According to a September report by TechTarget citing Smart Analytics Global research, Chinese makers accounted for 96% of global shipments of highly dexterous robotic hands in the first half of 2026. Despite lower hardware costs, challenges remain in developing AI agents, world models, and vision-language-action systems to operate the hands effectively.",
+      "summary_zh": "中国制造商正将机械手价格降至接近1,000美元水平，评论指出Hyperhands在迪拜GITEX展会上展出了起价1,000美元的机械手。 一家深圳制造商在2026年售出超过4,000只灵巧手，是前一年销量的两倍以上；另一家制造商报告称，其六自由度机械手售价现为6,000至8,000元（900至1,200美元），较之前50,000元（7,500美元）的均价下降了84%至88%。 市场需求预计将增长，中国灵巧手销量在2025年约为19,200台，2026年预计达到70,200台，央视引用的行业预测预计到2030年年销量将超过430,000台。 TechTarget9月援引Smart Analytics Global的研究报告称，2026年上半年中国制造商占全球高灵巧度机械手出货量的96%。 尽管硬件成本下降，但在开发用于高效操作机械手的AI智能体、世界模型和视听动系统方面仍面临挑战。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T02:41:00+09:00",
+      "headline": "Hyperhands brings new robotic hand to Dubai as it expands into global markets",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/hyperhands-brings-new-robotic-hand-dubai",
+      "language": "English",
+      "section": "Global",
+      "summary": "Hyperhands introduced its F1 Tendon-Driven Bionic Dexterous Hand at GITEX Global 2026 in Dubai as its first major overseas product debut. The F1 features 37 degrees of freedom (including 19 active DOF), pin-free bionic joints, a low-friction composite tendon channel that allows tendon replacement within three minutes, an operational lifetime of one million cycles, and tactile sensing with at least 10 sensor array points. The hand weighs approximately 0.66 pounds (under 2.2 pounds with the wrist) and handles payloads up to 44 pounds. Hyperhands also demonstrated the L1 Lightweight Dexterous Hand, weighing about 1.34 pounds and supporting payloads up to 55 pounds. During the event, Hyperhands announced cooperation agreements with United Arab Emirates University, an unnamed Middle Eastern telecommunications group, Lumos Robotics, and Zense More. Founded in July 2026 and led by chairman Zhang Zhengtao, Hyperhands builds platforms connecting hardware, control frameworks, manipulation algorithms, and data-collection tools.",
+      "summary_zh": "Hyperhands在迪拜举办的GITEX Global 2026展会上推出了F1腱绳驱动仿生灵巧手，标志着该公司的首个重大海外产品首秀。 F1具备37个自由度（包含19个主动自由度）、无销轴仿生关节、可在三分钟内完成更换的低摩擦复合腱绳通道、100万次的操作寿命，以及拥有至少10个传感器阵列点的触手觉感知。 该灵巧手重约0.66磅（连同手腕整体不到2.2磅），负载能力最高可达44磅。 Hyperhands还展示了L1轻量化灵巧手，重约1.34磅，负载能力达55磅。 展会期间，Hyperhands宣布与阿拉伯联合酋长国大学、一家未具名的中东电信集团、Lumos Robotics及Zense More达成合作协议。 Hyperhands成立于2026年7月，由董事长张正涛领导，致力于构建连接硬件、控制框架、操作算法与数据采集工具的平台。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T02:00:00+09:00",
+      "headline": "成立半年出海迪拜 国产灵巧手企业中科慧思发布旗舰产品F1",
+      "source": "Dosya Haber",
+      "url": "https://dosyahaber.com/post/zh-33ee6a88-17537384601848",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "北京 — 在12月9日于迪拜举行的全球科技盛会GITEX Global 2026上，成立尚不足半年的中国具身智能企业Hyperhands（中科慧思）完成海外首秀，正式推出旗舰仿生灵巧手F1，并宣布与多家中东头部客户、国内厂商鹿明机器人及泰国企业Zense More达成合作。 无销轴仿生结构 兼顾高精度与耐用度 中科慧思成立于今年7月，背后汇聚了中国科学院自动化研究所、精密制造龙头蓝思科技及拥有产业资源的湖南投资集团。 针对行业普遍面临的机械关节磨损与维护成本高昂等痛点，F1摒弃了传统的固定销轴设计，转而模拟人类骨骼与软组织的滚动、滑动机制。 通过无销轴仿生柔性关节与腱绳驱动方案，F1在遇外力时可实现柔性顺应并在撤力后自动回弹，整只手拥有37个自由度（手部35个、小臂2个，含19个主动自由度）。 配合低摩擦复合通道与防串扰结构，该产品在手部自重不足300克的前提下，实现了20公斤的抓握负载、0.15秒全手开合，以及0.05牛的力控精度和正负0.2毫米的重复精度。",
+      "summary_zh": "北京 — 在12月9日于迪拜举行的全球科技盛会GITEX Global 2026上，成立尚不足半年的中国具身智能企业Hyperhands（中科慧思）完成海外首秀，正式推出旗舰仿生灵巧手F1，并宣布与多家中东头部客户、国内厂商鹿明机器人及泰国企业Zense More达成合作。 无销轴仿生结构 兼顾高精度与耐用度 中科慧思成立于今年7月，背后汇聚了中国科学院自动化研究所、精密制造龙头蓝思科技及拥有产业资源的湖南投资集团。 针对行业普遍面临的机械关节磨损与维护成本高昂等痛点，F1摒弃了传统的固定销轴设计，转而模拟人类骨骼与软组织的滚动、滑动机制。 通过无销轴仿生柔性关节与腱绳驱动方案，F1在遇外力时可实现柔性顺应并在撤力后自动回弹，整只手拥有37个自由度（手部35个、小臂2个，含19个主动自由度）。 配合低摩擦复合通道与防串扰结构，该产品在手部自重不足300克的前提下，实现了20公斤的抓握负载、0.15秒全手开合，以及0.05牛的力控精度和正负0.2毫米的重复精度。"
+    },
     {
       "date": "2026.12.09",
       "published_at": "2026-12-09T02:25:00+09:00",
@@ -21,8 +87,8 @@
       "url": "https://www.azonano.com/news.aspx?newsID=41927",
       "language": "English",
       "section": "Global",
-      "summary": "Researchers from Guiyang University published a review in Micromachines analyzing 72 articles from 2016 to 2026 on micro- and nanostructured tactile sensors and multimodal fusion strategies for robotic grasping. Traditional grasping models often fail due to occlusion, lighting changes, and an inability to measure forces directly. Integrating tactile sensing provides real-time physical information such as force, slip, and texture. The review compares four major sensor categories: piezoresistive sensors utilizing carbon nanotubes, graphene, and liquid metals; capacitive sensors; iontronic sensors with gradient micropyramids; and magnetostrictive sensors paired with Hall-effect sensor arrays. Combining GelSight imaging with grasp planning raised success rates for transparent objects from 38.9% to 85.2%.",
-      "summary_zh": "贵阳大学的研究人员在《Micromachines》期刊上发表了一篇综述文章，分析了2016年至2026年期间的317条检索记录中的72篇文章，探讨微纳米结构触觉传感器与多模态融合策略在机器人抓取系统中的应用。 传统抓取方法依赖预定义模型和视觉数据，在无结构场景中常因遮挡和光照变化而失效。 触觉传感可提供力、滑移和纹理等实时局部物理信息。 该综述对比了压阻式、电容式、离子电子式及磁致伸缩式四类主要触觉传感器技术。 将GelSight成像与抓取规划相结合，使透明物体的抓取成功率从38.9%提升至85.2%。"
+      "summary": "From handling delicate fruit to manipulating objects in hazardous environments, researchers examine what happens when robots learn to interpret physical contact alongside visual information. Paper: A Review of AI Intelligence Applications in Robotic Tactile Grasping: Micro/Nanostructured Tactile Sensors and Multimodal Grasping Strategies.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.08",
@@ -32,74 +98,8 @@
       "url": "https://en.people.cn/n3/2026/1208/c90000-20527096.html",
       "language": "English",
       "section": "Global",
-      "summary": "At the second World Humanoid Robot Games in Beijing in August, a pair of dexterous hands won a competition by fastening 18 screws in under five minutes. Data from the Gaogong Industry Research Institute shows China sold about 19,200 dexterous hands in 2025, a 236.84 percent year-on-year increase, with projections reaching 70,200 in 2026 and over 430,000 by 2030. Beijing Institute for General Artificial Intelligence researcher Wang Meng and Inspire Robots co-founder Fang Hainan noted the high engineering complexity involved in matching human degrees of freedom within a compact space. In June 2025, Peking University and BIGAI jointly developed the Farctan Hand, covering 70 percent of its palm with tactile sensors achieving a 0.1 millimeter spatial resolution. Domestically produced dexterous hands have dropped in price to under 10,000 yuan, or approximately $1,498, alongside local breakthroughs in tactile sensors and micro-motor wire coiling.",
-      "summary_zh": "在8月于北京举行的第二届世界人形机器人大赛灵巧手比赛中，一双灵巧手在五分钟内完成了十八颗螺丝的紧固。 高工产业研究院的数据显示，中国2025年销售灵巧手约19,200只，同比增长236.84 percent，预计2026年将达到70,200只，到2030年将超过430,000只。 北京通用人工智能研究院研究员王猛和因斯派机器人联合创始人方 Hainan 指出，在狭小空间内实现人类级别的自由度面临极高的工程复杂度。 2025年6月，北京大学与北京通用人工智能研究院联合开发了F-TAC Hand，其手掌表面百分之七十覆盖了空间分辨率达0.1毫米的高分辨率触觉传感器。 随着核心零部件与供应链的突破，国产灵巧手价格已降至10,000元人民币（约合$1,498）以下。"
-    },
-    {
-      "date": "2026.12.08",
-      "published_at": "2026-12-08T10:09:29+09:00",
-      "headline": "清华系灵巧手，半年被雷军三次下注",
-      "source": "Sohu",
-      "url": "https://m.sohu.com/a/1111722158_121071031?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "Tsensei Robot has completed three rounds of financing within half a year, receiving a new round of funding worth hundreds of millions of yuan led by existing shareholder Shunwei Capital, with participation from Zhongguancun Capital and Huimu Capital. Founder Fang Chenxi previously worked at a Tier 1 automotive electronics company listed on the Sci-Tech Innovation Board for twelve years. The company utilizes a direct-drive architecture and has achieved small-batch delivery of its first product, Tsensei T1.",
-      "summary_zh": "达显身手机器人在具身智能一级市场热度回落的背景下，于半年内连续完成三轮融资，近日宣布完成由老股东顺为资本加注、中关村资本和慧目资本等跟投的数亿元人民币新融资。 创始人方晨曦曾于科创板汽车电子Tier1上市公司工作十二年。 技术上，该公司采用“真直驱”方案，其搭载自研“原力直驱”架构的首款产品Tsensei T1已实现小批量交付。"
-    },
-    {
-      "date": "2026.12.08",
-      "published_at": "2026-12-08T09:30:01+09:00",
-      "headline": "作業フィールドに応じて組み替えて使うモジュール型ロボットハンド コンセプトモデル「ReChain Hand」をSI2026で発表",
-      "source": "PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000097.000106143.html",
-      "language": "Japanese",
-      "section": "Global",
-      "summary": "Thinker announced that at the 27th System Integration Division Conference (SI2026) held from December 8 to 10, 2026, at the Osaka International Convention Center, Director and Osaka University Visiting Associate Professor Keisuke Koyama will present research on the modular robot hand 'ReChain Hand'. Company CTO Mototeru Nakano will also deliver a lecture on tactile robot hands in the physical AI era. The ReChain Hand combines reconstruction and a ball chain power transmission mechanism, aiming to achieve miniaturization, agility, improved grasping force, and reduced friction simultaneously. Thinker exhibited the prototype and demonstrated connector mating using a tactile robot hand.",
-      "summary_zh": "株式会社Thinker宣布，董事兼大阪大学客座准教授小山佳祐将于2026年12月8日至10日在大阪国际会议场举办的“第27回系统インテグレーション部门讲演会（SI2026）”上，发表关于模块型机器人手“ReChain Hand”的研究成果。 公司董事CTO中野基辉也将以フィジカルAI时代所需的“手寻”机器人手为主题进行演讲。 “ReChain Hand”结合了重构与ボールチェーン动力传动机构，旨在实现小型化、敏捷化、提升抓取力并减少摩擦。 Thinker在展会上进行了试作机展示，并使用具备“手寻”功能的机器人手进行了连接器嵌合演示。"
-    },
-    {
-      "date": "2026.12.08",
-      "published_at": "2026-12-08T09:30:01+09:00",
-      "headline": "Thinker、SI2026でロボットハンドの研究成果を発表",
-      "source": "Dellows News",
-      "url": "https://news.dellows.jp/1561348/",
-      "language": "Japanese",
-      "section": "Global",
-      "summary": "Thinker is exhibiting at the 27th System Integration Division Conference (SI2026) from December 8 to 10, 2026, at the Osaka International Convention Center. On December 10, Director and Osaka University Visiting Associate Professor Keisuke Koyama will present research on the modular robot hand 'ReChain Hand', titled 'ReChain Hand: A Reconfigurable Modular Robot Hand Using a Ball Chain Transmission Mechanism', co-authored with Mototeru Nakano. The hand uses a ball chain power transmission mechanism to achieve miniaturization, agility, increased grasping force, and friction reduction. CTO Mototeru Nakano will also speak on tactile robot hands for the physical AI era on December 9, alongside a prototype display and connector mating demonstration.",
-      "summary_zh": "株式会社Thinker将参加2026年12月8日至10日在大阪国际会议场举行的“第27回系统インテグレーション部门讲演会（SI2026）”。 12月10日，公司董事兼大阪大学客座准教授小山佳祐将发表题为《ReChain Hand：使用ボールチェーン传动机构的可重构模块型机器人手》的研究成果，该研究由小山佳祐与中野基辉共同署名。 “ReChain Hand”利用ボールチェーン动力传动机构，可同时实现小型化、敏捷化、抓取力提升和摩擦降低。 公司董事CTO中野基辉也将于12月9日发表演讲，展会期间将展出该模块型机器人手的试作机，并演示连接器嵌合。"
-    },
-    {
-      "date": "2026.12.07",
-      "published_at": "2026-12-07T19:39:28+09:00",
-      "headline": "Humanoid Robot Hands: Optimus 22 DOF vs Atlas 13 DOF",
-      "source": "shattered.io",
-      "url": "https://shattered.io/humanoid-robot-hands-optimus-22-dof-atlas-13-dof-samsung-dec-7/",
-      "language": "English",
-      "section": "Global",
-      "summary": "Humanoid robot hands have emerged as a major hardware focus in the robotics race, with Tesla, Samsung Electronics, and Hyundai Motor Group advancing dexterous hand technology. Reports indicate Tesla's Optimus hand features 22 degrees of freedom, while Boston Dynamics' Atlas features 13 degrees of freedom. However, Tesla has not published a final official production specification, and Samsung has not disclosed any degree-of-freedom count. While industry commentary frames the competition as shifting from legs to hands, no official company announcements confirm this trend or establish that these companies are competing in a unified dexterous-hand program. Tesla's design reportedly utilizes tendons with actuators housed in the forearm based on patent material, while long-term price targets of $20,000 to $30,000 remain unquoted.",
-      "summary_zh": "人形机器人手部已成为机器人竞赛中的主要硬件焦点，Tesla、Samsung Electronics和Hyundai Motor Group正积极推进灵巧手技术。 报道显示Tesla的Optimus手部拥有22个自由度，Boston Dynamics的Atlas则拥有13个自由度。 然而，Tesla尚未公布最终的官方量产手部规格，Samsung也未披露任何自由度数量。 虽然行业评论将竞争格局形容为从腿部转向手部，但没有任何公司公告证实这一趋势，也没有证实这些企业在同一个官方定义的灵巧手项目中竞争。 根据专利材料，Tesla的手部设计据报道采用肌腱驱动且执行器位于前臂中，而20,000美元至30,000美元的 reported 价格被描述为长期目标而非报价。"
-    },
-    {
-      "date": "2026.12.07",
-      "published_at": "2026-12-07T18:55:00+09:00",
-      "headline": "Humanoid Robots' Battleground Shifts From 'Legs' to 'Hands': Tesla, Samsung, Hyundai Compete on Dexterous Hand Technology",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/9fc5bebe-d974-4c70-895e-06fbcdefbecb",
-      "language": "English",
-      "section": "Global",
-      "summary": "The development race for humanoid robots is shifting focus from walking and balance to precise hand movements necessary for manufacturing floors. Tesla, Samsung Electronics, and Hyundai Motor Group have introduced robotic hand technologies. Tesla's UK unit released a video of a flexible robotic hand and demonstrated it picking up a card in London. China's Galbot showcased a hand spinning a pen. Samsung Electronics plans to showcase its first in-house humanoid at CES 2027 in Las Vegas, potentially leveraging hinge-manufacturing precision from its Galaxy foldable phones. Boston Dynamics unveiled a new robotic hand for Atlas last October with four fingers excluding the pinky. Market research firm TrendForce forecasts the robot hand market will reach $6 billion by 2030, with hands eventually accounting for 20-30% of humanoid hardware costs. Tesla CEO Elon Musk noted that building a precise, long-lasting robotic hand is a very difficult technical problem.",
-      "summary_zh": "人形机器人的发展竞赛正将重心从步行和平衡能力转向工厂生产所需的精确手部动作。 Tesla、Samsung Electronics和Hyundai Motor Group相继推出了机器人手部技术。 Tesla英国分公司发布了一段灵活机器人手的视频，并在伦敦展示了其拿起卡片的操作。 中国的Galbot展示了一只旋转钢笔的机器人手。 Samsung Electronics计划于明年1月在拉斯维加斯举行的CES 2027上展示其首款自主研发的人形机器人，并可能运用其Galaxy折叠屏手机铰链量产中积累的超精密加工和组装能力。 Hyundai Motor Group旗下的Boston Dynamics去年10月为其“Atlas”人形机器人推出了一项包含除小指外四根手指的新型机器人手。 市场研究公司TrendForce预测，到2030年机器人手市场将扩大至60亿美元，手部最终将占人形机器人硬件成本的20%至30%。 Tesla首席执行官Elon Musk在3日的股东大会上也表示，制造精确且持久的机器人手是一个“非常困难的技术问题”。"
-    },
-    {
-      "date": "2026.12.07",
-      "published_at": "2026-12-07T17:00:00+09:00",
-      "headline": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
-      "source": "alphaXiv",
-      "url": "https://www.alphaxiv.org/abs/2612.10550",
-      "language": "English",
-      "section": "Global",
-      "summary": "Human-in-the-loop DAgger improves robot policies by training on human corrections of failures, but dexterous hand correction requires feedback of intended actions and contact. Dex-DAgger is a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks that uses compliance control to render policy-intention and environment-contact feedback through an active glove. The 16-degree-of-freedom glove is kinematically matched to the target robot hand and synchronized with the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The six real-robot tasks cover in-hand screwdriver use, cutting and taping paper, reorienting and fastening a bolt, separating and inserting a card, card dealing, and battery insertion.",
-      "summary_zh": "人在回路的DAgger（数据集聚合）通过对机器人失败的人工修正进行训练来改进机器人策略，但对灵巧手的修正需要策略预期动作以及手部与物体接触的反馈。 Dex-DAgger是一个针对长时间跨度、富含接触的灵巧手任务的远程柔顺DAgger系统，它利用柔顺控制通过主动手套渲染策略意图和环境接触反馈。 该16自由度手套在运动学上与目标机器人手相匹配，并与运行中的策略同步。 通过每项任务一轮20个修正回合，Dex-DAgger将经过后训练的GR00T 2世界动作模型在六个真实机器人任务上的平均端到端成功率从0.29提升至0.69。 这六个真实机器人任务涵盖手持螺丝刀使用、切割和粘贴胶带、重新定向并紧固螺栓、分离并插入卡片、发牌以及电池插入。"
+      "summary": "Getting a grip: Dexterous hands embody China's smart manufacturing push \"Eighteen screws fastened in under five minutes -- champion! \" The cheers erupted at the dexterous-hand competition during the second World Humanoid Robot Games in Beijing this August. The winning \"competitor\" was not human, but a pair of dexterous hands that flawlessly picked up a screwdriver, aligned it with each screw head, and tightened them with precise, fluid motions.",
+      "summary_zh": ""
     }
   ]
 }

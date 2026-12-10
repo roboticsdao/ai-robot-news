@@ -1,11 +1,11 @@
 {
-  "state": "ok",
-  "checked_at": "2026-12-09T16:35:16.405145+09:00",
-  "latest_article_at": "2026-12-09T02:25:00+09:00",
+  "state": "partial",
+  "checked_at": "2026-12-10T20:11:47.140121+09:00",
+  "latest_article_at": "2026-12-10T12:49:50+09:00",
   "articles": 8,
   "sections": {
     "Global": 8
   },
   "shortfalls": {},
-  "translations_missing": 0
+  "translations_missing": 2
 }
