@@ -1,10 +1,10 @@
 {
   "kind": "robot",
-  "updated_at": "2026-12-12T13:08:43.320469+09:00",
+  "updated_at": "2026-12-12T21:17:36.664509+09:00",
   "status": {
-    "state": "ok",
-    "checked_at": "2026-12-12T13:08:43.320469+09:00",
-    "latest_article_at": "2026-12-12T12:37:45+09:00",
+    "state": "partial",
+    "checked_at": "2026-12-12T21:17:36.664509+09:00",
+    "latest_article_at": "2026-12-12T20:45:15+09:00",
     "articles": 20,
     "sections": {
       "美国 / United States": 5,
@@ -13,7 +13,7 @@
       "Humanoid Robotics": 5
     },
     "shortfalls": {},
-    "translations_missing": 0
+    "translations_missing": 2
   },
   "articles": [
     {
@@ -24,19 +24,30 @@
       "url": "https://businesswest.com/blog/tag/boston-dynamics/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Gary Rome Hyundai in Holyoke welcomed Cosmo, a four-legged Spot robot from Boston Dynamics equipped with conversational artificial intelligence, as a showroom greeter through December 20 as part of a proof of concept with Hyundai Motor America. Cosmo greets visitors, answers questions about Hyundai vehicles, and helps shoppers narrow down models before introducing them to sales staff. Gary Rome Hyundai is one of three dealerships selected for the initiative, which allows Boston Dynamics and Hyundai Motor America to evaluate how robotics can improve customer engagement, satisfaction, and employee training. Gary Rome, president and CEO of Gary Rome Auto Group, highlighted the technology as a glimpse of the future during the operational hours of Wednesday through Sunday from 10 a. m. to 4 p. m.",
-      "summary_zh": "位于霍利克的加里·罗姆现代汽车公司迎来了波士顿动力公司配备对话式人工智能的四足Spot机器人Cosmo，作为展厅迎宾员，展示活动将持续至12月20日，这是其与现代汽车美国公司概念验证项目的一部分。 Cosmo迎接访客，回答关于现代汽车的问题，并帮助购车者缩小车型选择范围，随后将其引入销售团队。 加里·罗姆现代汽车是入选该计划的三家经销商之一，波士顿动力和现代汽车美国公司借此评估机器人技术如何提升客户互动、客户满意度和员工培训。 加里·罗姆汽车集团总裁兼首席执行官加里·罗姆在周三至周日上午10点至下午4点的营业时间内，称赞该技术展现了未来的发展面貌。"
+      "summary": "Gary Rome Hyundai in Holyoke is hosting Cosmo, a four-legged Spot robot from Boston Dynamics equipped with conversational artificial intelligence, as a greeter through December 20. Selected as one of only three dealerships for a proof of concept with Hyundai Motor America, Gary Rome Hyundai is utilizing Cosmo to greet visitors, answer questions about the Hyundai lineup, and assist shoppers before connecting them with sales staff. Boston Dynamics and Hyundai Motor America are using the initiative to evaluate how robotics can enhance customer engagement, satisfaction, and employee training. Gary Rome, president and CEO of Gary Rome Auto Group, highlighted the collaboration as a display of technological innovation. Visitors can interact with Cosmo at the dealership from Wednesday through Sunday between 10 a. m. and 4 p. m.",
+      "summary_zh": "位于霍利克的加里·罗马现代汽车（Gary Rome Hyundai）正在接待来自波士顿动力的四足Spot机器人Cosmo，该机器人配备了对话式人工智能，将担任迎宾员至12月20日。 作为现代汽车美国公司概念验证仅选定的三家经销商之一，加里·罗马现代汽车利用Cosmo迎接访客、回答有关现代汽车产品线的问题，并在将买家转给销售人员之前协助他们。 波士顿动力和现代汽车美国公司正在利用这一举措评估机器人技术如何改善经销商处的客户参与度、客户满意度和员工培训。 加里·罗马汽车集团总裁兼CEO加里·罗马强调此次合作展现了技术创新。 访客可在周三至周日上午10点至下午4点之间在店内与Cosmo互动。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T23:00:00+09:00",
+      "headline": "Anduril Selects Path Robotics’ Physical AI to Power the Future of American Shipbuilding",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anduril-selects-path-robotics-physical-140000506.html",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Path Robotics announced a partnership with Anduril Industries to integrate its physical AI-powered autonomous welding technology into Arsenal-2, Anduril's software-defined shipyard in Baltimore County, Maryland. The technology is already deployed at Anduril's Orange County, California protofactory, developing welding processes for submarine structures to support Anduril's $3.7 billion investment in naval production. Path Robotics CEO Andy Lonsberry and Anduril Shipbuilding VP and GM Bill Noderer emphasized the necessity of autonomous manufacturing to increase production capacity and address long-standing constraints in U. S. shipbuilding. U. S. shipyards are currently required by Navy officials to produce two Virginia-class attack submarines and one Columbia-class ballistic missile submarine annually, a production rate projections indicate will not be reached until 2032.",
+      "summary_zh": "Path Robotics宣布与Anduril Industries建立合作关系，将其具身AI驱动的自主焊接技术引入Anduril位于马里兰州巴尔的摩县的软件定义造船厂Arsenal-2。 该技术已部署在Anduril位于加利福尼亚州奥橙县的原型工厂中，用于开发潜艇结构的焊接工艺，以支持Anduril对海军生产的37亿美元投资。 Path Robotics CEO安迪·朗斯贝里和Anduril造船副总裁兼总经理比尔·诺德雷er强调了自主制造对于提高产能和解决美国造船业长期限制的必要性。 美国海军官员目前要求船厂每年建造两艘弗吉尼亚级攻击型核潜艇和一艘哥伦比亚级弹道导弹核潜艇，预测显示这一建造速度要到2032年才能实现。"
     },
     {
       "date": "2026.12.10",
       "published_at": "2026-12-10T22:00:00+09:00",
-      "headline": "NdotLight Officially Lists 3D Assets on NVIDIA SimReady Central, Expanding Physical AI Ecosystem Collaboration",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/news/ndotlight-officially-lists-3d-assets-130000826.html",
+      "headline": "NVIDIA's simulation library adds 49 machine models with moving parts for robot training",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/news/NVDA/ndot-light-officially-lists-3d-assets-on-nvidia-sim-ready-central-06afn3iev6hl.html",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "NdotLight announced that 49 manufacturing-specialized 3D assets created with its TRINIX data automation solution have been listed on NVIDIA SimReady Central, making it the fifth company globally and the first Korean software company on the platform. The listing advances NdotLight's technical collaboration with NVIDIA as a Physical AI ecosystem partner. Built to address the complexity of creating articulated structures for robotics simulation, the assets enable robots to learn tasks like operating equipment and assembling parts in virtual environments. Moving forward, NdotLight plans to continuously add new assets to SimReady Central and build a proprietary asset library encompassing manufacturing, data centers, logistics centers, and deformable objects to bridge the Sim-to-Real gap.",
-      "summary_zh": "NdotLight宣布，其使用TRINIX数据自动化解决方案创建的49个制造专业化3D资产已在NVIDIA SimReady Central上架，使其成为全球第五家、也是该平台上第一家韩国软件公司。 此次上架推进了NdotLight作为物理人工智能生态系统合作伙伴与NVIDIA的技术合作。 为了应对为机器人仿真创建关节结构复杂性的挑战，这些资产使机器人能够在虚拟环境中学习操作设备和组装零件等任务。 展望未来，NdotLight计划持续向SimReady Central添加新资产，并建立包含制造、数据中心、物流中心以及可变形物体在内的专有资产库，以弥合仿真到真实的差距。"
+      "summary": "NdotLight has listed 49 manufacturing-focused 3D assets on NVIDIA SimReady Central, utilizing its proprietary 3D data automation tool TRINIX. The models feature moving parts to allow robots to practice tasks such as operating equipment and assembling components in virtual settings. As the fifth company globally and the first Korean software company featured on the platform, NdotLight plans to expand its supply of physical AI simulation data and is developing its own simulation library to combine virtual workplaces with the objects robots handle. The company is extending its data coverage to include deformable objects and structurally complex items with diverse physical properties, aiming to provide comprehensive training environments for real-world operations.",
+      "summary_zh": "NdotLight利用其专有的3D数据自动化工具TRINIX，在NVIDIA SimReady Central上列出了49个专注于制造的3D资产。 这些模型具有活动部件，使机器人能够在虚拟环境中练习操作设备和组装部件等任务。 作为全球第五家、也是首家在该平台上亮相的韩国软件公司，NdotLight计划扩大其具身AI仿真数据的供应，并正在开发自己的仿真库，将虚拟工作场所与机器人处理的对象结合起来。 该公司正在将其数据覆盖范围扩大到包括可变形物体以及具有不同物理特性的结构复杂物品，旨在为现实世界的运营提供全面的训练环境。"
     },
     {
       "date": "2026.12.10",
@@ -46,8 +57,8 @@
       "url": "https://www.trendingtopics.eu/black-forest-labs-mimic-acquisition/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Black Forest Labs (BFL), a Freiburg-based AI unicorn known for its FLUX image models, is acquiring Zurich robotics startup Mimic Robotics in a nine-figure deal. The acquisition marks BFL's shift toward physical AI and world models that control robots. The two companies previously introduced FLUX-mimic, a world-action model tested at Audi, and worked on applications with BMW Group. Mimic was founded in 2024 by researchers including CEO Elvis Nava and has raised over $20 million, including a $16 million round in late 2025. All of Mimic's more than 60 employees are joining BFL, making Zurich BFL's third hub and bringing its total headcount to over 175. BFL remains valued at $3.25 billion and has raised over $450 million in total funding from investors such as a16z, Nvidia, General Catalyst, Salesforce Ventures, and Adobe.",
-      "summary_zh": "总部位于弗赖堡的AI独角兽企业Black Forest Labs（BFL）以九位数金额收购了苏黎世机器人初创公司Mimic Robotics。 此次收购标志着BFL的重心从图像和视频生成转向世界模型和物理AI。 两家公司此前曾合作推出在奥迪进行测试的FLUX-mimic世界动作模型，并在宝马集团的汽车生产任务中进行了测试。 Mimic由ETH苏黎世的研究人员于2024年创立，其中包括首席执行官Elvis Nava，该公司总共筹集了超过$20 million的资金，其中包括2025年末由Elaia领投的$16 million融资。 Mimic的60多名员工将全部加入BFL，使苏黎世成为BFL的第三个枢纽，团队总人数超过175人。 BFL最近的估值为$3.25 billion，总共筹集了超过$450 million的资金，投资方包括a16z、Nvidia、General Catalyst、Salesforce Ventures和Adobe。"
+      "summary": "From image generator to robot brain: Black Forest Labs (BFL), the Freiburg-based AI unicorn known for its FLUX image models, is acquiring the Zurich robotics startup Mimic Robotics. BFL described the purchase price as a nine-figure sum, without disclosing exact terms. It is the largest acquisition of a robotics startup in Europe, according to BFL’s announcement. “We want to make robotics scale like digital AI,” said Robin Rombach, BFL’s co-founder and CEO.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.10",
@@ -57,63 +68,19 @@
       "url": "https://www.scmp.com/news/china/diplomacy/article/3377499/us-lawmakers-experts-warn-china-holds-lead-physical-ai-robotics-arms-race",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "US lawmakers and experts warned that China holds a lead in the physical AI robotics arms race. During a hearing titled \"The Rise of Robotics: The Next Front in the AI Arms Race,\" testimony was provided by Brendan Schulman, vice-president of Policy and Government Relations at Boston Dynamics; Sam Bresnick, a Research Fellow at Georgetown University; and Kyle Chan, a Fellow at the Brookings Institution. Experts noted that while America leads in AI software, Beijing is well ahead in bringing technology into the physical world through factories and the military.",
-      "summary_zh": "美国 lawmakers 和专家警告称，中国在“物理AI”机器人军备竞赛中占据领先地位。 在题为“机器人技术的崛起：AI军备竞赛的新前沿”的听证会上，波士顿动力公司政策与政府关系副总裁Brendan Schulman、乔治敦大学研究员Sam Bresnick以及布鲁金斯学会研究员Kyle Chan提供了证词。 专家指出，虽然美国在AI软件方面处于领先地位，但北京凭借工厂和军事应用，在将技术带入物理世界方面明显领先。"
-    },
-    {
-      "date": "2026.12.09",
-      "published_at": "2026-12-09T15:53:00+09:00",
-      "headline": "Gulf’s First Humanoid Robotics ETF Lists on Abu Dhabi Exchange, Tracks Tesla and Nvidia Supply Chains",
-      "source": "TradingView",
-      "url": "https://www.tradingview.com/news/binance_news:cd6ca5ef3094b:0-gulf-s-first-humanoid-robotics-etf-lists-on-abu-dhabi-exchange-tracks-tesla-and-nvidia-supply-chains/",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "The Abu Dhabi Securities Exchange (ADX) listed the Gulf region's first humanoid robotics exchange-traded fund, launched by Abu Dhabi-based investment firm Lunate. Named the Boreas VettaFi Humanoid Robotics UCITS ETF with the ticker ROBOTS, the fund tracks 41 companies across Asia, the US, and Europe—including Tesla and Nvidia—and charges an annual fee of 0.49 percent. It follows the VettaFi Human Robotics Select Market Net Total Return Index, covering semiconductors, precision mechanical components, robot developers, and software. ADX Group CEO Abdulla Salem Al Nuaimi stated that the listing aligns with the Abu Dhabi Economic Vision 2030, while Lunate partner Sharif Salim noted it reflects Abu Dhabi's rising status as a global investment hub.",
-      "summary_zh": "阿布扎比证券交易所（ADX）上市了海湾地区首只人形机器人交易所交易基金，该基金由总部位于阿布扎比的投资公司Lunate推出。 该基金名为Boreas VettaFi Humanoid Robotics UCITS ETF，股票代码为ROBOTS，跟踪亚洲、美国和欧洲的41家公司，包括特斯拉和英伟达，年费率为0.49%。 该基金跟踪VettaFi Human Robotics Select Market Net Total Return Index，涵盖半导体、精密机械部件、人形机器人开发商和软件。 ADX集团首席执行官Abdulla Salem Al Nuaimi表示，此次上市符合阿布扎比2030年经济愿景，Lunate合伙人Sharif Salim则指出，这反映了阿布扎比作为全球投资枢纽的地位不断上升。"
+      "summary": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race Experts say America is in front in AI software, but Beijing well ahead in bringing tech into physical world thanks to factories and military Titled “The Rise of Robotics: The Next Front in the AI Arms Race”, the hearing featured testimony from Brendan Schulman, vice-president of Policy and Government Relations at Boston Dynamics; Sam Bresnick, a Research Fellow at Georgetown University; and Kyle Chan, a Fellow at the Brookings Institution.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.12",
-      "published_at": "2026-12-12T12:37:45+09:00",
-      "headline": "中国机器人扎堆迪拜GITEX，中东为何成为AI出海新大陆？",
-      "source": "新浪网",
-      "url": "https://k.sina.com.cn/article_1651428902_v626ece2602001mips.html?from=tech",
+      "published_at": "2026-12-12T01:02:25+09:00",
+      "headline": "美国以安全为由禁止进口中国的人形机器人",
+      "source": "朝鮮日報中文版",
+      "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1003&nNewsNumb=20260765146&nidx=65147",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "Chinese tech companies and robotics enterprises, including Huawei, Alibaba Cloud, Unitree, Pudu Robotics, Unitree, Deep Robotics, and Rokid, had a strong presence at GITEX Global in Dubai. Huawei served as a platinum sponsor, while Alibaba Cloud and other firms showcased cloud, telecommunications, and AI-enabled digital solutions. GITEX established a dedicated 'GITEX World RobotiX' zone featuring numerous Chinese robotics companies displaying quadruped inspection robots, commercial service robots, and humanoid systems. This migration is driven by foundational cloud and network infrastructure built by major tech giants over the past decade, combined with regional AI strategic demands such as the UAE National Artificial Intelligence Strategy 2031 targeting AI to account for 20 percent of non-oil GDP or approximately $91 billion by 2031, and Saudi Arabia Vision 2030 aiming for AI to contribute about 12.4 percent of GDP by 2030. Chinese companies cite strengths in manufacturing capabilities, supply chain cost advantages, and rapid engineering iteration, with global humanoid robot shipments in the first half of 2026 reaching over 22,000 units, a nearly 300 percent year-on-year increase. Concurrently, Middle Eastern capital such as UAE-based Stonehill Capital is investing in Chinese robotics firms like Unitree-backed companies, while local teams and joint laboratories are being established to address regional challenges including outdoor high-temperature maintenance and multi-language consumer needs.",
-      "summary_zh": "中国科技企业与机器人公司在迪拜GITEX Global展会上表现突出，华为担任铂金赞助商，阿里云、中国移动、中兴、科大讯飞、宇树科技、普渡机器人、逐际动力、云深处、优必选、加速进化、Rokid等企业集体亮相。 GITEX首次设立“GITEX World RobotiX”专区，中国具身智能展品占绝大多数。 阿联酋发布的《2031年国家人工智能战略》目标到2031年让AI产业占非石油GDP的20%约910亿美元，沙特“2030愿景”测算到2030年AI将贡献本国GDP约12.4%。 中国企业凭借基础设施、供应链成本及迭代速度优势加速出海，2026年上半年全球人形机器人出货量超过2.2万台同比增长近300%。 中东资本如阿联酋磊石资本持续投资中国科技企业，逐际动力等企业获得融资用于加速全球布局。 同时，针对中东高温户外巡检与多语言环境，中国企业通过POC概念验证和本地化团队推进业务落地。"
-    },
-    {
-      "date": "2026.12.12",
-      "published_at": "2026-12-12T09:00:00+09:00",
-      "headline": "【大咖观点】宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点",
-      "source": "新浪财经",
-      "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcvpss5561677.shtml",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "Speaking at the International Artificial Intelligence Open Innovation Conference in Hangzhou, Unitree Technology founder Wang Xingxing stated that the 'GPT moment' for embodied AI robots is approaching a critical threshold. As evidence, he pointed to massive investments and self-development of robots and data collection by leading overseas large-model companies. Wang previously defined this milestone as robots entering unfamiliar environments and autonomously executing about 80 percent of daily tasks via voice or text commands. He noted that his timeline has adjusted from two to three or five to ten years at the August 2026 World Robot Conference, to potentially next year at the 9th China Enterprise Forum on November 30. Furthermore, Wang expressed strong optimism regarding space computing power, suggesting that within the next few years, humanity may launch pure computing power rockets and spacecraft beyond the solar system and galaxy, enabling human civilization to transition into an interstellar civilization.",
-      "summary_zh": "宇树科技创始人王兴兴在杭州举办的国际人工智能开放创新会议上表示，具身智能机器人的“GPT时刻”基本已接近临界点。 他指出最直接的证据是海外头部大模型公司在机器人领域大规模疯狂投入、自己造机器人并采集海量数据。 王兴兴此前给出的具身智能“GPT时刻”判断标准是机器人能进入任意陌生环境，凭语音或文字指令自主完成约80%的日常任务。 他的时间表曾多次调整，在2026年8月世界机器人大会上预计快则两到三年慢则五到十年，在11月30日第九届中国企业论坛上将口径提前为明年可能真正实现。 王兴兴还表示个人非常看好太空算力，认为人类在未来几年真的可以发射一台纯粹用于算力的火箭和飞船飞出太阳系和银河系之外，使人类文明在某种意义上变成星际文明。"
-    },
-    {
-      "date": "2026.12.12",
-      "published_at": "2026-12-12T03:18:36+09:00",
-      "headline": "卡住人形机器人量产的万元零件，被中国汽配厂干成了标准件",
-      "source": "风闻",
-      "url": "https://user.guancha.cn/main/content?id=1786997",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "A Chinese automotive parts company has priced the mass production of planetary roller screws—a core component of humanoid robots—at 499 yuan per unit, down from import prices of $1,000 to over $2,000 per unit two years ago. Planetary roller screws represent a major component cost, accounting for about 20 percent of material costs in Tesla's second-generation Optimus across its 14 arm and leg actuators, and also serving in dexterous hands alongside micro ball screws. Previously, high-end large screws were dominated by European firms such as Switzerland's GSA and Rollvis, while micro screws were supplied by Japanese companies like THK and KSS, constrained by expensive import grinding machines and lengthy production times. Specialized Chinese precision firms initially broke foreign monopolies, utilizing techniques like cold rolling to produce 1.5-millimeter micro planetary roller screws at hundred-yuan price levels without relying heavily on grinding. Subsequently, automotive parts manufacturers entered the market, bringing mass-production scale, strict cost-down mechanisms, and self-developed equipment such as high-end grinding machines to lower prices, though stability, lifespan, and production pacing remain challenges for practical robot application.",
-      "summary_zh": "国内汽配厂出身的公司将人形机器人核心零件行星滚柱丝杠的量产定价标到499元一根，而两年前从欧洲进口每根售价在一千多到两千多美元。 行星滚柱丝杠是人形机器人成本大头，特斯拉第二代Optimus的手臂和腿里共装了14根丝杠，占整台机器人物料成本两成左右，手部也需要微型丝杠。 过去大丝杠高端市场主要在瑞士GSA、Rollvis等欧洲老厂手中，小丝杠则由日本THK、KSS等海外老牌垄断，面临高精度螺纹磨床昂贵及加工慢的瓶颈。 中国专精厂通过微米级手艺与冷轧工艺突破了微型行星滚柱丝杠的量产并做到百元级，随后汽配厂凭借大批量交付能力、年降逼出的成本控制以及自研高端磨床等工业打法进一步压低价格。 尽管价格大幅降低，批产稳定性和寿命仍是目前实际应用中面临的挑战。"
-    },
-    {
-      "date": "2026.12.11",
-      "published_at": "2026-12-11T21:23:00+09:00",
-      "headline": "一句话让机器人学会画画、下棋！宇树开源机器人技能框架：无需训练模型",
-      "source": "驱动之家",
-      "url": "https://news.mydrivers.com/1/1172/1172753.htm",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "Unitree Technology announced the open-source release of its robot skill framework, Unitree RobotSkills. By integrating the skill library into AI agents such as Codex and Claude Code, users can input simple commands to enable robots to execute tasks like drawing, playing chess, and organizing desktops without requiring extra training data collection or model retraining. The skill library consists of SKILL. md files and related code tools, allowing compatible Agent frameworks to call specific skills based on natural language instructions to control robots. Currently, Unitree RobotSkills provides 10 skills covering 8 task categories, all verified on Unitree physical robots. The project supports robots including R1-D, R1-7a, and G1-D, is compatible with model series such as DeepSeek, Qwen, Claude, and GPT, and supports Agent frameworks including DeepSeek-Harness, Claude Code, and Codex.",
-      "summary_zh": "宇树科技宣布开源机器人技能框架Unitree RobotSkills。 通过将技能库接入Codex、Claude Code等AI Agent，用户只需输入简单指令就能让机器人执行绘画、下棋、整理桌面等任务，无需额外采集训练数据或重新训练模型。 Unitree RobotSkills主要由SKILL. md文件及相关代码工具组成，接入兼容的Agent框架后可根据用户自然语言指令调用相应技能控制机器人完成操作。 项目目前已提供10个技能覆盖8类任务，且均已在宇树真机上完成验证。 硬件方面支持R1-D、R1-7a、G1-D等多款机器人，模型方面兼容DeepSeek、Qwen、Claude、GPT等系列模型，Agent框架支持DeepSeek-Harness、Claude Code和Codex等。"
+      "summary": "On the 28th, the US Federal Communications Commission (FCC) announced restrictions on the US sales of new models of foreign-made humanoid and quadrupedal robots. The FCC cited security risks that collected sensitive data could be used for surveillance, industrial facility monitoring, or foreign intelligence, and that compromised control systems could paralyze factories, research institutes, and military facilities. Market observers suggested this regulation aims to relocate robot production bases to the US and reorganize supply chains. The US also regulated foreign-made power inverters connected to solar and battery data centers to prevent companies like Huawei and Sungrow from remotely shutting down US power grids. This adds robots to a precision regulatory net that already targets 5G, TikTok, and drones, shifting from universal tariffs to targeted restrictions on critical high-tech sectors.",
+      "summary_zh": "当地时间28日，美国联邦通信委员会宣布限制外国产人形机器人和四足行走机器人新机型在美国销售，理由是机器人收集的敏感数据可能被用于监视美国人及工业设施或增强外国情报机构能力，且遭黑客攻击可能导致关键设施功能瘫痪。 市场有观点认为此举旨在将海外机器人生产基地迁往美国以重组供应链。 同时，美国还将连接太阳能和电池数据中心的外国产电力逆变器纳入监管，以防范华为、阳光电源等中国企业远程关闭美国电网。 继5G、TikTok和无人机之后，机器人也面临监管，显示美国对华技术封锁正转向针对特定尖端产业实施精准打击。"
     },
     {
       "date": "2026.12.10",
@@ -123,8 +90,52 @@
       "url": "https://www.cls.cn/detail/2549177",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "11月29日，宇树科技创始人王兴兴、联合创始人陈立一行访问长虹科技大厦，与集团党委书记、董事长柳江及相关团队就具身智能前沿技术、家庭场景落地及产业生态协同展开交流。 宇树科技团队展示了搭载自研Hong-VLN模型的机器狗、搭载Hong-VLA模型的协同控制机器人以及全尺寸双足机器人和双足人形机器人Halo Motion。 双方探讨了以开放协同姿态推动具身智能规模化落地，让智能伙伴走进千家万户。",
-      "summary_zh": "11月29日，宇树科技创始人王兴兴、联合创始人陈立一行访问长虹科技大厦，与集团党委书记、董事长柳江及相关团队就具身智能前沿技术、家庭场景落地及产业生态协同展开交流。 宇树科技团队展示了搭载自研Hong-VLN模型的机器狗、搭载Hong-VLA模型的协同控制机器人以及全尺寸双足机器人和双足人形机器人Halo Motion。 双方探讨了以开放协同姿态推动具身智能规模化落地，让智能伙伴走进千家万户。"
+      "summary": "On November 29, Unitree Technology founder Wang Xingxing and co-founder Chen Li visited Changhong Technology Building in Mianyang to discuss embodied AI business with Changhong's team, led by Group Party Secretary and Chairman Liu Jiang. Discussions focused on cutting-edge technology exploration, family scenario application pathways, and industrial ecosystem collaboration. The Unitree team visited the Changhong Embodied AI Technology Laboratory to observe technologies including a robot dog with the self-developed Hong-VLN visual language navigation model and robots using the Hong-VLA whole-body collaborative control model performing household tasks like sorting fruit and loading laundry. An upcoming full-size bipedal robot and a small bipedal humanoid robot, Halo Motion, which performed Sichuan opera face-changing, were also showcased. In high-level talks, both sides agreed that the family scenario is a core value arena for embodied AI and explored cross-subject ecological collaboration. Liu Jiang noted that Changhong will leverage its manufacturing accumulation in home appliances and connectors to promote dual-empowerment between industrial resources and the robotics business.",
+      "summary_zh": "11月29日，宇树科技创始人王兴兴、联合创始人陈立一行访问长虹科技大厦，与长虹集团党委书记、董事长柳江及相关团队就具身智能业务展开交流。 双方围绕前沿技术探索、家庭场景落地路径和产业生态协同共建进行对话。 王兴兴一行观摩了搭载自研Hong-VLN视觉语言导航模型的机器狗、运用Hong-VLA全身协同控制模型完成联动冰箱分拣水果和抓取衣物等任务的机器人，以及全尺寸双足机器人和表演川剧变脸的小尺寸双足人形机器人Halo Motion。 在座谈中，双方看好家庭场景作为具身智能的核心价值赛场，探讨人形机器人本体迭代及产业演进。 柳江表示将依托长虹在家电和连接器等板块的制造积累，探索家电与机器人友好适配的创新路径，推动产业资源与机器人业务双向赋能。"
+    },
+    {
+      "date": "2026.12.10",
+      "published_at": "2026-12-10T07:47:35+09:00",
+      "headline": "中东这只人形机器人ETF新品，优必选、小鹏均进前十，中国上市公司权重27%仅次于美国",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2557610",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "On December 8, the Abu Dhabi Securities Exchange listed the Gulf region's first humanoid robot ETF, launched by Lunate with the trading code ROBOTS and an annual total expense ratio of 0.49%. Tracking the VettaFi Humanoid Robot Select Market Net Total Return Index, the ETF includes 41 constituents where Chinese enterprises, including Taiwan, account for a total weight of 27.02%, ranking second behind the US at 31.78%. UBTECH and XPeng are among the top ten constituents with weights of 3.26% and 3.22%, respectively. The index weights are based on industry relevance scores rather than market capitalization, with robot components and semiconductors making up nearly 70% of the total weight. In other global markets, US-based ETFs such as KraneShares Global Humanoid Robot and AI Index ETF (KOID) list Unitree Technology as their top holding, while Defiance ETFs launched the US's first ETF focused specifically on the Chinese humanoid robot supply chain (CROB) on August 18.",
+      "summary_zh": "12月8日，阿布扎比证券交易所挂牌海湾地区首只人形机器人ETF，代码为ROBOTS，年总费用率为0.49%。 该产品由阿布扎比资产管理机构Lunate推出，跟踪VettaFi人形机器人精选市场净总回报指数。 指数包含41只成份股，中国企业（含中国台湾地区5.21%）合计权重达27.02%，仅次于美国的31.78%。 优必选和小鹏汽车位列指数前十大成份股，权重分别为3.26%和3.22%。 该指数采用产业相关度评分加权，零部件和半导体企业合计权重接近七成。 此外，中国机器人产业链企业在其他境外ETF中也占有重要比重，例如美国KraneShares全球人形机器人及物理AI指数ETF将宇树科技列为第一大重仓股，而Defiance ETFs旗下的中国机器人ETF（CROB）于8月18日在纳斯达克上市，是美国首只专门聚焦中国人形机器人产业链的ETF。"
+    },
+    {
+      "date": "2026.12.12",
+      "published_at": "2026-12-12T15:55:00+09:00",
+      "headline": "吴蓉：中国拟为人形机器人划下伦理红线 改变产业底层逻辑",
+      "source": "www.hkcna.hk",
+      "url": "https://www.hkcna.hk/cn/content/s6b1cefd8e4b0a7a0379f4bbc.html",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "China's Ministry of Industry and Information Technology (MIIT) recently solicited public opinions on nine mandatory national standard revision projects, including the 'Ethical Design Requirements for Humanoid Robots,' following the release of the Ministry of Science and Technology's 'Research Ethics Guidelines for Intelligent Robots. ' This move shifts China's humanoid robot governance from industry self-discipline to rigid constraints embedded at the product design stage. The proposed standards outline three core ethical red lines: prohibiting the inducement of emotional dependence, requiring a one-touch shutdown for emotional modes, and providing automatic protection for private scenarios like bedrooms and bathrooms. While raising short-term compliance hurdles and filtering out low-priced competitors, these mandatory standards aim to eliminate low-price internal competition and build public trust. Furthermore, China's proactive approach to front-loading ethics into product design contrasts with the US focus on commercial innovation and post-event accountability, and the EU's pre-market approval and full-lifecycle regulation, potentially serving as a competitive compliance asset for Chinese robotics exports.",
+      "summary_zh": "中国工信部此前公开征求《人形机器人伦理设计要求》等9项强制性国家标准制修订计划项目意见，配合科技部此前发布的《智能机器人研发伦理指引》，标志着中国对人形机器人的治理从行业自律进入产品设计之初就锁死伦理底线的刚性约束时代。 新标准划定三条核心伦理红线：禁止诱导情感依赖、情感模式一键关闭以及私密场景自动防护，这将从根本上改变产品的设计逻辑，抑制依赖算法提升情感粘性的开发模式。 短期内该标准会提高合规门槛并对依赖低价内卷的小团队造成冲击，但长期来看有助于规范产业竞争并夯实公众信任基础。 在国际监管路线上，中国将伦理约束前置至设计端的做法与美国侧重事后追责及欧盟的全周期监管路径形成差异，或将成为中国机器人产品出海的竞争优势名片。"
+    },
+    {
+      "date": "2026.12.12",
+      "published_at": "2026-12-12T12:37:45+09:00",
+      "headline": "中国机器人扎堆迪拜GITEX，中东为何成为AI出海新大陆？",
+      "source": "新浪网",
+      "url": "https://k.sina.com.cn/article_1651428902_v626ece2602001mips.html?from=tech",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "At the GITEX Global exhibition in December in Dubai, Chinese technology companies such as Huawei, Alibaba Cloud, China Mobile, ZTE, iFlytek, and robotics firms like Unitree, Pudu, LimX Dynamics, and Deep Robotics had a major presence. GITEX introduced a dedicated 'GITEX World RobotiX' zone dominated by Chinese firms. Middle Eastern countries, particularly the UAE and Saudi Arabia, are becoming vital overseas markets driven by government strategic AI initiatives such as the UAE's National AI Strategy 2031 and Saudi Vision 2030, aiming to make AI a core pillar of non-oil GDP. Chinese firms provide foundational cloud and data center infrastructure—such as Alibaba Cloud's dual-node structure in Dubai and Riyadh—alongside robotics and AI applications that meet local demands caused by extreme outdoor heat and labor shortages. Leveraging integrated manufacturing capabilities, strong supply chain cost advantages, and rapid engineering iteration speeds, Chinese companies are scaling operations and establishing local teams and joint laboratories in the Middle East.",
+      "summary_zh": "12月的迪拜GITEX Global展会上，中国参展商数量仅次于阿联酋，华为、阿里云、中兴、科大讯飞以及宇树科技、普渡机器人、逐际动力、云深处等企业集体亮相，展会首次设立的“GITEX World RobotiX”专区也以中国机器人企业为主。 中东特别是阿联酋与沙特正在成为中国科技企业出海的新大陆，其背后的驱动力包括阿联酋《2031年国家人工智能战略》及沙特“2030愿景”带来的政策增量需求。 中国科技企业在中东的布局涵盖了以华为和阿里云为代表的云与数据中心等基础设施出海，以及面向B端和C端的机器人、智能硬件和AI应用。 中东地区在户外高温、劳动力短缺及推动城市自动化的背景下催生了智能化需求，中国企业凭借完整的制造业能力、产业链成本优势以及快速迭代的工程能力，在当地市场占据了先发位置并持续推进本地化建设。"
+    },
+    {
+      "date": "2026.12.12",
+      "published_at": "2026-12-12T18:02:54+09:00",
+      "headline": "生産年齢人口は20年で約1,300万人減、JR東日本が示す「人手不足の時代」の業務変革 AI・ロボットから日中工事、業界横断の人材育成まで",
+      "source": "観光経済新聞",
+      "url": "https://www.kankokeizai.com/2612121800kks/",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "JR東日本は12月に業務変革の資料を公表し、2040年の生産年齢人口が2020年比で約1,300万人減少する見通しやメンテナンス作業量の増加への対応策を示した。 運転士不足により全国の45%の事業者が影響を受け、福井鉄道や熊本市電などで減便が発生している。 同社はデジタル技術を活用した点検・運行・駅業務の省力化を進めており、Preferred Roboticsと共同開発した線路内自律走行型ロボットやパンタグラフ監視カメラのAI解析、ドローンによる新幹線設備の遠隔点検などを導入または計画している。 さらに、生成AIによる設備復旧支援や窓口対応サービスの実験を進めるほか、京浜東北線や横須賀線で日中・昼夜連続の集中工事を実施し、外国人の特定技能人材を対象とした教育プラットフォームも運営している。",
+      "summary_zh": "JR东日本于12月公布了旨在应对人手不足时代的业务变革资料，指出2040年的生产年龄人口较2020年将减少约1,300万人，而铁路维护作业量预计将有所增加。 由于司机短缺，全国45%的铁路运营商受到影响，福井铁道和熊本市电等已实施减便。 该公司推进利用数字技术实现点检、运行和车站业务的省力化，引入或计划引入与Preferred Robotics共同开发的轨道内自律走行机器人、受电弓监控摄像头的AI解析以及利用无人机进行新干线设备的远程点检等。 此外，该公司还推进生成式AI设备恢复支援与窗口对应服务的实验，在京浜东北线和横须贺线实施白天及昼夜连续的集中施工，并运营面向外国特定技能人才的教育平台。"
     },
     {
       "date": "2026.12.11",
@@ -134,30 +145,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000220.000019209.html",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "株式会社ZEALS于2026年12月2日至4日，在JR东日本推动机器人社会实施的TAKANAWA GATEWAY CITY内商业创造设施“TAKANAWA GATEWAY Link Scholars' Hub”开展了准国産コンパクトヒューマノイド「D1」の実証実験を実施しました。 LiSH Studio1やLiSHカフェにおいて、施設案内、会員からの問い合わせ対応、コーヒー提供などのユースケースを検証しました。 初日には代表の清水正大が特別トークに登壇し、開発背景などを紹介しました。",
-      "summary_zh": "株式会社ZEALS于2026年12月2日至4日，在JR东日本推进机器人社会实施的TAKANAWA GATEWAY CITY内商业创造设施“TAKANAWA GATEWAY Link Scholars' Hub”实施了准国产紧凑型人形机器人“D1”的实证实验。 在LiSH Studio1和LiSHカフェ中验证了设施引导、会员咨询对应以及咖啡提供等用例。 初日，代表清水正大登台进行了特别演讲，介绍了开发背景等内容。"
-    },
-    {
-      "date": "2026.12.11",
-      "published_at": "2026-12-11T11:00:00+09:00",
-      "headline": "ロボット×AIで変わる製造業！ 日本企業が勝ち抜く為のヒントとは？：今後のロボットは何が求められる？（2/3 ページ）",
-      "source": "EDN Japan",
-      "url": "https://edn.itmedia.co.jp/edn/articles/2612/11/news048_2.html",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "ロボット市場は、従来の自動車産業や電気電子産業から幅広い分野へと広がりを見せており、市場予測では2027年頃に自動車／電気電子とそれ以外の割合が逆転すると予測されている。 食品、医薬品、化粧品の三品産業や倉庫・物流分野での自動化が本格化しているほか、AIやセンシング技術の進化により、従来は困難だった多品種少量生産や熟練作業の自動化、デジタル技術を活用したライン設計の効率化が進んでいる。 リョーサン菱洋では、Franka Roboticsの協働ロボット「Franka Research 3」とNVIDIA Isaac ROSを組み合わせ、障害物を回避するデモを構築した。",
-      "summary_zh": "机器人市场正从传统的汽车和电气电子产业拓展至更广泛的领域，市场预测显示，2027年前后汽车及电气电子与其他领域的比例将发生逆转。 食品、医药和化妆品等三品产业以及仓库物流领域的自动化正在全面铺开，随着AI和传感技术的发展，过去难以实现的柔性生产、熟练作业自动化以及数字化产线设计效率提升也取得了进展。 菱洋行（Ryoyo Ryosan）利用Franka Robotics的协作机器人“Franka Research 3”与NVIDIA Isaac ROS相结合，构建了绕过障碍物的演示系统。"
-    },
-    {
-      "date": "2026.12.11",
-      "published_at": "2026-12-11T10:10:02+09:00",
-      "headline": "北海道標津町、ロボット開発6チームの成果発表会を開催",
-      "source": "Dellows News",
-      "url": "https://news.dellows.jp/1629302/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "北海道標津町は、2027年1月29日に生涯学習センター「あすぱる」で「北海道フィールドロボティクスチャレンジ成果発表会」を開催する。 全国から採択された6チームが、一次産業の現場課題に向けたロボット開発と実証結果を発表し、現地での交流会も行う。 第1部では採択6チームの報告や町内のプロジェクト紹介が行われ、第2部では開発者や一次産業関係者が意見を交わす。 発表テーマには、AIロボット見守り、コンテナ苗の植え付け機構、自律型クローラロボットの機能開発、触覚プローブ開発、ドローンによる鹿柵巡回点検、遠隔操作用VRシステムが含まれる。 本プログラムは標津町の一次産業の課題解決を目指す「試せる大地しべつ町プロジェクト」の一環として実施された。",
-      "summary_zh": "北海道标津町将于2027年1月29日在标津町生涯学习中心“Aspar”举办“北海道野外机器人挑战赛成果发布会”。 从全国遴选出的6支队伍将发布针对第一产业现场课题的机器人开发成果及实地验证结果，并举行现场交流会。 第一部分包括6支队伍的汇报及町内项目介绍，第二部分则由开发者与第一产业相关人员交换意见。 发表主题涵盖AI机器人看护、容器苗种植机构、自律型履带机器人功能开发、触觉探针开发、无人机鹿网巡回点检以及远程操作VR系统。 该项目作为旨在解决标津町第一产业课题的“可尝试的大地标津町项目”的一部分实施。"
+      "summary": "株式会社ジールスは、2026年12月2日から4日までの3日間、JR東日本がTAKANAWA GATEWAY CITY内に開設したビジネス創造施設「TAKANAWA GATEWAY Link Scholars' Hub（LiSH）」において、準国産コンパクトヒューマノイド「D1」を用いた実証実験を実施した。 JR東日本は同地区で人とロボットが共生するまちづくりを推進しており、今回の実験ではLiSH Studio1やLiSHカフェを舞台に、施設案内や内覧対応、会員からの問い合わせ対応、コーヒー提供やコミュニケーションといったユースケースを検証した。 初日には代表の清水正大が特別トークに登壇し、D1の開発背景やフィジカルAIの社会実装に向けた取り組みについて紹介した。 ジールスは今回の知見を活かし、JR東日本とともにヒューマノイドの活用領域拡大と社会実装を推進する方針である。",
+      "summary_zh": "株式会社ZEALS于2026年12月2日至4日，在JR东日本于TAKANAWA GATEWAY CITY内设立的商业创造设施“TAKANAWA GATEWAY Link Scholars' Hub（LiSH）”内，对准国产紧凑型人形机器人“D1”进行了实证实验。 JR东日本在该地区推进人与机器人共生的城市建设，本次实验以LiSH Studio1和LiSHカフェ为舞台，验证了设施引导与内览对应、会员咨询对应以及咖啡提供和交流等使用场景。 首日，代表清水正大登台进行了特别演讲，介绍了D1的开发背景及面向物理AI社会实现的举措。 ZEALS将利用此次实验成果，与JR东日本一同推进人形机器人应用领域的扩大与社会实现。"
     },
     {
       "date": "2026.12.10",
@@ -167,30 +156,52 @@
       "url": "https://www.lnews.jp/2026/12/s1210501.html",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "イオングローバルSCMとTelexistenceは、12月10日に物流構造改革の推進に向けたパートナーシップ契約の締結を発表した。 両社は9月30日に契約を締結し、デパレタイズロボット「Phantom」の導入を進めるとともに、シュート下での積み付け作業を担う多用途双腕ロボットとロボット基盤モデルの共同開発を行う。 双腕ロボットの開発は経済産業省とNEDOの「GENIAC」の枠組みで進められる。 Telexistenceは拠点の変化に合わせて移設できる労働力としてロボットを活用する「リキッド・オートメーション」を提唱しており、大規模な据付工事を必要とせず既設倉庫に後付けできるサブスクリプション方式で提供される。 イオングローバルSCMの山本浩喜社長は、将来の物流オペレーション改革の一環であり、生産性向上と持続的な価値創造を進めるとコメントしている。",
-      "summary_zh": "永旺全球SCM（AEON Global SCM）与Telexistence于12月10日宣布签署推进物流结构改革的合作协议。 两家公司于9月30日签署协议，在引入拆垛机器人“Phantom”的同时，将共同开发负责溜槽下方码垛作业的多用途双臂机器人及机器人基础模型。 双臂机器人开发在经济产业省与NEDO推进的生成式AI开发力强化项目“GENIAC”框架下进行。 Telexistence提出了将机器人作为能随基地变化进行迁移的劳动力来运用的“液体自动化”理念，采用无需大规模安装工程即可后装到现有仓库中的订阅制提供。 永旺全球SCM社长山本浩喜表示，该举措是着眼于未来物流运营变革的一环，将继续推进生产率提升和物流现场的持续价值创造。"
-    },
-    {
-      "date": "2026.12.09",
-      "published_at": "2026-12-09T18:15:00+09:00",
-      "headline": "ロボットアーム搭載HomeViewは2027年発売か〜日本での発売記事や価格を予想 - iPhone Mania",
-      "source": "iPhone Mania",
-      "url": "https://iphone-mania.jp/homepod-609820/amp/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "Appleが2027年内の発売を目指し、スマートディスプレイ「HomeView」のロボットアーム搭載モデルの開発を進めていると、Bloombergのマーク・ガーマン記者が報じた。 ロボット版のJ595は、約9インチの横長ディスプレイが細長いロボットアームの先端に取り付けられ、上下左右の動きや台座の360度回転が可能で、手動での位置保持も備えた設計となっている。 駆動モーターの静音化や専用OS「FlashPalazzo」の開発が進み、2027年中の発売見通しが強まっている。 米国などでの初代HomeViewは299ドルで発売されているが、ロボット版の価格は数百ドルから最大1,000ドルまでの価格帯が検討されており、iPhone Maniaの独自試算では米国価格が1,000ドルの場合の日本販売価格を175,800円と予想している。",
-      "summary_zh": "彭博社记者马克·古尔曼报道称，苹果正致力于在2027年内发售搭载机器人手臂的智能显示器“HomeView”机型。 机器人版J595采用约9英寸的横向显示器，安装在细长的机器人手臂前端，可进行上下左右移动及底座360度旋转，并具备手动保持位置的设计。 随着驱动马达静音化及专用操作系统“FlashPalazzo”开发的推进，2027年内发售的预期正在增强。 初代HomeView在美国等地的售价为299美元，而机器人版的售价则在考虑数百美元至最高1,000美元的区间，iPhone Mania的独家测算预计，若美国价格为1,000美元，其日本售价将为175,800日元。"
+      "summary": "イオングローバルSCMとTelexistenceは12月10日、物流構造改革の推進に向けパートナーシップ契約を締結したと発表した。 デパレタイズロボット「Phantom」を導入するほか、経済産業省とNEDOが推進する「GENIAC」の枠組みを活用し、シュート下での積み付け作業を担う多用途双腕ロボットとロボット基盤モデルを共同開発する。 イオングローバルSCMの山本浩喜社長は、将来の物流オペレーションを見据えた改革の一環であるとコメントしている。",
+      "summary_zh": "永旺全球SCM与Telexistence于12月10日宣布签署合作伙伴关系协议，以推进物流结构改革。 双方将引入拆垛机器人“Phantom”，并在经济产业省与新能源产业技术综合开发机构（NEDO）推进的“GENIAC”框架下，共同开发负责滑槽下方堆码作业的多用途双臂机器人及机器人基础模型。 永旺全球SCM社长山本浩喜表示，此举是着眼于未来物流运营改革的一部分。"
     },
     {
       "date": "2026.12.11",
-      "published_at": "2026-12-11T23:21:07+09:00",
+      "published_at": "2026-12-11T12:01:37+09:00",
+      "headline": "北海道標津町が一次産業向けロボット実証の報告会、6チームが登壇",
+      "source": "とれまがニュース",
+      "url": "https://news.toremaga.com/computer/ai/4404923.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "北海道標津町は2027年1月29日に生涯学習センター「あすぱる」で「北海道フィールドロボティクスチャレンジ成果発表会」を開催する。 一次産業の課題にロボット技術で挑むエンジニア公募プログラムで採択された全国6チームが、森林や圃場での実証結果を報告する。 当日はオンライン配信も行われるほか、現地では開発者と地域事業者の交流会も実施される。",
+      "summary_zh": "北海道标津町将于2027年1月29日在生涯学习中心“Aspar”举办“北海道野外机器人挑战赛成果发布会”。 通过工程师公开招募项目入选的全国6支团队，将汇报其利用机器人技术应对第一产业课题在森林及农田中的实证结果。 当天计划进行在线直播，并在当地举办开发者与地区企业的交流会。"
+    },
+    {
+      "date": "2026.12.11",
+      "published_at": "2026-12-11T11:00:00+09:00",
+      "headline": "ロボット×AIで変わる製造業！ 日本企業が勝ち抜く為のヒントとは？：今後のロボットは何が求められる？（2/3 ページ）",
+      "source": "EDN Japan",
+      "url": "https://edn.itmedia.co.jp/edn/articles/2612/11/news048_2.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "ロボット市場は自動車や電気電子産業から三品産業や倉庫・物流分野などへ広がりを見せている。 AIビジョンやセンシング技術の進化により自動化が困難だった領域での導入が進み、AIによる制御の高度化や熟練作業の自動化、デジタル技術を活用した効率化が図られている。 リョーサン菱洋は、Franka Roboticsの協働ロボット「Franka Research 3」とNVIDIA Isaac ROSを組み合わせた障害物回避デモを構築した。",
+      "summary_zh": "机器人市场正从汽车及电气电子产业向三品产业及仓库物流领域等方向扩展。 随着AI视觉与传感技术的发展，过去难以实现自动化的领域得以推进自动化，并利用AI实现控制高度化、熟练作业自动化以及数字化技术的高效应用。 菱洋电子（Ryoyo Ryosan）构建了将Franka Robotics的协作机器人“Franka Research 3”与NVIDIA Isaac ROS相结合的避障演示。"
+    },
+    {
+      "date": "2026.12.11",
+      "published_at": "2026-12-11T22:00:00+09:00",
       "headline": "製造業からイノベーションの現場へAGIBOT、日本企業との協業の可能性を探る",
-      "source": "Howl.Link",
-      "url": "https://t.co/S33TtMaIuD",
+      "source": "valuepress",
+      "url": "https://www.value-press.com/s/pressrelease/386456",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "AGIBOT（智元）は2026年12月8日に製造業向けイベント「Red Hat Manufacturing Day 2026」に参加し、商用ヒューマノイドロボット「A3Ultra」による飲料水の自律的な受け渡しを実演しました。 イベントでは、ソフトウェア制御やオープンな技術基盤、ITとOTの融合を通じた製造業におけるフィジカルAIの役割が議論されました。 実機デモでは、最大20自由度のOmniHand多指ハンドを備えたA3Ultraが、全方向の触覚センシングに対応して物品をつかみ手渡す一連の動作を自律的に行いました。 AGIBOTは、企業ショールームでの来客対応や見学案内、施設巡回点検、物品受け渡しを用途として想定しています。 日本企業や施設運営者、システムインテグレーターとの協業では、案内ルート、巡回確認地点、既存システムとの連携方法などを共同で検討し、一つの案内ルートや受け渡し作業から検証を開始する予定です。",
-      "summary_zh": "智元机器人（AGIBOT）于2026年12月8日参加了面向制造业的“Red Hat Manufacturing Day 2026”活动，并利用商用人形机器人“A3Ultra”演示了饮用水的自主传递。 活动期间，各方围绕软件控制、开放技术基础以及IT与OT融合等主题，探讨了具身智能在制造业现场的作用。 在实机演示中，配备最多20个自由度OmniHand多指灵巧手、支持全方向触觉传感的A3Ultra自主完成了抓取并递送饮用水的一系列动作。 AGIBOT设想将A3Ultra的应用场景拓展至企业展厅迎宾、参观导览、设施巡检以及物品交接。 该公司计划与日本制造企业、设施运营商及系统集成商开展合作，共同探讨导览路线、巡检确认点及现有系统对接方法，并从单一的导览路线或交接任务开始验证。"
+      "summary": "AGIBOT participated in the Red Hat Manufacturing Day 2026 event on December 8, 2026, demonstrating its commercial humanoid robot, A3Ultra, autonomously picking up and handing over drinking water. The demonstration showcased physical AI applications in manufacturing, supported by the robot's OmniHand multi-finger hand with touch sensing. AGIBOT is considering collaborations with Japanese manufacturing companies, facility operators, and system integrators for corporate showroom guidance, facility patrols, and item handovers, starting with initial route evaluations and learning data collection.",
+      "summary_zh": "AGIBOT（智元）于2026年12月8日参加了制造业活动“Red Hat Manufacturing Day 2026”，并演示了商用人形机器人“A3Ultra”自律抓取并递送饮用水的过程。 此次展示介绍了制造业中物理AI的应用，其多指灵巧手支持全方向触控感应。 AGIBOT计划与日本制造企业、设施运营商及系统集成商合作，将A3Ultra应用于企业展厅导览、设施巡检和物品交接，并从单一引导路线及任务验证开始逐步推进。"
+    },
+    {
+      "date": "2026.12.12",
+      "published_at": "2026-12-12T20:45:15+09:00",
+      "headline": "GITEX Launches Dubai Robotics Show With AGIBOT And Unitree As Launch Partners",
+      "source": "SMBtech",
+      "url": "https://smbtech.au/news/gitex-launches-dubai-robotics-show-with-agibot-and-unitree-as-launch-partners/",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "GITEX announced a new robotics and mobility event, GITEX World RobotiX, scheduled for September 15 and 16, 2027 at the Dubai World Trade Centre. Humanoid robot maker AGIBOT, legged robot developer Unitree, bionic hand specialist Hyperhands, regional distributor Lootah Robotics, and deployment firms Mango Robotics, Besomi, and Taleed Robotics have signed on as launch partners. Organisers expect over 300 exhibitors from more than 60 countries. The event aligns with a global robotics market estimated to reach US$421 billion by 2035 and features a dedicated showcase for Chinese robotics, a Humanoid Arena, and a Robotics Startup & Investor Hub.",
+      "summary_zh": "GITEX宣布将于2027年9月15日至16日在迪拜世界贸易中心举办全新的机器人与移动出行活动“GITEX World RobotiX”。 人形机器人制造商AGIBOT、四足机器人开发商Unitree、仿生手专家Hyperhands、区域分销商Lootah Robotics以及部署公司Mango Robotics、Besomi和Taleed Robotics已签约成为启动合作伙伴。 组织者预计将有来自60多个国家的300多家参展商参加此次为期两天的展会。 该活动旨在对接预计到2035年将达到US$421 billion规模的全球机器人市场，并包含中国机器人专区、人形机器人竞技场以及初创企业与投资者中心。"
     },
     {
       "date": "2026.12.12",
@@ -200,8 +211,8 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-shares-suddenly-020627359.html",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Agility Robotics Inc. (NASDAQ:AGLT) climbed 14.07 percent on Friday to finish at $10.42 apiece, as investors repositioned their portfolios ahead of business updates next week. The company announced that it would provide a business update to discuss its commercial momentum, strategy, and operational highlights after market close on Wednesday, December 16. In other news, Agility Robotics Inc. announced earlier this month that Asylon Robotics bagged a $2 million contract with the US Air Force that will bring Digit into a new defense application supporting aircraft inspections. The 18-month effort, led by Asylon Robotics, will integrate Digit into Asylon's DroneIQ command-and-control platform to coordinate aerial, ground, and humanoid robotic teams to perform autonomous aircraft inspections at the Warner Robins Air Logistics Complex (WR-ALC) at Robins Air Force Base, Georgia. The program aims to cut task completion time by up to 50 percent while one operator supervises five or more robots operating autonomously.",
-      "summary_zh": "Agility Robotics Inc. (NASDAQ:AGLT) 在周五上涨 14.07%，收盘报每股 $10.42，原因是投资者在下周业务更新前重新调整了投资组合。 该公司宣布将于 12 月 16 日星期三收盘后提供业务更新，讨论其商业势头、战略和运营亮点。 此外，Agility Robotics Inc. 本月早些时候宣布，Asylon Robotics 获得了美国空军一份价值 $2 million 的合同，该合同将把 Digit 引入支持飞机检查的新防务应用中。 这项为期 18 个月的工作由 Asylon Robotics 主导，将把 Digit 整合到 Asylon 的 DroneIQ 指挥控制平台中，以协调空中、地面和人形机器人团队，在佐治亚州罗宾斯空军基地的华纳罗宾斯航空后勤综合体 (WR-ALC) 执行自主飞机检查。 该项目旨在将任务完成时间缩短最多 50%，同时由一名操作员监督五个或更多自主运行的机器人。"
+      "summary": "Agility Robotics Inc. shares climbed 14.07 percent on Friday to finish at $10.42 as investors repositioned portfolios ahead of a scheduled business update on Wednesday, December 16, covering commercial momentum, strategy, and operational highlights. In other news, Asylon Robotics secured a $2 million contract with the US Air Force earlier this month to integrate Agility's Digit humanoid robot into the DroneIQ command-and-control platform. This 18-month effort at the Warner Robins Air Logistics Complex aims to coordinate aerial, ground, and humanoid robotic teams for autonomous aircraft inspections, potentially cutting task completion time by up to 50 percent.",
+      "summary_zh": "Agility Robotics Inc. （NASDAQ:AGLT）股价在周五上涨14.07%，收于$10.42，此前投资者在定于12月16日周三收盘后公布业务更新之前重新调整了投资组合。 该公司的业务更新预计将涉及商业势头、战略和运营亮点。 此外，该公司本月早些时候宣布Asylon Robotics获得了一份来自美国空军的$2 million合同，将在佐治亚州罗宾斯空军基地的华纳罗宾斯航空后勤综合体中，将Digit人形机器人集成到DroneIQ指挥控制平台中，用于执行自主飞机检查，旨在将任务完成时间缩短最多50 percent。"
     },
     {
       "date": "2026.12.12",
@@ -211,30 +222,19 @@
       "url": "https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Matic, known for its robot vacuum, has teased its first humanoid robot with a landing page labeled Droid, revealing a friendly-looking robot that is coming in Spring 2027. The robot features a pair of big eyes, two angled cameras or sensors on the side, a central camera, and an LED indicator. A Matic representative did not immediately respond to a request for additional details. The robot has arms, a distinct torso, and a head, leading to expectations of a generalized robot helper that sorts items, though it remains unclear if the arms feature grippers or full-fingered digits, or if it will be bipedal or have treads. The large bulbous torso suggests treads, similar to the Matic robot vacuum. While the idea of a chore-helping robot is compelling, and Matic has a proven product history, transforming a single-purpose floor cleaner into a generalized robot interacting with humans presents different challenges.",
-      "summary_zh": "以制造扫地机器人闻名的 Matic 最近在其标注为 Droid 的着陆页上预告了其首款人形机器人，展示了一款外形友好的机器人，并宣布将于 2027 年春季推出。 该机器人配备了一对大眼睛、侧面两个倾斜的摄像头或传感器、一个中央摄像头以及一个 LED 指示灯。 Matic 的一位代表没有立即回复关于更多细节的查询。 该机器人拥有手臂、明显的躯干和头部，预计将成为能够分分类物品的通用机器人助手，但目前尚不清楚其手臂采用的是夹爪还是全指手，以及它是双足行走还是采用履带。 其硕大的球状躯干让人联想到 Matic 扫地机器人的履带设计。 尽管家务辅助机器人的概念十分吸引人，且 Matic 拥有经过市场验证的产品历史，但将单一用途的地面清洁机器人转化为与人类交互的通用机器人，依然面临着不同的挑战。"
-    },
-    {
-      "date": "2026.12.12",
-      "published_at": "2026-12-12T03:21:37+09:00",
-      "headline": "Realbotix Wants to Put a $12,000 Humanoid Robot in Your Living Room",
-      "source": "Gadget Review",
-      "url": "https://www.gadgetreview.com/realbotix-wants-to-put-a-12000-humanoid-robot-in-your-living-room",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "Realbotix is accepting reservations for Series 1, a line of humanoid robots built around social interaction rather than industrial tasks, with each unit featuring its own face, voice, and named personality such as Aria, Mila, Dave, or Amar. The initial production run is limited to 225 tabletop units and 25 full-body units, with deliveries estimated to begin in the second half of 2027 in the United States only. The tabletop model stands 31 to 32 inches tall, weighs about 25 pounds, fits within a 13-by-13-inch footprint, and has 17 degrees of freedom. The full-body version stands 72 to 77 inches tall, weighs approximately 88 pounds, and includes 39 degrees of freedom, articulated fingers, a quad-microphone array, stereoscopic cameras, and stereo speakers. Hardware pricing is $11,950 for the tabletop model and $59,950 for the full-body version, requiring a $199 reservation deposit and a monthly AI subscription starting at $19.99 for the Base plan and $39.99 for the Plus plan. Additionally, the optional Vinci Vision System costs $24,950 and requires the Enterprise with Vision subscription plan listed at $199 per month.",
-      "summary_zh": "Realbotix 正在接受 Series 1 系列人形机器人的预定，该系列机器人主打社交互动而非工业任务，每个机器人都有自己的面孔、声音以及诸如 Aria、Mila、Dave 或 Amar 的命名个性。 首批生产规模有限，包括 225 台桌面式单元和 25 台全身式单元，预计交付将于 2027 年下半年开始且仅限美国。 桌面型号高 31 至 32 英寸，重约 25 磅，底座尺寸为 13 乘 13 英寸，拥有 17 个自由度。 全身型号高 72 至 77 英寸，重约 88 磅，包含 39 个自由度、关节手指、四麦克风阵列、立体摄像机和立体扬声器。 硬件定价为桌面型号 $11,950，全身型号 $59,950，需要支付 $199 的预定押金，并需订阅月度人工智能服务，其中基础版每月 $19.99，升级版每月 $39.99。 此外，可选的 Vinci Vision System 售价为 $24,950，并需要订阅每月标价 $199 的带视觉企业版计划。"
+      "summary": "Matic teased its first humanoid robot labeled Droid on a landing page, featuring a friendly design with big eyes and sensors, with a helper arriving in Spring 2027. The robot includes arms, a distinct torso, and a head, designed as a generalized robot helper that can sort items. While Matic is known for its well-reviewed robot vacuums, the transition from a single-purpose floor cleaner to a generalized humanoid robot presents distinct technical challenges in height, task training, and human interaction, as noted in industry context.",
+      "summary_zh": "Matic在标记为Droid的着陆页上预告了其首款人形机器人，该机器人拥有大眼睛和传感器的友好外观，并宣称新的帮手将于2027年春季到来。 该机器人配备手臂、独特的躯干和头部，预计将成为能够分拣物品的通用型机器人帮手. 虽然Matic以其备受好评的机器人吸尘器闻名，但正如行业背景所指出，从单一用途的地板清洁器转型为通用人形机器人在高度、任务训练和人类交互方面面临着不同的技术挑战。"
     },
     {
       "date": "2026.12.11",
-      "published_at": "2026-12-11T22:45:00+09:00",
-      "headline": "China's Newest Humanoid Robot Is Built For The Battlefield",
-      "source": "SlashGear",
-      "url": "https://www.slashgear.com/2342155/china-humanoid-combat-support-robot-reveal/",
+      "published_at": "2026-12-11T19:00:15+09:00",
+      "headline": "US Air Force Taps Digit Humanoid Robot in $2M Deal to Cut Aircraft Inspection Time",
+      "source": "Military.com",
+      "url": "https://www.military.com/us-air-force-taps-digit-humanoid-robot-2m-deal-cut-aircraft-inspection-time",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "China unveiled its latest battlefield humanoid robot, developed by China North Industries Group Corporation (Norinco), with footage aired by Chinese state broadcaster CCTV on December 3, 2026. The autonomous robot is decked out in military gear, including a helmet, and is fully articulated like a flesh-and-blood human. It can drop into a crawl, grab dummy explosives, place a demolition charge, and move out of the area to prevent damage to itself. Equipped with onboard communication nodes linking 5G, fiber, and radio frequency networks, the android allows real-time data exchange and connection to command for operations. According to a Norinco spokesman, the android has strong situational awareness thanks to an onboard suite of optics and radar sensors, enabling autonomous patrols or the securing of key areas of interest while handling delicate tasks via flexible hands.",
-      "summary_zh": "中国公布了其最新的战场人形机器人，该机器人由中国兵器工业集团公司（Norinco）开发，中国国家电视台央视于 2026 年 12 月 3 日播出了相关画面。 这个自主机器人身着包括头盔在内的军用装备，像有血有肉的人类一样完全关节化。 它能够卧倒爬行、抓取假炸药、安放爆破装置，并撤离该区域以避免自身受损。 该仿人机器人配备了连接 5G、光纤和射频网络的机载通信节点，能够进行实时数据交换并与作战指挥中心连接。 据 Norinco 发言人称，由于配备了机载光学和雷达传感器套件，该机器人具备很强的态势感知能力，能够进行自主巡逻或保卫关键利益区域，同时通过灵活的手部处理精密任务。"
+      "summary": "The U. S. Air Force awarded Asylon Robotics an approximately $2 million contract under the Small Business Innovation Research program to integrate Agility Robotics' Digit humanoid robot into Asylon's existing network of autonomous aerial and ground robots at the Warner Robins Air Logistics Complex in Georgia. The 18-month contract, awarded on December 1, funds an AI system enabling a single operator to supervise multiple robots performing aircraft inspections, aiming to reduce task completion times by up to 50%. The initiative responds to persistent depot maintenance delays, where a GAO report found 73% of Air Force aircraft undergoing depot maintenance in fiscal year 2024 exceeded scheduled completion dates.",
+      "summary_zh": "美国空军通过小企业创新研究计划向Asylon Robotics授予了一份价值约为$2 million的合同，旨在将Agility Robotics的Digit人形机器人整合到佐治亚州华纳罗宾斯航空后勤综合体中Asylon现有的空中和地面自主机器人网络中。 这份于12月1日授予的为期18个月的合同资助了一个人工智能系统，使单个操作员能够监督多个机器人执行飞机检查，目标是将任务完成时间缩短最多50%。 该计划旨在应对持续的仓库维护延误问题，此前政府问责局在5月发布的一份报告发现，在2024财年，接受仓库维护的空军飞机中有73%超过了原定的完工日期。"
     }
   ]
 }
