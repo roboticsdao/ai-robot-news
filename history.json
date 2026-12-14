@@ -1,5 +1,12 @@
 [
   {
+    "id": "20261214_1127",
+    "date": "2026.12.14",
+    "time": "11:27 JST",
+    "file": "AI_Robot_News_20261214.html",
+    "count": 20
+  },
+  {
     "id": "20261213_1858",
     "date": "2026.12.13",
     "time": "18:58 JST",
@@ -621,12 +628,5 @@
     "time": "12:01 JST",
     "file": "AI_Robot_News_20260915.html",
     "count": 19
-  },
-  {
-    "id": "20260913_1021",
-    "date": "2026.09.13",
-    "time": "10:21 JST",
-    "file": "AI_Robot_News_20260913.html",
-    "count": 20
   }
 ]
