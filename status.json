@@ -1,7 +1,7 @@
 {
   "state": "partial",
-  "checked_at": "2026-12-16T19:10:45.982434+09:00",
-  "latest_article_at": "2026-12-16T18:48:29+09:00",
+  "checked_at": "2026-12-17T05:15:49.151358+09:00",
+  "latest_article_at": "2026-12-17T03:57:22+09:00",
   "articles": 20,
   "sections": {
     "美国 / United States": 5,
@@ -10,5 +10,5 @@
     "Humanoid Robotics": 5
   },
   "shortfalls": {},
-  "translations_missing": 10
+  "translations_missing": 5
 }
