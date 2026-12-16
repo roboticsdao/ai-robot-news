@@ -1,18 +1,51 @@
 {
   "kind": "hand",
-  "updated_at": "2026-12-16T01:37:01.395410+09:00",
+  "updated_at": "2026-12-16T19:09:07.099356+09:00",
   "status": {
-    "state": "partial",
-    "checked_at": "2026-12-16T01:37:01.395410+09:00",
-    "latest_article_at": "2026-12-15T22:53:43+09:00",
+    "state": "ok",
+    "checked_at": "2026-12-16T19:09:07.099356+09:00",
+    "latest_article_at": "2026-12-16T18:55:00+09:00",
     "articles": 8,
     "sections": {
       "Global": 8
     },
     "shortfalls": {},
-    "translations_missing": 2
+    "translations_missing": 0
   },
   "articles": [
+    {
+      "date": "2026.12.16",
+      "published_at": "2026-12-16T18:55:00+09:00",
+      "headline": "Model-Training Demand Ignites Full Direct-Drive Dexterous Hands as New Favorite in Robotics R&D",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/90f6b4f3-04a5-42c2-b1c2-427fb8c70bc1",
+      "language": "English",
+      "section": "Global",
+      "summary": "Model R&D teams are driving demand for full direct-drive dexterous hands in robotics. LinkerBot, Inspire Robots, and Critical Point discussed direct-drive strategies at the 7th China Robotics Industry Annual Conference. Direct-drive designs use motors to control joints directly, reducing decoupling computations in transmission relationships and facilitating data mapping and algorithm training. While requiring more drive-unit metadata collection, algorithms can control joint bending more precisely and expand manipulation skills. Veichi Electric noted micro frameless motors suit direct-drive dexterous hands, while hollow-cup motors fit in-palm linkage and tendon-driven forearm solutions. Companies position products for research and data collection, such as Inspire Robots' 22-degree-of-freedom product, Zhaowei Machinery & Electronics' B20, and LinkerBot's high-degree-of-freedom products. Inspire Robots targets 30,000 to 50,000 shipments for humanoid robots this year, and Critical Point delivered 15,000 dexterous hands in the first three quarters, expecting over 20,000 for the full year. Product structures vary, with main shipments still being 6 to 13 degree-of-freedom products because customers calculate costs by task.",
+      "summary_zh": "模型研发团队正推动全直驱灵巧手成为机器人研发的新宠。 LinkerBot、因时科技和Critical Point在第七届中国机器人行业年会上阐述了各自的直驱技术策略。 直驱设计通过电机直接控制关节，减少了传动关系中的部分解耦计算，使数据映射和算法训练更加容易。 虽然这需要收集更多驱动单元元数据，但算法能更精准地控制手指关节弯曲，并扩展可实现的操控技能。 汇川技术在投资者关系活动记录中表示，微型无框电机更适合直驱灵巧手，而空心杯电机对应掌内联动和肌腱驱动前臂方案。 各公司将产品定位於科研和数据采集，例如因时科技推出的22自由度产品、兆威机电的B20以及LinkerBot的高自由度产品。 因时科技此前透露其人形机器人板块灵巧手今年出货目标为30000到50000只，而Critical Point前三季度交付了15000只灵巧手，预计全年交付量超过20000只。 产品结构显示出各市场的不同选择，因时科技的产品涵盖6到24自由度，目前主要出货量仍是6到13自由度产品，因为终端客户按任务计算成本。"
+    },
+    {
+      "date": "2026.12.16",
+      "published_at": "2026-12-16T09:41:00+09:00",
+      "headline": "他山科技付宜晖：灵巧手触觉传感器渗透率有望在未来两三年达到90%",
+      "source": "Sohu",
+      "url": "https://m.sohu.com/a/1115416123_120044912?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "In Xiaolongxia processing, automated equipment with end-mounted tactile sensors and models can autonomously adjust force to improve meat yield based on shrimp size variations. Similar applications occur in consumer electronics, such as mobile phone flexible cable and connector assembly, where tactile perception helps robots increase task execution success rates. As embodied AI robots expand from demonstrations to industrial operations and human-computer interactions, tactile perception is becoming a key factor affecting task execution capabilities. At the 7th China Robotics Industry Annual Conference, YouShan Technology market and ecosystem vice president Fu Yihui stated in an interview that the proportion of dexterous hands equipped with tactile sensors has risen from about 20% in 2025 to about 60% currently. Meanwhile, downstream customer demand for tactile sensors is expanding from fingertips to finger pads, palms, and other body parts of the robot.",
+      "summary_zh": "在小龙虾加工过程中，自动化设备通过在末端搭载触觉传感器并结合相应模型，能够根据虾的大小差异自主调整力度以提升虾肉出成率。 类似的场景也出现在手机排线与卡扣装配等消费电子生产环节中，引入触觉感知能力可进一步提升机器人任务执行成功率。 随着具身智能机器人从表演展示向工业作业和人机交互等实际应用场景拓展，触觉感知正成为影响机器人任务执行能力的重要因素。 在他山科技市场及生态副总裁付宜晖在第七届中国机器人行业年会上接受媒体采访时表示，配备触觉传感器的灵巧手比例已经从2025年的20%左右提升至目前的60%左右，同时下游客户对于触觉传感器的需求也正从指尖向指腹、手掌乃至机器人其他身体部位拓展。"
+    },
+    {
+      "date": "2026.12.16",
+      "published_at": "2026-12-16T07:20:32+09:00",
+      "headline": "灵巧手出货量翻倍背后：电子皮肤与传感器率先迎来“质的变化”",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2462145",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "Dexterous hand manufacturers began batch shipments in the first half of the year, with sales exceeding the previous full year and notable downstream demand growth. Upstream accessories like electronic skin, sensors, and sensing chips are experiencing earlier explosions, with electronic skin expanding from hands to the entire body. At the 2026 World Robot Conference, Lease Intelligence stated that 2,000 dexterous hands were delivered last year, while nearly 5,000 were delivered in the first half of this year, doubling the previous year's total. AOA Robot CEO Ni Hualiang noted the company is processing three large orders of 1,000, 2,000, and 3,000 units, totaling nearly 5,000 to 6,000 units, while continuously delivering daily orders of dozens or hundreds. AOA Robot's cooperative partners grew from over a dozen in the first year and more than 100 in the second year, to nearly 300 partners in the first half of the year. The industry faces a contradiction triangle of performance, cost, and mass production, with hollow-cup motors experiencing significant waste due to a 40% to 50% yield rate. AOA Robot revealed that among nearly 300 partners, 90% are in the concept verification POC stage, and only 10% enter actual procurement, contributing over 90% of revenue. Lease Intelligence states the current price is under 10000 yuan, with an ultimate goal not exceeding 10% to 15% of the complete machine, potentially dropping to hundreds of yuan in the long term. Driven by tactile perception needs, Hanwei Technology and Rockchip noted increased demand for sensors and sensing chips. AOA Robot presented electronic skin achieving 32x32 dot-matrix perception to capture three-dimensional forces from 0.2 Newtons to 2000 Newtons.",
+      "summary_zh": "部分灵巧手厂家今年上半年开始批量出货，销量超过去年全年，下游需求增幅明显，上游电子皮肤、传感器和传感芯片等配件更先爆发，电子皮肤从手扩展到全身。 雷赛智能在2026世界机器人大会现场透露，去年交付约2000只灵巧手，今年上半年交付近5000只，实现翻倍增长。 傲意科技CEO倪华良表示公司正推进1000台、2000台、3000台三笔大单，合计近五六千台，日常几十台和上百台规模的订单也在持续交付，合作伙伴上半年接近300家。 灵巧手行业面临性能、成本和量产的矛盾三角，空心杯电机良率僅百分之四五十导致大部分浪费并推高成本。 傲意科技透露近300家合作伙伴中90%处于POC阶段，仅10%进入实际采购并贡献90%以上收入。 雷赛智能指出灵巧手今年价格在万元以内，终极目标不超过整机10%-15%，长期可能达到几百块钱水平。 汉威科技和瑞芯微指出传感器和感知芯片需求增幅大，傲意科技展示了可实现32x32点阵感知并捕获0.2牛到2000牛三维力的电子皮肤。"
+    },
     {
       "date": "2026.12.15",
       "published_at": "2026-12-15T22:53:43+09:00",
@@ -21,8 +54,8 @@
       "url": "https://www.jushenhome.com/news/2874",
       "language": "Chinese",
       "section": "Global",
-      "summary": "12 月 10 日至 11 日，第七届中国机器人行业年会在杭州举行。 作为本届年会总冠名单位，因时科技围绕机器人核心部件技术创新、产品应用及产业生态协同，携多系列灵巧手、微型伺服电缸等产品亮相大会，与行业各方交流具身智能技术发展与产业化实践。 大会期间，因时科技创始人 & CEO 蔡颖鹏发表主题演讲；RH5MK1 系列 22 自由度全直驱灵巧手开启全球正式发售；因时科技联合宇树科技、杭州职业技术大学举行《机器人产教协同创新路线图》启动仪式。 此外，公司及相关代表获得多项行业荣誉。 具身智能走向实际应用，机器人不仅需要具备环境感知与智能决策能力，更需要通过可靠的执行部件，将决策转化为真实的物理操作。 大会现场，因时科技创始人 & CEO 蔡颖鹏围绕《具身向实 —— 以灵巧执行构筑具身智能的物理根基》发表主题分享，从灵巧操作的技术演进与产业应用出发，探讨核心部件在具身智能发展中的价值与作用。",
-      "summary_zh": "12 月 10 日至 11 日，第七届中国机器人行业年会在杭州举行。 作为本届年会总冠名单位，因时科技围绕机器人核心部件技术创新、产品应用及产业生态协同，携多系列灵巧手、微型伺服电缸等产品亮相大会，与行业各方交流具身智能技术发展与产业化实践。 大会期间，因时科技创始人 & CEO 蔡颖鹏发表主题演讲；RH5MK1 系列 22 自由度全直驱灵巧手开启全球正式发售；因时科技联合宇树科技、杭州职业技术大学举行《机器人产教协同创新路线图》启动仪式。 此外，公司及相关代表获得多项行业荣誉。 具身智能走向实际应用，机器人不仅需要具备环境感知与智能决策能力，更需要通过可靠的执行部件，将决策转化为真实的物理操作。 大会现场，因时科技创始人 & CEO 蔡颖鹏围绕《具身向实 —— 以灵巧执行构筑具身智能的物理根基》发表主题分享，从灵巧操作的技术演进与产业应用出发，探讨核心部件在具身智能发展中的价值与作用。"
+      "summary": "The 7th China Robotics Industry Annual Conference was held in Hangzhou from December 10 to 11. As the title sponsor, Inspire-Robots showcased multi-series dexterous hands, micro servo electric cylinders, and other products, and held a global official launch for the RH5MK1 series 22-degree-of-freedom full direct-drive dexterous hand. Founder and CEO Cai Yingpeng delivered a keynote speech on dexterous execution building the physical foundation of embodied intelligence, noting that dexterous hands serve as the interface connecting robots to the physical world. Inspire-Robots has completed technical route layouts including linkages, tendon-tendon mixed drives, and direct drives. At the event, Hangzhou Vocational and Technical College, Inspire-Robots, and Unitree held a launch ceremony for the Robot Industry-Education Collaborative Innovation Roadmap. Inspire-Robots officially launched the RH5MK1 series 22-degree-of-freedom full direct-drive dexterous hand featuring a bipedal five-finger structure, joint end-position closed-loop control, fingertip six-axis force sensing, and whole-palm flexible touch, with a fingertip force resolution of 0.005 N. In the LeadeRobot 2026 annual selection, Inspire-Robots won the LeadeRobot 2026 Annual Dexterous Hand Technology Breakthrough Award, Cai Yingpeng won the Annual China Robotics Industry Influential Figure award, and the company was listed on the LeadeRobot 2026 Annual China Robot Most Listed Potential List TOP50.",
+      "summary_zh": "第七届中国机器人行业年会于12月10日至11日在杭州举行。 作为总冠名单位，因时科技携多系列灵巧手、微型伺服电缸等产品亮相大会，并开启RH5MK1系列22自由度全直驱灵巧手全球正式发售。 因时科技创始人兼CEO蔡颖鹏发表主题分享，指出灵巧手是机器人连接物理世界的接口，公司已完成连杆、腱绳混驱及直驱三大技术路线布局。 大会期间，杭州职业技术大学、因时科技、宇树科技共同举行《机器人产教协同创新路线图》启动仪式。 因时科技正式发售的RH5MK1系列采用22自由度仿人五指结构，融合运动控制、触觉感知及关节模组技术，指尖力分辨率达到0.005 N。 在LeadeRobot 2026年度评选中，因时科技获得LeadeRobot 2026年度灵巧手技术突破奖，蔡颖鹏获得年度中国机器人行业影响力人物荣誉，因时科技同时入选LeadeRobot 2026年度中国机器人最具上市潜力榜TOP50。"
     },
     {
       "date": "2026.12.15",
@@ -32,30 +65,8 @@
       "url": "https://www.jushenhome.com/news/2863",
       "language": "Chinese",
       "section": "Global",
-      "summary": "一套灵巧手硬件，怎样才能真正学会在现实世界里完成任务？ 灵心巧手给出的答案是：把遥操作示教、数据采集与审核、策略训练、真机部署连成一条开源工具链，并向上对接通用大模型与具身智能体，Linker LeRobot 由此成为大模型与物理世界之间的标准化执行层，本次面向行业开源。 01 搭建公共底座，首个五指灵巧手开源框架 灵巧手作为终端执行器，是机器人连接物理世界的 “最后一厘米”。 它和传统夹爪最核心的差异在于，具备五指仿生结构与精细操作能力；依托具身大模型等算法能力，能够适配形态各异的物体，完成多样化操作任务。 但现实情况是，一只手从开封到使用，开发者往往要同时解决多个问题：硬件形态、多指协同、时序控制、数据规范等等，这些环节往往对应不同工具、接口互不兼容。 想象一下，一只灵巧手的部署前，市面上有成百上千的厂商 “各自为战”，自己定义接口、自己写驱动、自己建软件生态，社会性的研发资源被大量消耗。",
-      "summary_zh": "一套灵巧手硬件，怎样才能真正学会在现实世界里完成任务？ 灵心巧手给出的答案是：把遥操作示教、数据采集与审核、策略训练、真机部署连成一条开源工具链，并向上对接通用大模型与具身智能体，Linker LeRobot 由此成为大模型与物理世界之间的标准化执行层，本次面向行业开源。 01 搭建公共底座，首个五指灵巧手开源框架 灵巧手作为终端执行器，是机器人连接物理世界的 “最后一厘米”。 它和传统夹爪最核心的差异在于，具备五指仿生结构与精细操作能力；依托具身大模型等算法能力，能够适配形态各异的物体，完成多样化操作任务。 但现实情况是，一只手从开封到使用，开发者往往要同时解决多个问题：硬件形态、多指协同、时序控制、数据规范等等，这些环节往往对应不同工具、接口互不兼容。 想象一下，一只灵巧手的部署前，市面上有成百上千的厂商 “各自为战”，自己定义接口、自己写驱动、自己建软件生态，社会性的研发资源被大量消耗。"
-    },
-    {
-      "date": "2026.12.15",
-      "published_at": "2026-12-15T20:08:16+09:00",
-      "headline": "[Top 100 Insight] ZHAOWEI's A and H Shares Rise in Tandem as Dexterous Hands Gain Fresh Valuation from Capital",
-      "source": "Longbridge",
-      "url": "https://longbridge.com/en/news/308794933",
-      "language": "English",
-      "section": "Global",
-      "summary": "On December 15, the concept of humanoid robots once again became a focal point for capital inflows. ZHAOWEI (02692. HK) saw its H-shares surge by 16.89%, while its A-shares (003021. SZ) simultaneously hit the 10% daily limit up. The similar pricing direction across both A-share and H-share markets on the same day was not driven by company announcements, but by successive catalysts emerging from the industry side.",
-      "summary_zh": ""
-    },
-    {
-      "date": "2026.12.15",
-      "published_at": "2026-12-15T06:31:00+09:00",
-      "headline": "灵巧手出货量翻倍背后：电子皮肤与传感器率先迎来“质的变化”",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2462145",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "①部分灵巧手厂家今年上半年开始批量出货，销量超过去年全年，下游需求增幅明显； ②灵巧手上游电子皮肤、传感器、传感芯片等配件或更先爆发，电子皮肤开始从手扩展到全身。 财联社8月24日讯（记者 张良德 黄路 实习记者 刘亚鹏）从实验室的演示样品到工厂里的实操工具，具身智能产业正在经历一场由“手”引发的供应链变局。 当整机厂商还在万台级量产的门槛前徘徊，上游的灵巧手、电子皮肤与核心传感器企业，已经率先触摸到了确定性的订单。 “去年交付了2000只左右的灵巧手，今年上半年我们已经交付了接近5000只，已经在去年的全年基础上又翻了一倍。 ”在2026世界机器人大会现场，雷赛智能展台人员透露了这一数据。 这并非孤例——傲意科技CEO倪华良同样对财联社记者表示，公司近期正在推进三笔大订单，分别为1000台、2000台、3000台，“合计接近五六千台”。",
-      "summary_zh": "①部分灵巧手厂家今年上半年开始批量出货，销量超过去年全年，下游需求增幅明显； ②灵巧手上游电子皮肤、传感器、传感芯片等配件或更先爆发，电子皮肤开始从手扩展到全身。 财联社8月24日讯（记者 张良德 黄路 实习记者 刘亚鹏）从实验室的演示样品到工厂里的实操工具，具身智能产业正在经历一场由“手”引发的供应链变局。 当整机厂商还在万台级量产的门槛前徘徊，上游的灵巧手、电子皮肤与核心传感器企业，已经率先触摸到了确定性的订单。 “去年交付了2000只左右的灵巧手，今年上半年我们已经交付了接近5000只，已经在去年的全年基础上又翻了一倍。 ”在2026世界机器人大会现场，雷赛智能展台人员透露了这一数据。 这并非孤例——傲意科技CEO倪华良同样对财联社记者表示，公司近期正在推进三笔大订单，分别为1000台、2000台、3000台，“合计接近五六千台”。"
+      "summary": "Linker Hand has launched Linker LeRobot, the industry's first open-source framework based on Hugging Face LeRobot for dexterous hands covering teleoperation instruction, data collection and review, strategy training, and real-machine deployment. Previously, the dexterous hand industry lacked a public software foundation, causing repeated wheel-building and isolated hardware. Linker LeRobot links these steps and adds hardware access, data contracts, and deployment capabilities for dexterous hands and robotic arms, allowing developers to use pi0.5 or agents to execute real-machine actions. The framework supports multiple hand types such as O6, L6, L20/L25, G20, O20, and O30. Its web workbench covers site presets, feedback, data sampling, and exporting, and supports DAgger-style collection. Linker LeRobot retains LeRobot's strategy stack, supporting VLA and imitation learning models like pi0, pi0.5, SLA, pi0-FAST, SmolVLA, X-VLA, GR00T, MolmoAct2, WALL-X, ACT, and Diffusion, video-action world models, and reinforcement learning workflows like SAC, VINE, and TD3. Hardware contracts run through datasets, checkpoints, and deployment sites, supporting local and RPC inference, RTC execution, and shadow modes.",
+      "summary_zh": "灵心巧手推出了业内首个基于Hugging Face LeRobot、面向灵巧手遥操作示教、数据采集与审核、策略训练及真机部署全链路的开源框架Linker LeRobot。 过去灵巧手行业缺乏公共软件底座导致重复造轮子和硬件孤岛，Linker LeRobot将割裂环节串成链条并通过扩展补齐硬件接入、数据契约和部署能力，支持通过pi0.5策略或Agent直接调用生成真机动作。 该框架支持O6、L6、L20/L25、G20、O20、O30等手型，其网页数采工作台覆盖站点预设、关节反馈、数据采样与导出并支持DAgger式采集。 Linker LeRobot保留了LeRobot的策略栈，支持pi0、pi0.5、SLA、pi0-FAST、SmolVLA、X-VLA、GR00T、MolmoAct2、WALL-X、ACT、Diffusion等VLA与模仿学习模型，以及视频动作世界模型和SAC、VINE、TD3等强化学习工作流，硬件契约贯穿数据集、checkpoint和部署站点，支持本地与RPC推理、RTC执行和Shadow模式。"
     },
     {
       "date": "2026.12.15",
@@ -65,30 +76,19 @@
       "url": "https://www.fiercesensors.com/ai/synaptics-brings-robotic-touch-ces-joining-growing-tactile-sensor-competition",
       "language": "English",
       "section": "Global",
-      "summary": "Synaptics is expanding into robotic tactile sensing, announcing Monday that it will demonstrate technology designed to help robotic hands and grippers detect contact, measure pressure distribution and manipulate objects more precisely. The company's CTS tactile sensing module, powered by its SN6012T touch controller, will be featured at CES 2027 in January. The technology extends Synaptics' established expertise in touch interfaces and force sensing into physical AI applications.",
-      "summary_zh": ""
+      "summary": "Synaptics announced it will demonstrate its CTS tactile sensing module at CES 2027 in January, expanding into physical AI applications. Powered by the SN6012T touch controller, the module helps robotic hands and grippers detect contact, measure pressure distribution, and manipulate unfamiliar objects. CEO Rahul Patel emphasized that future AI will integrate into physical devices surrounding us. Synaptics is entering a competitive market that includes GelSight, which uses optical sensing and elastomeric materials for surface and contact details, and XELA Robotics, which offers uSkin sensors measuring normal and shear forces down to 0.1 gram-force. Additionally, Synaptics plans to showcase its Astra AI-native platform, featuring SR200-series processors and Coralboard developed with Google Research, to process sensor data locally and reduce cloud reliance.",
+      "summary_zh": "Synaptics于12月14日宣布将扩展至机器人触觉传感领域，计划于2027年1月在CES上展示由SN6012T触控控制器驱动的CTS触觉传感模块，以帮助机器人手爪检测接触、测量压力分布并精准操作物体。 总裁兼CEO Rahul Patel表示，下一代AI将存在于各类物理设备中。 Synaptics将面对GelSight和XELA Robotics等竞争对手，后者提供可测量法向压力和剪切力的uSkin传感器。 此外，Synaptics还计划在CES上展示与Google Research共同开发的Astra AI原生平台及其SR200系列边缘AI处理器和Coralboard，旨在本地处理传感器信息并减少对云端计算的依赖。"
     },
     {
       "date": "2026.12.14",
       "published_at": "2026-12-14T06:00:16+09:00",
-      "headline": "0.2秒で動くロボットハンドを開発、Thinker藤本CEOが語るフィジカルAI時代の日本の勝ち筋",
+      "headline": "0.2秒で動くロボットハンドを開発、Thinker藤本CEOが語るフィジカルAI時代の日本の勝ち筋 | TECH+（テックプラス）",
       "source": "マイナビニュース",
       "url": "https://news.mynavi.jp/techplus/article/20261214-5526382/",
       "language": "Japanese",
       "section": "Global",
-      "summary": "大阪大学発スタートアップのThinkerは、12月8日にモジュール型ロボットハンド「ReChain Hand」を発表した。 ボールチェーン駆動機構を採用し、試作機では0.2秒での動作を実現している。 複雑なハンド構造に必要な大量の学習データを減らすため、作業内容に応じて指の本数や構成を変更できるように設計されている。 現在は研究段階のコンセプトモデルとして位置づけられており、今後はオンサイト学習型エッジAIなどの技術との連携も視野に入れつつ、現場の作業に応じたロボットの実現を目指している。",
-      "summary_zh": "大阪大学初创企业Thinker于12月8日发布了模块化机器人手“ReChain Hand”。 该技术采用独特的滚珠链驱动机构，试制机实现了0.2秒的动作速度。 为了减少物理AI学习所需的庞大训练数据，该设计允许根据作业内容更改手指数量与配置。 目前该产品处于研究阶段的概念模型定位，未来计划结合现场学习型边缘AI等技术，实现能根据现场作业灵活应对的机器人。"
-    },
-    {
-      "date": "2026.12.11",
-      "published_at": "2026-12-11T20:14:00+09:00",
-      "headline": "灵巧手价格战持续？因时机器人CMO房海南：卡点在于产品没法完全满足下游需求",
-      "source": "21财经",
-      "url": "https://m.21jingji.com/article/20261211/herald/2427fe6cff390aed2094fdd737422824.html",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "因时机器人CMO房海南在12月10日的中国机器人行业年会上指出，当前灵巧手市场价格战持续，部分企业为抢占市场出现不计成本降价。 她认为行业尚未成熟，核心矛盾在于性能、成本与可靠性的“不可能三角”。 目前产品仍存在供大于求现象，主要卡点在于现有产品无法完全满足工业下游在节拍、寿命及可靠性等方面的严苛需求，工业客户对带载寿命有200万次甚至1000万次的要求，现阶段产品仍需持续提升性能与寿命。",
-      "summary_zh": "因时机器人CMO房海南在12月10日举办的中国机器人行业年会上指出，当前灵巧手市场价格战持续，部分企业不计成本降价以抢占市场。 她表示行业尚未成熟，核心矛盾在于性能、成本与可靠性的“不可能三角”。 目前市场存在供大于求的现象，主要卡点在于现有产品无法完全满足下游需求。 工业客户希望带载寿命达到200万次甚至1000万次，现阶段产品仍需持续提升性能、可靠性与使用寿命。"
+      "summary": "大阪大学発スタートアップのThinkerは12月8日、作業内容に応じて指の構成を変更できるモジュール型ロボットハンド「ReChain Hand」の開発を発表した。 同技術は、12月8日から10日に開催された「第27回システムインテグレーション部門講演会(SI2026)」において、取締役の小山佳祐氏が発表した。 ボールチェーンを用いた独自の動力伝達機構を採用し、試作機では0.2秒で指を動作させることが可能である。 代表取締役兼CEOの藤本弘道氏は、ハードウェアの工夫によりフィジカルAIの学習に必要なデータ量を減らす考えを示している。 さらに、SHIN-JIGENで開発を進める現場で学習と推論を実行するオンサイト学習型エッジAIとの補完的な発展を目指している。",
+      "summary_zh": "大阪大学衍生初创企业Thinker于12月8日发布了模块型机器人手ReChain Hand，该成果由董事小山佳祐在12月8日至10日举行的第27回系统集成部门演讲会上发表。 该技术采用基于链条的独特动力传动机构，试产机实现了0.2秒的指尖动作。 代表取締役兼CEO藤本弘道表示，通过硬件的改进可以减少物理AI学习所需的数据量。 此外，该公司还致力于与SHIN-JIGEN开发的现场学习型边缘AI实现互补发展。"
     },
     {
       "date": "2026.12.11",
@@ -98,8 +98,8 @@
       "url": "https://stock.stockstar.com/JC2026121100030654.shtml",
       "language": "Chinese",
       "section": "Global",
-      "summary": "灵巧手作为打通具身智能物理AI最后一厘米的关键核心零部件，其技术路线正朝着压阻式、电容式触觉感知以及多维力矩传感器等方向发展。 随着AI算法和触觉技术的不断演进，灵巧手在工业制造、科研及商业应用领域的市场规模和出货量呈现快速增长态势。 相关产业链企业在核心零部件的自研与量产方面不断推进，多维力矩传感器、空心杯电机等关键组件的技术突破和规模化应用进一步降低了成本，推动了灵巧手在多个场景中的落地应用。",
-      "summary_zh": "灵巧手作为打通具身智能物理AI最后一厘米的关键核心零部件，其技术路线正朝着压阻式、电容式触觉感知以及多维力矩传感器等方向发展。 随着AI算法和触觉技术的不断演进，灵巧手在工业制造、科研及商业应用领域的市场规模和出货量呈现快速增长态势。 相关产业链企业在核心零部件的自研与量产方面不断推进，多维力矩传感器、空心杯电机等关键组件的技术突破和规模化应用进一步降低了成本，推动了灵巧手在多个场景中的落地应用。"
+      "summary": "证券之星行业研究显示，灵巧手作为具身智能的“最后一厘米”，正成为AI落地的重要突破口。 根据MIR行业数据，2025年国内工业灵巧手在机器人灵巧手总应用中占比达74.4%。 Counterpoint数据显示，2026年前三季度全球灵巧手累计出货量超过3.8万台。 Frost & Sullivan预计全球灵巧手市场规模将从2024年的6亿元增长至2029年的223亿元，CAGR达106%。 技术路线上，触觉方案以气压式和电阻式等为主，驱动方案涵盖空心杯电机、微型丝杠等。 行业内重点关注的公司包括：傲意科技、太和资本、帕西尼、钛虎机器人等。 风险提示包括灵巧手产业进展不及预期、核心零部件行业进展不及预期、客户导入及商业化进展不及预期等。",
+      "summary_zh": "证券之星行业研究显示，灵巧手作为具身智能的“最后一厘米”，正成为AI落地的重要突破口。 根据MIR行业数据，2025年国内工业灵巧手在机器人灵巧手总应用中占比达74.4%。 Counterpoint数据显示，2026年前三季度全球灵巧手累计出货量超过3.8万台。 Frost & Sullivan预计全球灵巧手市场规模将从2024年的6亿元增长至2029年的223亿元，CAGR达106%。 技术路线上，触觉方案以气压式和电阻式等为主，驱动方案涵盖空心杯电机、微型丝杠等。 行业内重点关注的公司包括：傲意科技、太和资本、帕西尼、钛虎机器人等。 风险提示包括灵巧手产业进展不及预期、核心零部件行业进展不及预期、客户导入及商业化进展不及预期等。"
     }
   ]
 }
