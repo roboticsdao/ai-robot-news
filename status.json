@@ -1,14 +1,19 @@
 {
-  "state": "ok",
-  "checked_at": "2026-12-20T00:52:06.964339+09:00",
-  "latest_article_at": "2026-12-20T00:39:40+09:00",
-  "articles": 20,
+  "state": "partial",
+  "checked_at": "2026-12-20T10:50:58.280230+09:00",
+  "latest_article_at": "2026-12-20T10:23:59+09:00",
+  "articles": 19,
   "sections": {
     "美国 / United States": 5,
     "中国 / China": 5,
-    "日本 / Japan": 5,
+    "日本 / Japan": 4,
     "Humanoid Robotics": 5
   },
-  "shortfalls": {},
+  "shortfalls": {
+    "日本 / Japan": {
+      "target": 5,
+      "actual": 4
+    }
+  },
   "translations_missing": 0
 }
