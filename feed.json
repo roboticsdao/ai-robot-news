@@ -1,10 +1,10 @@
 {
   "kind": "robot",
-  "updated_at": "2026-12-20T10:50:58.280230+09:00",
+  "updated_at": "2026-12-21T01:06:02.410458+09:00",
   "status": {
     "state": "partial",
-    "checked_at": "2026-12-20T10:50:58.280230+09:00",
-    "latest_article_at": "2026-12-20T10:23:59+09:00",
+    "checked_at": "2026-12-21T01:06:02.410458+09:00",
+    "latest_article_at": "2026-12-21T00:12:39+09:00",
     "articles": 19,
     "sections": {
       "美国 / United States": 5,
@@ -18,20 +18,9 @@
         "actual": 4
       }
     },
-    "translations_missing": 0
+    "translations_missing": 4
   },
   "articles": [
-    {
-      "date": "2026.12.20",
-      "published_at": "2026-12-20T10:23:59+09:00",
-      "headline": "US vs China Robotics Scale: Industrial Robot Installs 2025",
-      "source": "Rare Earth Exchanges",
-      "url": "https://rareearthexchanges.com/news/us-china-robotics-scale-gap/",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "REEx Insights published an analysis addressing which materials and components go into robot joints and motors, as well as the deployment progress of humanoid robot makers, as part of a set of 10 analyses published today.",
-      "summary_zh": "REEx洞察分析发布了一份报告，探讨了机器人关节和电机所使用的材料与部件，以及人形机器人制造商的部署进展，该报告是今天发布的10篇分析文章之一。"
-    },
     {
       "date": "2026.12.20",
       "published_at": "2026-12-20T05:25:00+09:00",
@@ -40,8 +29,30 @@
       "url": "https://finance.biggo.com/news/acbf5cd6-71a0-440d-8c63-de896c0df4c6",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Nvidia is investing $3.5 billion in overseas convertible bonds issued by MediaTek in August 2026 to indirectly develop the physical AI and edge AI market while avoiding the direct price competition that could impact its margins. Nvidia reported fiscal 2027 second-quarter revenue of $96.2 billion with net income of $59.688 billion, and third-quarter revenue of $115.8 billion with net income of $65.29 billion. CEO Jensen Huang stated at GTC on March 16, 2026, that demand for Blackwell and Vera Rubin would reach at least $1 trillion by the end of 2027, with commitments to secure supply and production capacity rising to $390 billion by the end of October 2026. The partnership with MediaTek spans AI infrastructure using NVLink Fusion, local AI solutions, and software-defined vehicles. Additionally, Nvidia announced a joint physical AI initiative in Tokyo on July 16, 2026, with executives from Fujitsu, Fanuc, Yaskawa Electric, and Kawasaki Heavy Industries.",
-      "summary_zh": "英伟达向联发科于2026年8月发行的海外可转换债券投资$3.5 billion，以间接开发物理AI和边缘AI市场，同时避免可能影响其利润率的直接价格竞争。 英伟达2027财年第二季度营收为962亿美元，净利润为596.88亿美元；第三季度营收为1158亿美元，净利润为652.9亿美元。 首席执行官黄仁勋在2026年3月16日的GTC大会上表示，到2027年底，对Blackwell和Vera Rubin的需求将至少达到$1 trillion，截至2026年10月底，其确保供应和生产能力的承诺额已升至3900亿美元。 其与联发科的合作伙伴关系涵盖使用NVLink Fusion的AI基础设施、本地AI解决方案以及软件定义汽车。 此外，英伟达于2026年7月16日在东京与富士通、发那科、安川电机和川崎重工的高管共同宣布了一项物理AI联合倡议。"
+      "summary": "Nvidia is investing $3.5 billion in overseas convertible bonds issued by MediaTek in August 2026 as part of its strategy to build the physical and edge AI market. In the fiscal 2027 second quarter, Nvidia posted revenue of $96.2 billion and net income of $59.688 billion, followed by third-quarter revenue of $115.8 billion and net income of $65.29 billion. CEO Jensen Huang stated that demand for Blackwell and Vera Rubin would reach at least $1 trillion by the end of 2027. Through the partnership, Nvidia provides licensing, high-speed connection technology like NVLink Fusion, and software assets, while MediaTek develops low-power edge AI SoCs. Additionally, Nvidia announced a joint initiative in Tokyo with Fujitsu, Fanuc, Yaskawa Electric, and Kawasaki Heavy Industries for physical AI development.",
+      "summary_zh": "英伟达于2026年8月向联发科发行的海外可转换债券投资35亿美元，作为其开拓物理与边缘AI市场战略的一部分。 在2027财年第二季度，英伟达实现营收962亿美元，净利润596.88亿美元；随后第三季度营收达到1158亿美元，净利润为652.9亿美元。 首席执行官黄仁勋表示，到2027年底，Blackwell和Vera Rubin的需求将至少达到$1 trillion。 通过此次合作，英伟达提供授权、NVLink Fusion等高速连接技术以及软件资产，而联发科则开发低功耗边缘AI SoC。 此外，英伟达在东京与富士通、发那科、安川电机以及川崎重工宣布了一项针对物理AI开发的联合计划。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T00:50:51+09:00",
+      "headline": "Adam Savage Demos Boston Dynamics Spot Robot",
+      "source": "The Robot Report",
+      "url": "https://www.therobotreport.com/adam-savage-demos-boston-dynamics-spot-robot/",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Adam Savage has been operating Boston Dynamics' Spot robot for a few months to evaluate its capabilities and workflow operations. In a video overview released by The Robot Report, Savage answers questions regarding how the Spot robot functions and details its various operational features.",
+      "summary_zh": "Adam Savage操作波士顿动力公司的Spot机器人已有数月，以评估其功能和工作流程。 在《The Robot Report》发布的一段视频概述中，Savage解答了关于Spot机器人如何运作的问题，并详细介绍了其各项操作特性。"
+    },
+    {
+      "date": "2026.12.19",
+      "published_at": "2026-12-19T07:07:29+09:00",
+      "headline": "Is China Ahead of the U.S. in Humanoid Robotics?",
+      "source": "Brownstone Research",
+      "url": "https://www.brownstoneresearch.com/bleeding-edge/is-china-ahead-of-the-u-s-in-humanoid-robotics/",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "In an AMA session addressing whether China is leading the U. S. in humanoid robotics, Jeff from Brownstone Research explains that viral videos from Chinese companies like Unitree depict robots operating via synchronized human motion sensors rather than autonomous artificial intelligence. Pointing out that China has extensive electronics supply chains with over 200 humanoid robot companies, Jeff notes that none approach the state-of-the-art systems in the U. S. or Europe. He emphasizes that general intelligence is necessary for robots to be truly useful, noting that Tesla's Optimus relies on Full Self-Driving software which has autonomously driven over 19 billion miles.",
+      "summary_zh": "在一场解答中国是否在人形机器人领域领先美国的问答活动中，布朗斯通研究公司的杰夫解释称，像宇树科技这样的中国公司发布的病毒式视频展示的是通过同步人类运动传感器运行的机器人，而非自主人工智能。 杰夫指出，中国拥有广泛的电子产品供应链以及超过200家人形机器人公司，但没有一家能接近美国或欧洲正在开发的尖端机器人。 他强调，通用智能对于使机器人真正发挥作用是必要的，并指出特斯拉的擎天柱机器人依赖于全自动驾驶软件栈，该软件已在全球范围内自动驾驶了超过190亿英里。"
     },
     {
       "date": "2026.12.18",
@@ -51,85 +62,74 @@
       "url": "https://supplychaindigital.com/logistics/articles/boston-dynamics-and-veho-partner-for-logistics-robotics",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Boston Dynamics has partnered with Veho to integrate its Spot mobile robots into Veho's delivery network for autonomous last-mile delivery. Spot works alongside human driver partners to bring packages from vehicles to doorsteps, helping to reduce physical strain and streamline operations. The collaboration combines Boston Dynamics' AI-enabled robotics with Veho's AI-powered delivery technology to increase productivity and improve the overall delivery experience. Spot features 360-degree perception, a 20.43kg payload capacity, a 90-minute average runtime with a 60-minute recharge period, and a top speed of 1.6 m/s. It utilizes human-mapped paths to avoid obstacles like lawns, and customers can choose between human delivery or specifying package placement. Veho co-founder and CEO Itamar Zur and Boston Dynamics Spot Vice President and General Manager Marco da Silva both highlighted the potential of extending AI and robotics into physical last-mile delivery environments.",
-      "summary_zh": "波士顿动力公司宣布与Veho建立合作伙伴关系，将其Spot机器人集成到Veho的配送网络中，以实现自动化的最后一公里配送。 Spot将与司机伙伴协同工作，将包裹从车辆运送到门廊，从而减少体力劳动并简化运营。 此次合作结合了波士顿动力具备人工智能功能的机器人技术与Veho由人工智能驱动的配送技术，旨在提高生产力并改善整体配送体验。 Spot拥有360度感知能力、20.43kg的负载能力、90分钟的平均运行时间及60分钟的充电时间，最高时速可达1.6 m/s。 它利用人类绘制的路径来避开草坪等障碍物，客户可以选择由人工配送或指定包裹放置位置。 Veho联合创始人兼首席执行官伊塔马尔·祖尔以及波士顿动力Spot副总裁兼总经理马尔科·达席尔瓦均强调了将人工智能和机器人技术扩展到实际最后一公里配送环境中的潜力。"
-    },
-    {
-      "date": "2026.12.17",
-      "published_at": "2026-12-17T23:15:00+09:00",
-      "headline": "Pudu Robotics to Return to CES 2027 with North American Debuts of Humanoid and Semi-Humanoid Robots, Showcasing Expanded Robotics Portfolio",
-      "source": "Thailand Business News",
-      "url": "https://www.thailand-business-news.com/pr-news/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "Pudu Robotics announced its attendance at CES 2027 to showcase an expanded portfolio spanning six product lines and advancements in embodied AI under the theme 'From Indoor to Outdoor, One Brain, Multiple Embodiments. ' Key highlights include the North American debuts of the PUDU D9 humanoid robot and the PUDU D7 semi-humanoid robot, alongside the PUDU TOMO S Series, which marks the company's first consumer robotics product for home lawn care featuring the SharpLoop Self-Sharpening System and Triple-Sense Navigation. The broader lineup on display will include service delivery, commercial cleaning, industrial delivery, general embodied AI, commercial lawn mowing, and home lawn care robots. Pudu Robotics utilizes a shared architecture powered by its PuduFM Embodied Foundation Model and PuduAgent OS. The company has shipped more than 150,000 robots across over 100 countries and regions, and ranked No. 1 globally in commercial service robotics by revenue and shipment volume, as well as in commercial cleaning robotics revenue, according to Frost & Sullivan's 2025 market research. Since entering the U. S. market in 2018, it has deployed nearly 15,000 robots across the Americas by April 2026 and opened a U. S. headquarters in Dallas in April.",
-      "summary_zh": "普渡机器人宣布将参加CES 2027展会，以“从室内到室外，一个大脑，多种形态”为主题，展示涵盖六大产品线及具身智能进展的扩大化产品组合。 核心亮点包括PUDU D9人形机器人和PUDU D7半人形机器人在北美的首次亮相，以及标志着该公司首次进军家庭草坪护理领域的消费级机器人产品PUDU TOMO S系列，该产品搭载了SharpLoop自动磨刀系统和三感导航。 展出的更广泛产品阵容将涵盖服务配送、商用清洁、工业配送、通用具身智能、商用割草机和家庭草坪护理机器人。 普渡机器人采用由其PuduFM具身基础模型和PuduAgent OS驱动的共享架构。 根据弗若斯特沙利文2025年的市场研究，普渡机器人已在100多个国家和地区累计出货超过15万台机器人，按收入和出货量计算，其在商用服务机器人领域以及商用清洁机器人收入方面均排名全球第一。 自2018年进入美国市场以来，截至2026年4月，其在美洲地区已部署近15,000台机器人，并于4月份在达拉斯开设了美国总部。"
-    },
-    {
-      "date": "2026.12.17",
-      "published_at": "2026-12-17T17:23:17+09:00",
-      "headline": "U.S. Startup's AI Robot Model Boosts Performance Tenfold",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/17/us-startups-ai-robot-model-boosts-performance-tenfold",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "U. S. robotics startup Physical Intelligence unveiled its next-generation physical artificial intelligence and robot control model, Pi 1 (π 1), designed to enable robots to execute long, complex tasks involving planning, reasoning, and precise physical movement. Unlike existing systems trained on individual motions, Pi 1 integrates language, visual information, video, and robot movement data to understand multi-step instructions and translate plans into actions. In demonstrations, robots equipped with Pi 1 successfully performed complex tasks such as preparing food, folding laundry, and assembling an espresso machine in unfamiliar environments. According to the company, the latest model handles roughly 10 times the amount of work measured in human labor compared to its previous best-performing system, completing over 10,000 trials across more than 300 instructions with a task horizon of about seven minutes. Physical Intelligence plans to offer the model through an API to partner companies. Additionally, Reuters reported that Physical Intelligence raised more than $1.5 billion in a new funding round led by Abner and Lux Capital, valuing the company at $20.6 billion.",
-      "summary_zh": "美国机器人初创公司Physical Intelligence发布了其下一代物理人工智能与机器人控制模型Pi 1（π 1），旨在使机器人能够执行需要规划、推理和精确物理运动的漫长且复杂的任务。 与接受单一动作训练的现有系统不同，Pi 1整合了语言、视觉信息、视频和机器人运动数据，以理解多步指令并将计划转化为实际行动。 在演示中，配备Pi 1的机器人成功在陌生环境中完成了准备食物、折叠衣物以及组装浓缩咖啡机等复杂任务。 该公司表示，与其先前表现最好的系统相比，该最新模型按人类劳动力衡量可处理大约10倍的工作量，在涵盖300多条指令的10,000多次试验中，任务持续时间（任务视界）达到了约7分钟。 Physical Intelligence计划通过API向合作企业提供该模型。 此外，路透社报道称，Physical Intelligence在由Abner和Lux Capital领投的新一轮融资中筹集了超过$1.5 billion资金，公司估值达到$20.6 billion。"
-    },
-    {
-      "date": "2026.12.20",
-      "published_at": "2026-12-20T00:39:40+09:00",
-      "headline": "人形机器人产业标准体系“中国方案”成形",
-      "source": "21财经",
-      "url": "https://m.21jingji.com/article/20261219/herald/a422c76b9400c92b437056052e83bc58.html",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "On December 18, nine government departments including the Ministry of Industry and Information Technology and the Office of the Central Cyberspace Affairs Commission jointly issued the 'National Humanoid Robot Industry Standard System Construction Guide (2026 Edition). ' The guide sets a goal to build a systematic and coordinated humanoid robot industry standard system by 2028, completing at least 100 key standard formulations and engaging over 200 enterprises and institutions in standard promotion and implementation. Officials including Liang Liang, Xie Shaofeng, Xiong Youjun, Wang Zhongyong, Liu Chuanhou, Zhang Ruirui, Xu Jincheng, and Xu Chunshan from the MIIT Humanoid Robot and Embodied AI Standardization Technical Committee (TC8) discussed the significance of the guide. They noted that it establishes the 'China Plan' for the industry, divides the standard system into six parts (basic commonalities, brain-like and smart computing, limbs and components, complete machines and systems, applications, and safety ethics), acts as a dynamic framework rather than a static list, provides a unified technical basis for research and commercialization, and aims to secure global first-mover advantages and lead international standards.",
-      "summary_zh": "12月18日，工业和信息化部、中央网信办等九部门联合印发了《国家人形机器人产业标准体系建设指南（2026版）》。 《指南》明确提出，到2028年建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。 工信部人形机器人与具身智能标准化技术委员会（TC8标委会）的相关负责人及委员梁靓、谢少锋、熊友军、王仲远、刘传厚、张睿睿、许晋诚、许春山等就《指南》的意义进行了探讨。 他们指出，该指南标志着我国人形机器人产业已形成“中国方案”，将标准体系结构划分为基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理等6个部分，《指南》是动态体系文件而非一成不变的清单，为企业研发和商业化提供了统一的技术依据，并旨在抢占全球先发优势并引领国际标准。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T20:22:56+09:00",
-      "headline": "中国机器人秀三周1080度空翻特技 刷新全球纪录",
-      "source": "中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261219/50063606.html",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "On the morning of December 19, EngineRobot's mass-produced humanoid robot, the T800, completed what is described as the world's first triple-backflip stunt, performing three consecutive mid-air flips totaling 1080 degrees before landing smoothly. Founder and CEO Zhao Tongyang shared the video, noting that the T800 stands 1.73 meters tall and weighs between 75 and 80 kilograms, achieving the 1080-degree standing backflip. The article body also lists several unrelated historical news snippets, including the 2025 NBA draft where Cooper Flagg was selected first overall by the Dallas Mavericks, a media sighting of Sammi Cheng and Andy Hui shopping, public appearances of Lee Je-hoon, Ma Long, and Kim Soo-hyun at a Prada show, Olympic athlete Zhang Yufei's visit to Hong Kong, past controversies regarding actor Kim Soo-hyun, and the 'Show Me China' annual show held in Xianyang, Shaanxi province.",
-      "summary_zh": "12月19日上午，众擎机器人量产版人形机器人T800完成了被称为“全球首例三周空翻特技”的动作，在原地腾空翻转三周、共1080度后平稳落地。 创始人兼CEO赵同阳转发了该视频，指出T800身高1.73米，体重75至80公斤，完成了原地空翻三圈1080度的动作。 文章正文还列举了多条与其他主题无关的历史新闻片段，包括2025年NBA选秀大会上库珀-弗拉格在首轮第一顺位被达拉斯独行侠选中、媒体偶遇郑秀文和许志安逛超市、李现、马龙和金秀贤亮相Prada大秀、奥运运动员张雨霏访港、演员金秀贤过去的相关争议报道，以及在陕西咸阳举办的“秀我中国”年度秀。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T15:59:00+09:00",
-      "headline": "中国北京人形发布天轶3.0轮式人形机器人",
-      "source": "维度网",
-      "url": "https://www.wedoany.com/shortnews/553373.html",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "12月19日，中国北京人形机器人创新中心在北京举行的“万物·生”全球生态伙伴大会上正式发布量产级通用轮式人形机器人天轶3.0。 该产品面向工业制造、物流仓储、电力运检及科研实验等场景，旨在提升运行可靠性、复杂任务操作能力与部署便利性。 天轶3.0具备千小时级平均无故障工作时间，作业覆盖范围2米，单臂最大负载11公斤，配备工业级力控能力及开箱即用的开物工具链和自主标定方案，为不同产业用户提供设备适配基础。",
-      "summary_zh": "12月19日，中国北京人形机器人创新中心在北京举行的“万物·生”全球生态伙伴大会上正式发布量产级通用轮式人形机器人天轶3.0。 该产品面向工业制造、物流仓储、电力运检及科研实验等场景，旨在提升运行可靠性、复杂任务操作能力与部署便利性。 天轶3.0具备千小时级平均无故障工作时间，作业覆盖范围2米，单臂最大负载11公斤，配备工业级力控能力及开箱即用的开物工具链和自主标定方案，为不同产业用户提供设备适配基础。"
+      "summary": "Boston Dynamics has partnered with Veho to integrate its Spot mobile robots into Veho's delivery network, establishing an autonomous delivery service where robots work alongside driver partners to transport packages from vehicles to doorsteps. The collaboration applies AI-enabled robotics and Veho's AI-powered delivery technology to the complex last-mile logistics sector. Spot features 360-degree perception, a 20.43kg payload capacity, an average runtime of 90 minutes with a 60-minute recharge period, and a top speed of 1.6 m/s. Veho serves 174 million American customers across 84 markets. The initiative aims to increase productivity, reduce physical strain on drivers, and offer consumers delivery flexibility.",
+      "summary_zh": "波士顿动力公司已与维霍公司达成合作伙伴关系，将其Spot移动机器人整合到维霍的配送网络中，建立了一项由机器人与司机伙伴共同将包裹从车辆运送至家门口的自主配送服务。 此次合作将人工智能赋能的机器人技术与维霍由人工智能驱动的配送技术应用到了复杂的最后一公里物流领域。 Spot具备360度感知能力、20.43kg的负载能力、90分钟的平均运行时间和60分钟的充电周期，最高时速可达1.6 m/s。 维霍在84个市场为1.74亿美国客户提供服务。 该计划旨在提高生产力、减轻司机的体力负担，并为消费者提供配送灵活性。"
     },
     {
       "date": "2026.12.18",
-      "published_at": "2026-12-18T18:08:00+09:00",
-      "headline": "“小学生都开始研究机器人了”: 外籍教授感叹中国基础教育体系强大丨新闻会客厅",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-18/news1078363.shtml",
-      "language": "Chinese",
-      "section": "中国 / China",
-      "summary": "德国物理学家诺泍德在接受中新网“新闻会客厅”栏目采访时表示，中国拥有扎实的基础教育体系，普通学生的知识储备高于欧美平均水平，庞大的学生群体为科研发展提供了良好的人才基础支撑。 他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新并通过动手实践培养兴趣和能力。 诺泍德还提到，在哈尔滨工业大学，他所指导的第一批24名硕士生中，有23人的父母没有接受过高等教育，但他们却凭借自身努力跻身顶尖高校。",
-      "summary_zh": "德国物理学家诺泍德在接受中新网“新闻会客厅”栏目采访时表示，中国拥有扎实的基础教育体系，普通学生的知识储备高于欧美平均水平，庞大的学生群体为科研发展提供了良好的人才基础支撑。 他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新并通过动手实践培养兴趣和能力。 诺泍德还提到，在哈尔滨工业大学，他所指导的第一批24名硕士生中，有23人的父母没有接受过高等教育，但他们却凭借自身努力跻身顶尖高校。"
+      "published_at": "2026-12-18T03:05:00+09:00",
+      "headline": "Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/54a25f45-5b43-4f0d-b951-364673d72dd0",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Agility Robotics, Inc. shares hit a record high following the disclosure of a growing commercial pipeline and over $300 million in committed multi-year orders for its Digit 5 robot, covering approximately 1,000 units. The company expanded its customer access program to 40 customers and prospects and signed eight new facility deployments in 2026. GXO Logistics and AGCO Corp. are among the firms expanding or signing agreements to deploy Digit robots in 2027. Agility reported expected 2026 revenue to be negligible with a projected adjusted operating expense of about $183 million. The company's bill of materials for Digit 5 is expected to start near $150,000 per unit at launch and decrease with scale, while robot-as-a-service pricing runs about $100,000 per year. Agility went public in November by combining with Churchill Capital Corp. XI, raising about $465 million, with cumulative funding exceeding $850 million.",
+      "summary_zh": "阿奇利机器人公司在披露其Digit 5机器人的商业管线不断扩大以及获得超过$300 million的多年期承诺订单（涵盖约1000台机器人）后，股价创下历史新高。 该公司将其客户获取计划扩展至40个客户和潜在客户，并在2026年签署了8个新的设施部署项目。 GXO物流公司和爱科集团是扩大或签署协议在2027年部署Digit机器人的企业之一。 阿奇利报告称，2026年营收预计微乎其微，调整后营业费用预计约为$183 million。 Digit 5的物料清单成本预计在推出时起步价接近每台$150,000，并随规模扩大而下降，而机器人即服务定价约为每年$100,000。 阿奇利于11月通过与丘吉尔资本十一号公司合并上市，筹集了约$465 million资金，累计融资额超过$850 million。"
     },
     {
-      "date": "2026.12.17",
-      "published_at": "2026-12-17T18:32:19+09:00",
-      "headline": "宇树科技与长虹探讨具身智能产业协同 聚焦家庭场景应用",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2549177",
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T19:10:28+09:00",
+      "headline": "优必选发布Thinker-RSI框架，提升人形机器人全身控制能力",
+      "source": "DoNews",
+      "url": "https://www.donews.com/news/detail/8/6805387.html",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "11月29日，宇树科技创始人王兴兴、联合创始人陈立一行走进长虹科技大厦，与长虹集团党委书记、董事长柳江及相关团队围绕具身智能前沿技术探索、家庭场景落地路径、产业生态协同共建展开深度对话。 双方观摩了搭载自研Hong-VLN视觉语言导航模型的机器狗、Hong-VLA全身协同控制模型的机器人及双足人形机器人等前沿成果。 双方看好家庭场景是具身智能的核心价值赛场，未来长虹将依托制造积累推动家电与机器人友好适配，探索跨主体生态协同。",
-      "summary_zh": "11月29日，宇树科技创始人王兴兴、联合创始人陈立一行走进长虹科技大厦，与长虹集团党委书记、董事长柳江及相关团队围绕具身智能前沿技术探索、家庭场景落地路径、产业生态协同共建展开深度对话。 双方观摩了搭载自研Hong-VLN视觉语言导航模型的机器狗、Hong-VLA全身协同控制模型的机器人及双足人形机器人等前沿成果。 双方看好家庭场景是具身智能的核心价值赛场，未来长虹将依托制造积累推动家电与机器人友好适配，探索跨主体生态协同。"
+      "summary": "On December 20, 2026, UBTECH released the Thinker-RSI recursive self-improvement framework, achieving unified control of humanoid robot whole-body operations including bipedal locomotion and upper-limb fine manipulation. The framework utilizes a three-layer architecture consisting of the S2 agent layer, S1 skill layer, and S0 controller, combining Harness RSI and Policy RSI dual-ring mechanisms with multimodal memory and world model preview. In simulation tests, baseline success rates such as RoboDojo increased by over 15%, while real-machine tests showed Walker C1 grab-and-drop success rates rise from 6% to 44%. The framework can reduce context token consumption by approximately 90%.",
+      "summary_zh": "2026年12月20日，优必选正式推出Thinker-RSI递归自我改进框架，首次实现人形机器人全身操作（含双足移动与上肢精细操作）的统一控制。 该框架采用S2智能体层、S1技能层、S0控制器三层架构，通过Harness RSI与Policy RSI双环机制，结合多模态记忆与世界模型预演，显著提升任务成功率与执行精度。 仿真测试中，RoboDojo等三项基准成功率提升超15%；真机测试显示Walker C1抓放成功率从6%升至44%。 框架可降低约90%上下文Token消耗。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T19:02:48+09:00",
+      "headline": "优必选发布Thinker-RSI人形机器人自进化框架，抓放成功率从6%升至44%",
+      "source": "Sohu",
+      "url": "https://m.sohu.com/a/1117427987_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "UBTECH released the Thinker-RSI framework on December 20, introducing recursive self-improvement to humanoid robot whole-body control. The system enables robots to predict world changes before acting and correct errors during execution based on measured results. The Astra agent utilizes multimodal memory to retrieve key frames and verification methods from past successful operations to guide future actions. The framework features a three-layer architecture including the S2 agent layer for planning, memory, and checking, the S1 skill layer housing VLA, world models, and Text2Motion skills, and the S0 controller for foundational execution. Its dual-ring recursive self-evolution mechanism comprises Harness RSI for iterating verification standards and recovery strategies with historical memory reuse, and Policy RSI for training S1 skill models using verified subtask segments and pairing executed actions with subsequent observations.",
+      "summary_zh": "优必选于12月20日发布Thinker-RSI框架，将递归自我改进引入人形机器人全身控制。 该系统使机器人能够在行动前预测世界变化，并在执行中根据实测结果纠错。 智能体Astra可借助多模态记忆调取过去成功操作的关键画面与检查方法，指导下一次行动。 该框架采用三层架构：S2智能体层负责规划、记忆与检查，S1技能层收纳VLA、世界模型、Text2Motion等技能，S0控制器负责底层执行。 其双环递归自进化机制包含迭代完善校验标准与恢复策略的Harness RSI，以及利用校验过的子任务片段训练S1技能模型并配对动作与观测的Policy RSI。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T17:14:48+09:00",
+      "headline": "中国机器人明年持证上岗意味着什么 社会配套体系初现轮廓",
+      "source": "中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261220/50064997.html",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "On February 1, 2027, the national standard \"Robot Product Identification Code\" will be officially implemented in China as a recommended standard. Each robot's identification code consists of 20 characters, with the first 5 representing the enterprise, the middle 7 for the product type, the next 6 for the individual unit, and the last 2 for extension and verification. The code must be marked on the robot body, outer packaging, and accompanying documents. The primary purpose is source traceability to trace problems and investigate defects, similar to standards used in electric bicycle lithium-ion batteries and the automotive industry. According to the International Federation of Robotics, China newly installed about 354,000 industrial robots in 2025, accounting for 59% of the global total. In Beijing's Yizhuang, a humanoid robot full life cycle management service platform has over 100 companies, more than 200 model types, and over 28,000 humanoid robots completed with codes. The Ministry of Industry and Information Technology's draft regulations propose that robots should generally be coded before leaving the factory, with the code remaining unchanged for life and requiring filing within a specified period.",
+      "summary_zh": "2027年2月1日起，《机器人产品标识码》国家标准将正式实施。 每台机器人的标识码由20位字符组成，前5位代表生产企业，中间7位代表产品类型，接下来6位区分具体个体，最后2位用于扩展和校验，需标在本体、外包装和随附文件上。 主要目的是追溯源头，排查缺陷零部件。 国际机器人联合会数据显示，2025年中国新增安装工业机器人约35.4万台，占全球新增量的59%。 北京亦庄已有人形机器人全生命周期管理服务平台，有100多家企业、200多种型号、2.8万余台人形机器人完成赋码。 工信部公布的《机器人产品标识码管理暂行办法》征求意见稿提出，机器人原则上应在出厂前完成赋码，标识码终身不变，赋码后还需在规定期限内备案。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T13:12:23+09:00",
+      "headline": "卡住人形机器人量产的万元零件，被中国汽配厂干成了标准件",
+      "source": "风闻",
+      "url": "https://user.guancha.cn/main/content?id=1786997",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "A Chinese automotive parts company has priced the mass production of planetary roller screws, a core component for humanoid robots, at 499 RMB per piece. Two years ago, imported versions from Europe cost between one thousand and over two thousand US dollars, amounting to tens of thousands of RMB. Planetary roller screws represent a major portion of humanoid robot costs; for example, Tesla's second-generation Optimus uses 14 screws in its arms and legs, accounting for about 20% of the robot's material costs. In robot limbs, planetary roller screws provide high load-bearing capacity and shock resistance, while micro screws are used in dexterous hands for gripping and pinching. High-end large screws were previously dominated by Swiss companies like GSA and Rollvis, and small screws by Japanese firms like THK and KSS. Traditional manufacturing relied on expensive imported grinding machines that processed slowly, creating a bottleneck. Chinese auto parts and specialized parts factories broke the monopoly through cold rolling technology, self-developed grinding equipment, and large-scale manufacturing, significantly lowering costs and driving the price down to hundreds of RMB.",
+      "summary_zh": "国内一家汽配厂出身的公司，把人形机器人核心零件“行星滚柱丝杠”的量产定价标到了499元一根。 两年前从欧洲进口这东西需要一千多到两千多美元，折合人民币上万块。 以特斯拉第二代Optimus为例，其手臂和腿里一共装了14根丝杠，占整台机器人物料成本两成左右。 丝杠在机器人四肢中需要扛造、顶住全身重量和冲击，在灵巧手上则追求极致的细。 过去大丝杠高端市场大头在瑞士GSA、Rollvis等欧洲老厂手里，小丝杠由日本THK、KSS等海外老牌垄断。 中国专精厂通过冷轧等工艺绕开磨削难题，汽车零部件厂则通过自主制造磨床、大批量交付和年降成本，将价格打到百元级。"
+    },
+    {
+      "date": "2026.12.19",
+      "published_at": "2026-12-19T01:12:00+09:00",
+      "headline": "机器人要进油田了？中国石油与宇树科技拟合资布局工业具身智能",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2527275",
+      "language": "Chinese",
+      "section": "中国 / China",
+      "summary": "China National Petroleum Corporation's Kunlun Manufacturing Co. , Ltd. and its concerted action party Kunlun Capital plan to sign an agreement with Unitree Robotics and Beijing Fanjiie Intelligent Technology to establish a new joint venture focusing on industrial embodied artificial intelligence robot solutions. The transaction has entered its simple concentration of operators publicity period from November 4 to November 13, 2026. Upon completion, Kunlun Manufacturing and Kunlun Capital will collectively hold 60% of the shares, while Unitree Robotics and Fanjiie Intelligent will each hold 20%. Kunlun Manufacturing is an energy equipment manufacturing platform under CNPC, offering potential application scenarios in oil and gas fields, refining, and sales. Unitree Robotics provides advantages in quadruped and humanoid robot body research and manufacturing. Fanjiie Intelligent, established in April 2026, engages in AI model development with backing from experts including Chinese Academy of Sciences academician Qiao Hong. The joint venture will create solutions for oil and gas, refining, and storage inspection and emergency rescue, gas station and charging-swapping comprehensive energy station applications, and overseas market coordination.",
+      "summary_zh": "中国石油集团昆仑制造有限公司及其一致行动人昆仑资本，拟与宇树科技、泛界智能签署协议共同新设一家合营企业，主攻工业具身智能机器人解决方案业务。 相关经营者集中简易案件公示期为2026年11月4日至11月13日。 交易完成后，昆仑制造及其一致行动人将合计持有合营企业60%的股份，宇树科技与泛界智能则各持有20%股份。 昆仑制造是中石油的能源装备制造平台，为工业机器人提供了应用场景基础；宇树科技在四足及人形机器人本体研发制造上具备优势；泛界智能成立于2026年4月，主要从事人工智能模型开发业务，背后股东包括中国科学院院士乔红。 合营企业将面向油气、炼化与储运场景巡检及抢险应急、加油站与充换电综合能源站应用、海外市场协同发展等领域。"
     },
     {
       "date": "2026.12.19",
@@ -139,8 +139,8 @@
       "url": "https://news.yahoo.co.jp/articles/999c05d446d89d67f64d186b28e314f66d18d8f1",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "安川電機の小笠原浩会長兼社長は18日の西日本新聞のインタビューで、2028年にAIを搭載した人型ロボットを市場投入する方針を明らかにした。 自動車製造現場のサブラインでの整理作業や部品供給を想定する。 27年3月の組織改編で新部署「ヒューマノイドロボット開発本部」を設立し、10人程度を配置して開発を加速させる。 同社は今年5月の29年度までの中期経営計画で人型ロボへの本格参入を明記していた。 これまで技術開発本部が子会社の東京ロボティクスと共にフィジカルAI搭載ロボを開発してきたが、収益化の遅れによる事業埋没を避けるため新本部を独立させる。",
-      "summary_zh": "安川电机会长兼社长小笠原浩于18日在接受西日本新闻采访时透露，计划于2028年向市场投放搭载人工智能的人型机器人。 该人型机器人预计将承担汽车等多元制造现场子线上的整理作业与零部件供应。 安川电机将在2027年3月的组织调整中设立新部门“人型机器人开发本部”，计划配置约10人以加速开发。 该公司在今年5公布的截至2029年度的中期经营计划中首次明确记述了正式涉足人型机器人领域。 此前，技术开发本部一直与子公司东京机器人共同开发搭载“物理AI”的机器人。 小笠原浩表示，由于该业务无法立即实现收益，为避免在公司内部其他事业中被埋没，故设立独立的新本部。"
+      "summary": "産業用ロボット大手、安川電機（北九州市）の小笠原浩会長兼社長は18日、西日本新聞のインタビューに応じ、2028年に人工知能（AI）を搭載した人型ロボット（ヒューマノイド）の市場投入を目指していることを明らかにした。 27年3月の組織改編で、社内に新部署「ヒューマノイドロボット開発本部」を設立し、開発を加速させる。 【写真】安川電機の子会社が開発を進めている台車型の人型ロボット 市場投入を狙う人型ロボットは、自動車など多様な製造現場のサブラインでの整理作業や部品の供給を担うことを想定している。 同社は今年5月に公表した29年度までの中期経営計画で人型ロボへの本格参入を初めて明記。 これまでは技術開発本部が、子会社化した人型ロボ製造の東京ロボティクスと共に、自律的に判断して機械を動かす「フィジカルAI」を搭載したロボを開発してきた。 同本部から独立する形で新設するヒューマノイドロボット開発本部には10人程度を配置の予定。 AI人型ロボの開発に注力するというメッセージを社内外へ明確にする狙いもあり、小笠原氏は「すぐには収益化できないため、社内の他事業との兼ね合いで埋もれかねない。 それを回避したい」と述べた。 西日本新聞社",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.18",
@@ -150,8 +150,19 @@
       "url": "https://www.dreamnews.jp/press/0000372357",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "日本の人手不足解消向けAIロボット市場について、SurveyReports. jpは労働人口減少や省人化ニーズを背景に中長期的な事業機会が広がっていると分析した。 AIロボットはカメラやセンサー、AIモデルを組み合わせ、環境の変化に応じて動作する。 製造業の熟練技能者不足や物流、小売、建設、介護現場の負担軽減への期待が高まっている。 2026年には政府によるフィジカルAI推進や実証実験が相次いだ。 日立製作所とファナックは9月30日にフィジカルAIの共同展開を発表し、日立グループ工場で検証を進める。 KDDIは9月にローソン店舗運営業務を対象としたロボティクス基盤モデルの研究開発が採択されたと発表した。 三菱電機は10月21日にヒューマノイドとCNC工作機械が連携する加工システムを発表した。 清水建設は7月に建設現場向けAIロボットの実証を開始した。 JSTのムーンショット型研究開発制度でも介護・建設向けAIロボットの研究が進められている。",
-      "summary_zh": "关于面向日本解决人手短缺问题的AI机器人市场，SurveyReports. jp分析认为，在劳动力人口减少和现场省人化需求的背景下，中长期的商业机会正在扩大。 AI机器人结合了摄像头、传感器、AI模型与机器人控制技术，能够根据环境变化做出动作。 制造业熟练技能者短缺以及物流、零售、建设、护理现场的减负期待正在升高。 2026年，政府推进物理AI及各项实证试验相继发表。 日立制作所与发那科于9月30日发表了物理AI的共同展开，并推进在日立集团工厂的验证。 KDDI于9月宣布，以罗森店铺运营业务为对象的机器人基础模型研发项目获批。 三菱电机于10月21日发布了人型机器人与CNC工作机械联动的加工系统。 清水建设于7月开始了面向建设现场的AI机器人验证。 JST的登月型研发制度也在推进面向护理与建设的AI机器人研究。"
+      "summary": "労働力不足と熟練技能者の減少を背景に、AIによる認識・判断・動作を備えた次世代ロボットへの関心が上昇。 製造、物流、小売、建設、介護など幅広い産業で導入機会が拡大 [日本・2026年12月18日] SurveyReports. jpは、日本の人手不足解消向けAIロボット市場について、労働人口の減少、現場作業の省人化ニーズ、AIとロボティクスの融合、ヒューマノイドロボットの研究開発を背景に、中長期的な事業機会が広がっていると分析しています。 AIロボットは、カメラ、センサー、AIモデル、ロボット制御技術などを組み合わせ、周囲の状況を認識し、作業内容や環境の変化に応じて動作するロボットです。 従来の産業用ロボットがあらかじめ設定された動作を繰り返す用途を得意としてきたのに対し、AIロボットは対象物や作業環境の違いを認識し、より柔軟な判断や作業の実行を目指します。",
+      "summary_zh": ""
+    },
+    {
+      "date": "2026.12.18",
+      "published_at": "2026-12-18T07:17:00+09:00",
+      "headline": "ガンプラ圧倒の国内プラモデル市場、近年は“美少女×ロボット\"系アツい 国内市場規模664億円（オタク総研）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/e21d7d3ef4ac1eec96e4fa2c19d78979692343fe",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "矢野経済研究所がとりまとめた国内の「オタク」市場調査によると、2025年度の主要18分野のうち14市場が前年度比で成長し、うちプラモデル市場は同4.2％増の664億円となった。 ガンプラシリーズの好調に加え、美少女×ロボット系プラモデルの定着やスケールモデルの需要拡大が市場を押し上げた。 【画像】《グラフ》着実に成長する国内プラモデル市場規模（全2枚） 2025年度のプラモデル市場規模は、国内メーカー出荷金額ベースで664億円。 市場はキャラクターモデルとスケールモデルに大別され、構成比はおおよそ8割強と2割弱となっている。 キャラクターモデルではバンダイが展開する「機動戦士ガンダム」のプラモデル「ガンプラ」シリーズが好調を維持し、市場を牽引した。 劇場版「機動戦士ガンダムSEED FREEDOM」の世界的なヒットに伴う関連プラモデルや各種商品化、新作展開が支持されている。",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.18",
@@ -161,30 +172,41 @@
       "url": "https://www.dreamnews.jp/press/0000372356",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "SurveyReports. jpは日本の製造業向けフィジカルAI市場について、産業用ロボットとAIの融合、自律化、マルチモーダルAI基盤モデル、デジタルツインの進展を背景に事業機会が広がると分析した。 フィジカルAIはAIが現実世界の環境を認識し機械の物理的動作を判断・実行する技術領域である。 経済産業省とNEDOは2026年6月にマルチモーダル基盤モデル開発事業「FRONTia」を開始した。 富士通は7月16日にファナック、安川電機、川崎重工業とNVIDIA技術を取り入れた協調制御基盤の事業検討を開始したと発表した。 NVIDIAは2026年7月に日本企業との連携を発表し、ファナックや富士通、日立製作所、川崎重工業、クボタ、NEC、ソフトバンク、ソニーグループ、安川電機などがCosmos Coalitionへの参加意向を示した。 富士通は12月10日に「Fujitsu Kozuchi Physical OS V1.0」を開発したと発表した。",
-      "summary_zh": "SurveyReports. jp分析认为，日本面向制造业的物理AI市场在产业用机器人与AI融合、现场自律化、多模态AI基础模型以及数字孪生进展的背景下，正迎来中长期的业务机遇。 物理AI是指AI识别并理解现实世界环境，并基于该信息判断和执行机器人、机械等物理动作的技术领域。 经济产业省与NEDO于2026年6月启动了“FRONTia”多模态基础模型开发项目。 富士通于7月16日宣布与发那科、安川电机及川崎重工业共同启动旨在引入NVIDIA技术的物理AI社会应用事业探讨。 NVIDIA于2026年7月发表了与日本机器人及制造企业的合作，发那科、富士通、日立制作所、川崎重工业、久保田、NEC、软银、索尼集团、安川电机等表达了参加Cosmos Coalition的意向。 富士通于12月10日宣布开发出了“Fujitsu Kozuchi Physical OS V1.0”。"
+      "summary": "経済産業省・NEDOの国産AI基盤モデル開発と、国内ロボット大手の協業が市場形成を後押し。 人とロボットが協働する自律型製造現場への移行に注目 [日本・2026年12月18日] SurveyReports. jpは、日本の製造業向けフィジカルAI（Physical AI）市場について、産業用ロボットとAIの融合、製造現場の自律化、マルチモーダルAI基盤モデルの開発、デジタルツインを活用したロボット学習の進展を背景に、中長期的な事業機会が広がっていると分析しています。 フィジカルAIとは、AIが現実世界の環境を認識・理解し、その情報に基づいてロボットや機械、設備などの物理的な動作を判断・実行する技術領域です。 従来の生成AIが主にテキストや画像などのデジタル情報を扱うのに対し、フィジカルAIはセンサー、カメラ、ロボットアーム、移動ロボット、工作機械などと連携し、現実の製造工程で動作することを目指します。",
+      "summary_zh": ""
     },
     {
-      "date": "2026.12.17",
-      "published_at": "2026-12-17T11:11:00+09:00",
-      "headline": "スマホの次はロボットへ、クアルコムが日本企業と挑むフィジカルAIの実用化",
-      "source": "マイナビニュース",
-      "url": "https://news.mynavi.jp/article/20261217-5555550/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "クアルコムは12月1日、日本にロボティクス専門の開発拠点「クアルコム・ジャパン・ロボティクス・センター（QJRC）」を2027年初頭までに開設する計画を発表した。 東京近郊で候補地を選定中である。 クアルコムの予測によると、2040年には人材不足が326万人に達するとされ、政府は2040年までに国内で1,000万台のAIロボットを導入する目標を掲げている。 経済産業省の寺川聡氏は熟練者の技能継承やシステム・シリコンの考え方について言及した。 QJRCでは「Qualcomm Dragonwing」を軸に半導体やソフトウェアの開発基盤を提供し、PickNik Roboticsの技術やMoveIt Proも活用する。 初期展開ではAMRやモバイルマニピュレーターなどを想定し、パートナー企業は30組織近くに増加している。 開所記念イベントにはトヨタ自動車、ファナック、川崎重工業、ソニー、富士通、NEC、NTTドコモ、KDDI、Preferred Networksなどが参加した。",
-      "summary_zh": "高通于12月1日宣布计划于2027年初之前在日本开设机器人专业开发基地“高通日本机器人中心（QJRC）”。 目前正处于东京近郊选址阶段。 根据高通的预测，2040年日本在制造、物流等领域因AI及机器人替代需求产生的人才缺口将达到326万人，日本政府也提出了2040年前在境内导入1000万台AI机器人的目标。 经济产业省商务信息政策局AI·机器人室长寺川聪提及了熟练工技能传承及“系统到硅”的设计理念。 QJRC将以“Qualcomm Dragonwing”为轴心提供半导体及软件开发基础，并利用PickNik Robotics的技术及MoveIt Pro。 初期部署预计涵盖AMR及移动操作臂等，合作伙伴已增至近30个组织。 开幕纪念活动吸引了丰田汽车、发那科、川崎重工业、索尼、富士通、NEC、NTTドコモ、KDDI、Preferred Networks等企业参加。"
-    },
-    {
-      "date": "2026.12.18",
-      "published_at": "2026-12-18T06:02:59+09:00",
-      "headline": "ヒューマノイド向けに薄型タイプの軸受けを拡充／日本精工",
-      "source": "robot digest",
-      "url": "https://www.robot-digest.com/contents/?id=1797298703-751891",
+      "date": "2026.12.21",
+      "published_at": "2026-12-21T00:12:39+09:00",
+      "headline": "Agibot demonstrates five robots for logistics, cleaning and inspection at GITEX",
+      "source": "Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/agibot-demonstrates-five-robots-for-logistics-cleaning-and-inspection-at-gitex/109099/",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "On November 26, NSK announced the addition of the '67 series' to its thin-walled deep groove ball bearings, designed for humanoids. Compared to the '68 series', the new bearings reduce outer diameters by approximately 5 to 21 percent, widths by about 14 to 43 percent, and weights by roughly 24 to 65 percent, enabling smaller and lighter actuators. As next-generation robot markets grow, the series increases design flexibility and helps lower power consumption while extending operating time. NSK also developed high-performance greases tailored for robot actuators, offering variants with improved durability in micro-vibration environments and reduced dust generation during rotation.",
-      "summary_zh": "日本精工于11月26日宣布，在其薄肉形深沟玉轴承中新增了“67系列”。 与该公司同内径的“68系列”传统产品相比，新系列的外径尺寸缩减了约5至21%，宽度尺寸缩减了约14至43%，重量减轻了约24至65%，从而实现了致动器的小型化与轻量化。 在预计人形等次世代机器人市场将全面兴起的背景下，该产品提高了设计自由度，并有助于降低功耗以及延长运行时间。 日本精工还开发了适合机器人致动器的高性能润滑脂，并根据不同用途广泛推出了微小振动环境下提高耐久性的类型以及降低旋转中发尘量的类型。"
+      "summary": "Agibot revealed details of five robots demonstrated at GITEX Global in Dubai, showcasing applications in logistics, visitor services, cleaning, and facility inspection. The exhibition ran from December 8 to 11, with Agibot's robots featured in a roughly 2,300-square-meter display by technology group e& at the Dubai Exhibition Centre. The G2 demonstrated material container movement and parcel sorting for factories and logistics. The A3 greeted visitors and answered questions, the X2 gave interactive demonstrations, the C5 cleaned floors autonomously, and the D1 mobile robot followed planned inspection routes. Agibot noted these were exhibition demonstrations without sustained commercial performance data or customer installation figures. The company also discussed its Worken approach to evaluating robots based on successful task completion, productive operating time, and operational expense.",
+      "summary_zh": "Agibot公布了其在迪拜GITEX Global展会上展示的五款机器人的细节，呈现了其在物流、访客服务、清洁和设施巡检方面的应用。 该展会于12月8日至11日举行，Agibot的机器人是技术集团e&在迪拜展览中心约2,300平方米展区的一部分。 G2机器人展示了物料容器的搬运和包裹分拣，目标应用场景为工厂和物流设施。 A3机器人负责迎接访客并回答问题，X2机器人提供了互动演示，C5机器人自主清洁了指定地面区域，D1移动机器人则沿着计划好的巡检路线行进。 Agibot指出，这些属于展览演示，并非商业运营中持续性能的证据，该公司在公告中未提供这五款模型的客户安装数据或运营结果。 Agibot还讨论了其Worken方法，该方法根据机器人执行的工作来评估机器人，包括成功完成任务、高效运行时间和每次操作的费用。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T23:10:00+09:00",
+      "headline": "China’s humanoid robot makers accelerate industrial deployment through open innovation, growing partnerships",
+      "source": "Global Times",
+      "url": "https://www.globaltimes.cn/page/202612/1376596.shtml",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "X-Humanoid developer Tang Jian presented with a TianGong 3.0 humanoid robot at a conference in Beijing on December 19, 2026. A video shown at the global partner conference displayed robots assembling components for other humanoids on a pilot production line. According to the Ministry of Industry and Information Technology, China had over 400 humanoid robot models in the first half of 2026, and full-year production is expected to surpass 100,000 units. Leading makers like X-Humanoid, Galbot, EngineAI, and AgiBot are opening technologies to partners. X-Humanoid unveiled the TianYi 3.0 wheeled industrial humanoid, which has an 11-kilogram maximum payload per arm, works at heights up to 2 meters, and supports autonomous charging and battery replacement. X-Humanoid also introduced Pelican-Unify 2.0 and Pelican-VL 3.0 AI models. On its pilot line, wheeled robots perform seven precision assembly tasks for TianGong 3.0, such as installing chips, fitting bearings, and connecting electrical plugs. Technological advances also stem from half-marathons and competitions, including victories by TianGong and HONOR's Lightning.",
+      "summary_zh": "2026年12月19日，人形机器人开发商北京人形机器人创新中心（X-Humanoid）的CTO唐健在北京的一场会议上与一台天工3.0机器人共同登台展示。 在全球合作伙伴大会上播放的一段视频显示，机器人在一条中试生产线上为其他人形机器人组装部件。 根据工业和信息化部的数据，2026年上半年中国拥有400多种人形机器人模型，全年产量预计将超过10万台。 包括X-Humanoid、银河通用（Galbot）、星动纪元（EngineAI）和智元机器人（AgiBot）在内的中国领先机器人制造商正加紧向开发者、高校和产业伙伴开放其技术。 X-Humanoid在周六推出了天翼3.0轮式人形机器人，单臂最大负载为11公斤，可在高达2米的高度工作，并支持自主充电和不关机更换电池。 该公司还推出了Pelican-Unify 2.0和Pelican-VL 3.0两款升级版AI模型。 在其试生产设施中，轮式机器人承担了制造天工3.0时的七项精密装配任务，包括安装芯片、安装轴承和连接电插头。 支撑工业应用的技术进步也源于半马等测试平台，包括天工和荣耀（HONOR）的Lightning曾获得半程马拉松冠军。"
+    },
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T09:28:02+09:00",
+      "headline": "China unveils standards roadmap for humanoid robot industry",
+      "source": "CCTV.com English",
+      "url": "https://english.cctv.com/2026/12/19/ARTIS7H0n2CWXS1EBeqJIlPW261219.shtml",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "China issued guidelines on December 19, 2026, to develop a national standards system for the humanoid robot industry, setting a target to formulate at least 100 key standards by 2028. Jointly issued by the Ministry of Industry and Information Technology and eight other departments, the guidelines aim to build a systematic and coordinated standards system with over 200 participating enterprises and public institutions. The framework covers six areas: common foundational standards, brain-inspired technologies and intelligent computing, robot limbs and components, complete robots and systems, applications, and safety and ethics. MIIT official Liang Liang stated the industry is transitioning from individual technology breakthroughs to large-scale deployment. In the first half of 2026, China developed over 400 humanoid robot models, produced more than 40,000 units, and expects full-year output to exceed 100,000 units across more than 300 testing and application scenarios.",
+      "summary_zh": "中国于2026年12月18日周五发布了关于制定人形机器人产业国家标准体系建设指南，设定了到2028年制定至少100项关键标准的目标，以支持该产业的高质量发展。 该指南由工业和信息化部等九个政府部门联合发布，呼吁到2028年建立一个系统化、科学且协调的标准体系，有200多家企业和公共机构参与实施。 标准框架涵盖六个领域：通用基础标准、类脑智能与计算、机器人肢体与部件、整机与系统、应用以及安全与伦理。 工信部官员梁亮表示，该行业正处于从个别技术突破向大规模部署的过渡关键阶段，使标准的制定对行业增长至关重要。 工信部数据显示，2026年上半年，中国开发了400多个人形机器人模型，产量超过40,000台，全年产出预计将超过100,000台，人形机器人和具身智能产品正在仓储、物流、餐饮、零售和家庭服务等300多个场景中进行广泛测试和应用。"
     },
     {
       "date": "2026.12.20",
@@ -194,41 +216,19 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-explodes-investors-001232093.html",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Agility Robotics Inc. saw its share price rise by 29.46 percent week-on-week as investors reacted to an upbeat outlook of servicing a $9 billion market based on its pipeline over the next five years. The listed firm recently secured $300 million in orders for its Digit 5 humanoid robot, which is built to perform repetitive and physically demanding tasks to address labor shortages, enhance safety, and raise productivity. Additionally, it clinched a multi-million-dollar contract with the US Air Force to integrate Digit into aircraft inspection at the Warner Robins Air Logistics Complex in Georgia. The company stated that its commercial footprint is supported by existing partnerships with Toyota Motor Manufacturing Canada, GXO Logistics, and Schaeffler.",
-      "summary_zh": "由于投资者看好其未来五年内服务$9 billion市场的乐观前景，Agility Robotics Inc. 的股价周环比上涨了29.46%。 这家上市公司近期为其Digit 5人形机器人获得了价值$300 million的订单，该机器人专为重复性和体力消耗大的工作设计，可帮助企业应对劳动力短缺、改善工作场所安全并提高生产力。 此外，该公司还与美国空军签订了一份价值数百万美元的合同，将Digit集成到佐治亚州华纳罗宾斯航空后勤综合体的飞机检查作业中。 该公司表示，其不断扩大的商业足迹得到了现有合作伙伴（包括加拿大丰田汽车制造公司、GXO物流和舍弗勒等）的支持。"
+      "summary": "Agility Robotics Inc. saw its share price rise by 29.46 percent week-on-week as investors focused on its $9 billion market opportunity pipeline over the next five years. The target was based on internal estimates regarding potential deployments, pricing, and timing. Agility Robotics recently secured $300 million in orders for its Digit 5 humanoid robot, which is designed for repetitive and physically demanding tasks to address labor shortages, improve workplace safety, and increase productivity. Additionally, the company secured a multi-million-dollar contract with the US Air Force to integrate Digit into aircraft inspection operations at the Warner Robins Air Logistics Complex in Georgia. The company's commercial footprint is supported by partnerships with Toyota Motor Manufacturing Canada, GXO Logistics, and Schaeffler. In October, Agility Robotics ordered the deployment of Digit robots to GXO sites in North Carolina and Tennessee, following a 2024 agreement for Flowery Branch, Georgia. In February, it contracted with Toyota Motor Manufacturing Canada to support manufacturing, supply chain, and logistics operations.",
+      "summary_zh": "Agility Robotics Inc. （NASDAQ: AGLT）的股价周环比攀升了29.46%，因为投资者看好其在未来五年内服务价值$90亿美元市场的乐观前景。 该目标基于其对潜在部署、定价和时机的内部估计和假设。 近期，Agility Robotics Inc. 为其人形机器人Digit 5斩获了价值$$300 million的订单，该机器人旨在执行重复性和体力要求高的工作，以帮助企业解决劳动力短缺、改善工作场所安全并提高生产力。 另外，该公司还与美国空军达成了一项数百万美元的合同，将Digit集成到佐治亚州华纳罗宾斯航空后勤综合体的飞机检查作业中。 该公司不断扩大的商业足迹得到了现有合作伙伴（包括丰田汽车制造加拿大公司、GXO Logistics和舍弗勒等）的支持。 今年10月，Agility Robotics Inc. 与GXO签下订单，在其位于北卡罗来纳州和田纳西州的站点部署Digit机器人，这延续了其2024年在佐治亚州Flowery Branch站点交付同款机器人的首个多年期协议。 2月，它还与丰田汽车制造加拿大公司签订了新合同，部署Digit以支持制造、供应链和物流运营。"
     },
     {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T21:00:05+09:00",
-      "headline": "China may lose the lead in humanoid robot race against US, industry experts warn",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T05:46:56+09:00",
+      "headline": "Nvidia SuperSONIC Runs One Vision Policy on a Unitree G1",
+      "source": "Emergent",
+      "url": "https://emergent.sh/news/nvidia-supersonic-one-vision-policy-unitree-g1",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Industry experts warned that China could lose its lead in the humanoid robot race against the United States, as US firms design hardware, software, and production lines while manufacturing robots in-house. While the United States leads in frontier AI and China dominates global humanoid shipments, that distinction is beginning to blur. On December 11, OpenAI released GPT-6.3 Astra, which scored 96 out of 100 in a robotics evaluation by independent benchmarking firm Artificial Analysis, marking a 17-point improvement over GPT-6.2 released 24 days earlier.",
-      "summary_zh": "行业专家警告称，由于美国公司采用自行设计硬件、软件和生产线并在内部制造机器人的方式，中国可能会在与美国的人形机器人竞赛中失去领先地位。 尽管美国在尖端人工智能领域领先，而中国主导全球人形机器人出货量，但这种界限正在开始模糊。 12月11日，OpenAI最新的GPT-6.3 Astra在独立人工智能基准测试公司Artificial Analysis进行的机器人评估中获得了96分（满分100分），比24天前发布的GPT-6.2提高了17分。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T15:47:02+09:00",
-      "headline": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
-      "source": "Pandaily",
-      "url": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "On December 19 at its Global Ecosystem Conference in Beijing, the Beijing Innovation Center of Humanoid Robotics, known as X-Humanoid, unveiled its third-generation mass-production wheeled humanoid robot built for practical industrial environments such as manufacturing lines, logistics and warehousing, power grid inspection, and research laboratories. Alongside the hardware, X-Humanoid Chief Technology Officer Tang Jian introduced three core embodied AI technologies: Pelican-VL 3.0, TG-WGI, and Pelican-Unify 2.0. Tang outlined a dual-track technical roadmap pairing vision-language and vision-language-action models for specialized structured skills, alongside world foundation and world action models for broader unstructured commercial and household settings. Pelican-VL 3.0 is a 100-billion-parameter multimodal model paired with TG-WGI, while Pelican-Unify 2.0 serves as the core release for the world-model track.",
-      "summary_zh": "北京人形机器人创新中心（X-Humanoid）于12月19日在北京举行的全球生态大会上，发布了面向制造生产线、物流仓储、电网巡检和科研实验室等实际工业环境的第三代量产轮式人形机器人。 活动期间，X-Humanoid首席技术官唐剑介绍了三种核心具身智能技术：Pelican-VL 3.0、TG-WGI和Pelican-Unify 2.0，并阐述了具身智能的双轨技术路线图：将视觉语言模型与视觉语言动作模型配对以应对结构化环境中的专业技能，以及将世界基础模型与世界动作模型结合以实现更广泛的非结构化商业和家庭场景泛化。 Pelican-VL 3.0是一个百亿参数规模的多模态模型，与TG-WGI配对，而Pelican-Unify 2.0则是世界模型路线的核心发布版本。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T14:18:13+09:00",
-      "headline": "Tesla Optimus 80% of Revenue: 0 Outside Deliveries",
-      "source": "shattered.io",
-      "url": "https://shattered.io/musk-optimus-80-percent-tesla-revenue-zero-outside-deliveries-dec-19/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "Tesla CEO Elon Musk told shareholders on December 3, 2026, that Optimus will likely make up 80 percent of Tesla's long-term revenue, while Cybercab will make up 15 percent and everything else 5 percent. On December 18, The Motley Fool pointed out that despite this giant forecast, Optimus has no paying customer in current reporting. The forecast sidelines robotaxis at 15 percent and remaining businesses including the car lineup and Tesla Energy's $12.771B year at 5 percent. Verification shows sources confirm Tesla does not currently sell Optimus robots and has delivered no units to outside customers, though it remains unconfirmed whether deposits or internal transfers have involved any money changing hands.",
-      "summary_zh": "特斯拉首席执行官埃隆·马斯克于2026年12月3日对股东表示，从长期来看，Optimus可能占特斯拉收入的80%，Cybercab占15%，其余所有业务占5%。 12月18日，《The Motley Fool》指出，尽管有这一巨大的预测，但在目前的报道中，Optimus还没有付费客户。 该预测将Robotaxi排在15%，包括汽车产品线和特斯拉能源公司$12.771B年度业绩在内的其他所有业务占5%。 经核实，消息来源确认特斯拉目前并未销售Optimus机器人，也没有向外部客户交付过任何机器人，不过关于是否有押金或内部转账涉及资金往来，目前尚未得到证实。"
+      "summary": "Nvidia's GEAR lab introduced SuperSONIC on December 18, a single vision-only policy that enables a Unitree G1 humanoid to climb stairs, navigate unseen rooms, and pick up objects. Project lead Zhengyi Luo compared it to full self-driving for humanoids. The system runs perception and control on an Nvidia Jetson Thor in the G1's backpack. SuperSONIC builds on the SONIC motion tracker released in February, adding spatial information. It features a three-part stack: System 0, a 50 Hz whole-body controller; System 1, a perceptive policy using head and wrist cameras, body state, and prompts; and System 2, a decider operated by a person on a tablet app or an AI agent. Nvidia reported unverified lab results including 97 percent navigation success in unseen rooms, 94 percent on tabletop pickups, 78 percent on floor pickups and door operations, 171 of 176 real stair flights, and 40 of 40 fall recoveries. Nvidia plans to open-source SuperSONIC and its tablet app without a announced release date.",
+      "summary_zh": "英伟达的GEAR实验室于12月18日推出了SuperSONIC，这是一项单一视觉策略，可让宇树科技（Unitree）G1人形机器人爬楼梯、在未见过的房间中导航并拾取物体。 据Humanoids Daily报道，项目负责人罗正义（Zhengyi Luo）称其为“我们对人形机器人FSD（完全自动驾驶）样子的回答”。 该系统在G1背包内的英伟达Jetson Thor上运行感知和控制模型。 SuperSONIC在GEAR于2月发布的全身运动追踪器SONIC的基础上增加了空间信息。 它由三部分堆栈组成：System 0是一个50 Hz的全身控制器，为29个关节设定目标；System 1是一个感知策略，读取头部和手腕摄像头、身体状态以及提示，输出1.6秒的动作；System 2是决策者，可以是通过英伟达平板电脑应用点击目标的人，也可以是使用相同控制的AI智能体。 英伟达报告了未独立验证的实验室结果，包括在未见过的房间中导航成功率97%、桌面抓取成功率94%、地面抓取及门柜操作成功率78%、176次真实楼梯攀爬中成功171次、40次跌倒恢复全部成功。 英伟达表示将开源SuperSONIC及其平板电脑应用，但未给出发布日期。"
     }
   ]
 }
