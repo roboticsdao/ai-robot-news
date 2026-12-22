@@ -1,28 +1,39 @@
 {
   "kind": "hand",
-  "updated_at": "2026-12-21T10:57:09.426781+09:00",
+  "updated_at": "2026-12-22T12:45:57.640485+09:00",
   "status": {
-    "state": "ok",
-    "checked_at": "2026-12-21T10:57:09.426781+09:00",
-    "latest_article_at": "2026-12-21T10:14:17+09:00",
+    "state": "partial",
+    "checked_at": "2026-12-22T12:45:57.640485+09:00",
+    "latest_article_at": "2026-12-22T11:26:50+09:00",
     "articles": 8,
     "sections": {
       "Global": 8
     },
     "shortfalls": {},
-    "translations_missing": 0
+    "translations_missing": 2
   },
   "articles": [
     {
-      "date": "2026.12.21",
-      "published_at": "2026-12-21T10:14:17+09:00",
-      "headline": "SoloXR：单操作员完成人形机器人遥操作、记录与复位",
-      "source": "Nweon",
-      "url": "https://news.nweon.com/144867",
+      "date": "2026.12.22",
+      "published_at": "2026-12-22T11:26:50+09:00",
+      "headline": "15只机器人ETF七连涨！大模型升级，为何灵巧手和丝杠股率先爆发？",
+      "source": "中华网财经",
+      "url": "https://finance.china.com/TMT/13004688/20261222/50071634.html",
       "language": "Chinese",
       "section": "Global",
-      "summary": "Researchers proposed SoloXR, an open-source, onboard XR teleoperation data collection pipeline running on a Jetson Orin NX computer. It enables a single operator using a headset to perform humanoid robot teleoperation, episode recording, and resets, reducing reliance on a second keyboard operator and lowering end-effector collision risks. Built on Unitree's XR-Teleoperate, SoloXR uses hand controllers or head gestures for commands. In experiments across two Unitree G1 robots with Pika parallel grippers and Inspire dexterous hands using PICO 4 Ultra and Apple Vision Pro, 13 table-side recording sessions yielded 900 episodes. Compared to XR-Teleoperate in a 11-episode 'tweezers-in-basket' task, the successful session time dropped from 45.7 seconds to 21.5 seconds, on-site operators fell from 2 to 1, human-time dropped from 91.5 seconds to 21.5 seconds, and onboard storage fell from 295MB to 90MB. Head gestures handled all start and end commands in 599 hand-tracking episodes at an average of 1.6 saved episodes per minute, and a collision-aware reset planner avoided tables in all 900 episodes.",
-      "summary_zh": "研究人员提出了开源机载XR遥操作数据采集管道SoloXR，旨在让单名操作员通过头显完成人形机器人遥操作、回合记录和复位，减少对第二名操作员的依赖并降低碰撞风险。 SoloXR基于Unitree的XR-Teleoperate构建，运行在Jetson Orin NX机载计算机上。 实验在两台Unitree G1人形机器人上进行，分别配备Pika夹爪和Inspire灵巧手，对应使用PICO 4 Ultra控制器和Apple Vision Pro手部追踪。 十三次桌边记录会话共包含900个回合，其中742个保存、158个丢弃。 团队将SoloXR与XR-Teleoperate在相同夹爪机器人、同一操作员和同一“镊子入篮”任务下比较，每个成功回合的会话时间由45.7秒降至21.5秒，在岗操作员由2名减至1名，人时由91.5秒降至21.5秒，机载存储由295MB降至90MB。 在使用手部跟踪的599个回合中，头部手势完成了全部回合的开始和结束，平均每分钟保存1.6个回合，碰撞感知复位在全部900个回合中均避开桌子。"
+      "summary": "美国当地时间12月11日，OpenAI发布了新一代大模型GPT-6.3Astra。 接下来3个交易日，A股做灵巧手的兆威机电、做丝杠的浙江荣泰各收获两个涨停，到16日收盘，已有15只机器人ETF连涨7个交易日。 今天，风云君带大家看看机器人目前的产业动态。 马斯克打算先用上万台机器人采集数据 我们先来看看北美机器人产业的动态。 前两年，咱们研究人形机器人，最关心的是马斯克打算造多少台Optimus，国内哪些上市公司能给特斯拉供货。 据特斯拉三季报，加州弗里蒙特工厂已用量产线生产出Optimus，但下线产品目前用于内部验证，尚未对外交付。 12月初的年度股东大会上，马斯克预计2027年四季度有望实现规模化生产。 市场常提的年产100万台，是这条产线的远期目标。 但风云君对马斯克在三季度业绩会上提到的另一个数字更感兴趣。 他个人估算，可能得先生产1万到2万台Optimus，放进训练场反复练习各种动作、采集数据，用来训练模型。",
+      "summary_zh": "美国当地时间12月11日，OpenAI发布了新一代大模型GPT-6.3Astra。 接下来3个交易日，A股做灵巧手的兆威机电、做丝杠的浙江荣泰各收获两个涨停，到16日收盘，已有15只机器人ETF连涨7个交易日。 今天，风云君带大家看看机器人目前的产业动态。 马斯克打算先用上万台机器人采集数据 我们先来看看北美机器人产业的动态。 前两年，咱们研究人形机器人，最关心的是马斯克打算造多少台Optimus，国内哪些上市公司能给特斯拉供货。 据特斯拉三季报，加州弗里蒙特工厂已用量产线生产出Optimus，但下线产品目前用于内部验证，尚未对外交付。 12月初的年度股东大会上，马斯克预计2027年四季度有望实现规模化生产。 市场常提的年产100万台，是这条产线的远期目标。 但风云君对马斯克在三季度业绩会上提到的另一个数字更感兴趣。 他个人估算，可能得先生产1万到2万台Optimus，放进训练场反复练习各种动作、采集数据，用来训练模型。"
+    },
+    {
+      "date": "2026.12.21",
+      "published_at": "2026-12-21T17:17:47+09:00",
+      "headline": "全直驱灵巧手密集亮相：谁在推动新一轮产品布局？",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2563795",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "①多家企业增加全直驱灵巧手布局的背后，来自模型研发端的需求正在显现； ②关节控制更直接、便于数据映射和算法训练，是这类产品受到研发端关注的重要原因； ③随着具身模型研发深入，硬件是否便于控制、训练和验证，正在影响客户选择。 财联社12月16日讯（记者 汪斌）多家企业增加全直驱灵巧手布局的背后，来自模型研发端的需求正在显现。 “各种需求数量都在提升，直驱提升更多。 ”灵心巧手联合创始人、首席AI架构师苏洋对财联社记者表示，头部模型公司的需求量增速相对较快，并确认这一变化对应O30等全直驱产品。 对于这类采购的用途，苏洋表示，数采和模型训练“应该都有”。 在近日举行的第七届中国机器人行业年会上，灵心巧手、因时机器人、临界点等企业分别介绍了各自的直驱产品与技术布局。 财联社记者采访了解到，关节控制更直接、便于数据映射和算法训练，是这类产品受到研发端关注的重要原因。",
+      "summary_zh": "①多家企业增加全直驱灵巧手布局的背后，来自模型研发端的需求正在显现； ②关节控制更直接、便于数据映射和算法训练，是这类产品受到研发端关注的重要原因； ③随着具身模型研发深入，硬件是否便于控制、训练和验证，正在影响客户选择。 财联社12月16日讯（记者 汪斌）多家企业增加全直驱灵巧手布局的背后，来自模型研发端的需求正在显现。 “各种需求数量都在提升，直驱提升更多。 ”灵心巧手联合创始人、首席AI架构师苏洋对财联社记者表示，头部模型公司的需求量增速相对较快，并确认这一变化对应O30等全直驱产品。 对于这类采购的用途，苏洋表示，数采和模型训练“应该都有”。 在近日举行的第七届中国机器人行业年会上，灵心巧手、因时机器人、临界点等企业分别介绍了各自的直驱产品与技术布局。 财联社记者采访了解到，关节控制更直接、便于数据映射和算法训练，是这类产品受到研发端关注的重要原因。"
     },
     {
       "date": "2026.12.20",
@@ -32,19 +43,8 @@
       "url": "https://www.cls.cn/detail/2462145",
       "language": "Chinese",
       "section": "Global",
-      "summary": "The embodied AI industry is experiencing a supply chain shift led by upstream dexterous hands, electronic skin, and sensors. Leishen Intelligence reported delivering nearly 5,000 dexterous hands in the first half of 2026, doubling its total delivery of about 2,000 units from the previous year. Aoyi Technology CEO Ni Hualiang stated the company is advancing three major orders of 1,000, 2,000, and 3,000 units, totaling nearly 5,000 to 6,000 units, with partners approaching 300. Industry challenges include a contradiction between high degrees of freedom, complex mechanics, and mass production, with hollow-cup motors experiencing yield rates of only 40% to 50%. Aoyi revealed a 90/10 rule where 90% of customers are in the POC stage while 10% account for over 90% of revenue. Leishen aims for dexterous hand prices to fall under 10,000 yuan in the short term and ultimately 10% to 15% of the robot's total price, driven primarily by reducing motor costs. Meanwhile, demand for electronic skin and tactile sensors has surged, with Hanwei Technology noting volume growth and Rockchip reporting that industrial robot sensing chip usage has increased from about 15% to 60-70%. Aoyi showcased 32x32 array electronic skin capturing forces from 0.2N to 2000N, and Figurit introduced full-palm tactile solutions.",
-      "summary_zh": "具身智能产业正经历由上游灵巧手、电子皮肤与传感器引发的供应链变局。 雷赛智能今年上半年交付近5000只灵巧手，超过去年全年的2000只左右。 傲意科技CEO倪华良表示公司正推进1000台、2000台、3000台三笔大单，合计近五六千台，相关合作伙伴接近300家。 行业面临性能、成本与量产矛盾，空心杯电机良率仅40%至50%。 傲意科技透露其90%客户处于概念验证POC阶段，10%客户贡献超90%收入。 雷赛智能指出灵巧手价格短期目标在万元以内，终极目标占整机10%-15%，核心在于降低电机成本。 同时，汉威科技称传感器需求增幅大且电子皮肤量已起来，瑞芯微展台表示感知芯片在工业机器人的使用量从过去15%左右提高到60-70%。 傲意科技展示了可实现32×32点阵感知、捕捉0.2牛到2000牛三维力的电子皮肤，图鉴科技推出了全掌触觉方案。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T18:11:00+09:00",
-      "headline": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”_行业研究_研报",
-      "source": "证券之星",
-      "url": "https://stock.stockstar.com/JC2026121900011964.shtml",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "An industry report by Open Source Securities details that dexterous hands, as high-degree-of-freedom end effectors simulating human hands, are core components of humanoid robots comprising drive, transmission, perception, and control subsystems. The drive core utilizes hollow-cup motors across direct drive, tendon-driven, and linkage routes, while perception shifts from single force sensing to multi-modal fusion and control advances toward distributed and intra-palm computing. Engineering bottlenecks concentrate on reliability, durability, multi-modal perception fusion, cross-material grasping generalization, human-robot safety, and system integration. Globally, Tesla has iterated its hand from 11 to 22 degrees of freedom with forearm-concentrated drive, filing patents for tendon routing and 3D tactile sensors while advancing its Fremont assembly line, alongside diverse global efforts from Wonik Robotics, Shadow Robot, Figure, 1X, and Schaeffler. Domestically, Unitree launched the 22-degree-of-freedom Dex5-S, Unitree and Zhiyuan accumulated deliveries, and companies like Jieshang Drive, Zhaowei Machinery, Zhenghe Industrial, and Fiyata accelerated commercialization across micro-bearings, motors, micro-lead screws, tendon ropes, and sensors, though risks remain in un-converged technical routes, mass production verification, pricing pressure, and unverified downstream payment willingness.",
-      "summary_zh": "开源证券发布报告指出，灵巧手作为模拟人手功能的高自由度末端执行器和人形机器人核心部件，由驱动、传动、感知与控制四大子系统构成。 驱动以空心杯电机为核心形成直驱、腱驱、连杆路线，感知由单一力觉迈向多模态融合，控制向分布式与掌内计算推进。 当前瓶颈集中于可靠性、耐用性、多模态融合、跨材料泛化及系统集成。 海外特斯拉方案由11自由度迭代至22自由度与前臂集中驱动，并密集公开腱绳路由与3D触觉传感器专利，其他海外科研与整机厂加速推进。 国内宇树科技推出22自由度Dex5-S，捷昌驱动、兆威机电、征和工业、飞亚达等上市公司积极推进微型轴承、电机、微型丝杠、腱绳、传感器及散热模组等产业链商业化。 研报提示了技术路线未收敛、量产验证尚早、零部件降价压力及下游付费意愿未验证等风险。"
+      "summary": "①部分灵巧手厂家今年上半年开始批量出货，销量超过去年全年，下游需求增幅明显； ②灵巧手上游电子皮肤、传感器、传感芯片等配件或更先爆发，电子皮肤开始从手扩展到全身。 财联社8月24日讯（记者 张良德 黄路 实习记者 刘亚鹏）从实验室的演示样品到工厂里的实操工具，具身智能产业正在经历一场由“手”引发的供应链变局。 当整机厂商还在万台级量产的门槛前徘徊，上游的灵巧手、电子皮肤与核心传感器企业，已经率先触摸到了确定性的订单。 “去年交付了2000只左右的灵巧手，今年上半年我们已经交付了接近5000只，已经在去年的全年基础上又翻了一倍。 ”在2026世界机器人大会现场，雷赛智能展台人员透露了这一数据。 这并非孤例——傲意科技CEO倪华良同样对财联社记者表示，公司近期正在推进三笔大订单，分别为1000台、2000台、3000台，“合计接近五六千台”。",
+      "summary_zh": "①部分灵巧手厂家今年上半年开始批量出货，销量超过去年全年，下游需求增幅明显； ②灵巧手上游电子皮肤、传感器、传感芯片等配件或更先爆发，电子皮肤开始从手扩展到全身。 财联社8月24日讯（记者 张良德 黄路 实习记者 刘亚鹏）从实验室的演示样品到工厂里的实操工具，具身智能产业正在经历一场由“手”引发的供应链变局。 当整机厂商还在万台级量产的门槛前徘徊，上游的灵巧手、电子皮肤与核心传感器企业，已经率先触摸到了确定性的订单。 “去年交付了2000只左右的灵巧手，今年上半年我们已经交付了接近5000只，已经在去年的全年基础上又翻了一倍。 ”在2026世界机器人大会现场，雷赛智能展台人员透露了这一数据。 这并非孤例——傲意科技CEO倪华良同样对财联社记者表示，公司近期正在推进三笔大订单，分别为1000台、2000台、3000台，“合计接近五六千台”。"
     },
     {
       "date": "2026.12.19",
@@ -54,19 +54,8 @@
       "url": "https://digg.com/ai/sbz40e6f",
       "language": "English",
       "section": "Global",
-      "summary": "According to DexTutor’s team, coding agents solved more than 150 manipulation tasks in simulation and supplied demonstrations for robot policies. Reinforcement learning then raised student success from 62% to 97%, averaged across four pilot tasks—not the entire task library. The team also reports real-robot transfer, but starts those trials from layouts matched to simulation within about one centimeter.",
-      "summary_zh": "根据DexTutor团队的说法，编码智能体在仿真中解决了150多个操作任务，并为机器人策略提供了演示。 随后，强化学习将四个试点任务（而非整个任务库）平均的学生成功率从62%提升到了97%。 该团队还报告了真实机器人的迁移，但这些试验的起始布局与仿真的匹配误差在约1厘米以内。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T10:56:29+09:00",
-      "headline": "长春新区光电企业签约“灵巧手四小龙”！",
-      "source": "央广网",
-      "url": "https://jl.cnr.cn/jlgd/20261219/t20261219_527909404.shtml",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "Jilin Ollide Optoelectronic Material Co. , Ltd. and Shanghai Aoyi Information Technology Co. , Ltd. signed a strategic agreement on embodied intelligent end-effectors and precision manufacturing, jointly releasing the 'OIG-2F90P' force-feedback two-finger gripper as an application of Ollide's electronic skin new business. Ollide specializes in OLED materials and evaporation source equipment, and expanded into perovskite space photovoltaics and flexible sensors, providing a native true three-dimensional force sensing scheme for this collaboration with a tangential effective range exceeding 30N for real-time monitoring and force distribution recognition. Aoyi Information Technology is a domestic embodied intelligence terminal solution provider known among the 'four little dragons of dexterous hands' with over 100 downstream clients. The partnership combines Ollide's precision sensing hardware with Aoyi's end execution link, enabling the OIG-2F90P gripper to achieve controllable compliant gripping with tactile feedback, allowing dynamic gripping force adjustments without scratches or slippage for 3C thin-walled parts, precision small parts, and soft workpieces. This cross-regional cooperation accelerates lab-to-factory conversions and supports the Changchun New Area in building an embodied AI industrial cluster.",
-      "summary_zh": "吉林奥来德光电材料股份有限公司与上海傲意信息科技有限公司正式签署战略合作协议，双方将围绕具身智能末端执行器等方向开展深度协同，并联合发布“OIG-2F90P”力反馈两指夹爪。 奥来德深耕OLED产业链上游，并布局钙钛矿太空光伏、柔性传感器等前沿领域，本次为合作提供了原生真实三维力感知方案，切向有效量程超30牛，可实现三维力实时监测与精准识别。 傲意科技是国内具身智能灵巧末端方案提供商，下游客户超百家，被誉为“灵巧手四小龙”。 此次合作将奥来德精密传感硬件与傲意末端执行链路深度融合，发布的“OIG-2F90P”夹爪搭载三维力感知系统，在3C薄壁件、精密小件、软质工件等场景中实现可控柔顺抓取，动态调整夹持力做到无刮伤、不滑脱。 此次跨地域合作加速了前沿技术成果转化，助力长春新区具身智能产业集群建设。"
+      "summary": "TLDR According to DexTutor’s team, coding agents solved more than 150 manipulation tasks in simulation and supplied demonstrations for robot policies. Reinforcement learning then raised student success from 62% to 97%, averaged across four pilot tasks—not the entire task library. The team also reports real-robot transfer, but starts those trials from layouts matched to simulation within about one centimeter.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.19",
@@ -76,8 +65,8 @@
       "url": "https://finance.biggo.com/news/3b3068bd-60d6-4871-affb-a458f5bad460",
       "language": "English",
       "section": "Global",
-      "summary": "XPeng Motors (XPEV) has secured a granted patent for a \"Dexterous Hand and Robot\" through Guangzhou XPeng Motors Technology Co. , Ltd. The patent focuses on improving grasping structure by using a rotary drive mechanism mounted on the palm base to directly actuate the first finger element, simplifying the drive path and bypassing multiple layers of linkages. This design enhances remote control capability and overall grasping ability. As XPeng expands from electric vehicles into robotics, dexterous hands represent critical hardware components for humanoid robots used in factories and logistics. The acquisition helps build technical barriers and secure an early market advantage.",
-      "summary_zh": "广州小鹏汽车科技有限公司的一项名为“灵巧手及机器人”的专利近期获得授权。 该专利聚焦于改善灵巧手的抓握结构，其核心设计在于将旋转驱动机构安装在手掌基座上并直接驱动第一手指部件，从而简化了传动路径，避免了通过多层连杆进行间接运动传输，有助于提高机器人末端执行器的操作精度。 小鹏汽车近年来积极将业务拓展至机器人和飞行汽车领域。 灵巧手被视为人形机器人的关键组件，该专利的授予表明该公司在机器人硬件结构研发上取得了具体成果，并为相关产品的量产和商业化铺平了道路。"
+      "summary": "XPeng Motors Scores Another Robotics Win as \"Dexterous Hand and Robot\" Patent Granted XPeng Motors (XPEV) has added another entry to its technology portfolio in robotics. According to data from Qichacha, a patent application for a \"Dexterous Hand and Robot\" filed by Guangzhou XPeng Motors Technology Co. , Ltd. has recently been granted. The patent relates to the field of robotics technology and focuses on improving the grasping structure of dexterous hands.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.18",
@@ -87,19 +76,30 @@
       "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
       "language": "English",
       "section": "Global",
-      "summary": "Humanoid robot hands are exceptionally difficult to design and manufacture at scale because they pack motors, gears, sensors and wiring into a constrained space, according to Todd Taylor, senior vice president of engineering and manufacturing solutions at MISUMI Americas. A dexterous hand can add 20 or more degrees of freedom, meaning two hands can rival the rest of a humanoid in joints, sensors and wiring. Touch sensing and the thumb's range of motion remain especially difficult and costly to reproduce. While simple swappable grippers will dominate initial industrial applications like moving totes and loading machines, complex dexterous hands will become valuable when robots must move between tasks and use human tools. Actuators present significant engineering hurdles due to the need for high torque from tiny motors, along with challenges in fingertip touch sensing and routing wiring and heat through continuously flexing joints.",
-      "summary_zh": "根据MISUMI Americas工程与制造解决方案高级副总裁Todd Taylor的说法，人形机器人手部由于在狭小空间内集成了马达、齿轮、传感器和布线，使其成为整机中最难设计和规模化制造的部件之一。 灵巧手可以增加20个或更多的自由度，使得双手在关节、传感器和布线方面能够与人形机器人的其余部分相媲美。 触觉感知和拇指的活动范围在实用的成本下仍然特别难以复制。 虽然简单的可更换夹持器将主导搬运托盘和上料等初步工业应用，但当机器人需要在不同任务之间移动并使用人类工具时，复杂的灵巧手将变得极具价值。 由于需要在极小马达中实现高扭矩，致动器带来了重大的工程挑战，指尖触觉感知以及在持续弯曲的关节中处理布线和热量也是主要难题。"
+      "summary": "According to Todd Taylor, senior vice president of engineering and manufacturing solutions at MISUMI Americas, humanoid robot hands are among the hardest parts of the machine to design and manufacture at scale because they pack motors, gears, sensors, and wiring into a tight space. A dexterous hand can add 20 or more degrees of freedom, meaning two hands can rival the rest of a humanoid in joints, sensors, and wiring. Touch sensing and the thumb's range of motion remain especially difficult and costly to reproduce. While simple, swappable grippers may favor early industrial applications, complex hands will become valuable when customers need one robot to move between tasks and use human tools. Actuators present significant engineering challenges because each finger joint needs torque from a tiny motor that must survive millions of cycles. Fingertip touch sensing tough enough for factories is still an open problem, while wiring and heat management matter more than expected.",
+      "summary_zh": "根据MISUMI Americas工程与制造解决方案高级副总裁Todd Taylor的说法，人形机器人手部在有限空间内集成了马达、齿轮、传感器和布线，是机器中最难设计和规模化制造的部件之一。 灵活的手部可增加20个或更多的自由度，因此两只手在关节、传感器和布线方面可以与人形机器人的其余部分相媲美。 触觉感知和拇指的活动范围在实用成本下仍然特别难以复制。 虽然简单的可更换夹持器可能有利于早期的工业应用，但当客户需要一个机器人在不同任务之间移动并使用为人设计的工具时，更复杂的双手将变得很有价值。 致动器构成了巨大的工程挑战，因为每个手指关节都需要来自小到足以放入或靠近手部的马达的真实扭矩，且必须经受数百万次循环。 工厂环境所需的指纹触觉感知仍然是一个未解决的问题，而布线和热量比人们预期的更重要。"
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T18:55:00+09:00",
-      "headline": "Model-Training Demand Ignites Full Direct-Drive Dexterous Hands as New Favorite in Robotics R&D",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/90f6b4f3-04a5-42c2-b1c2-427fb8c70bc1",
-      "language": "English",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T19:05:00+09:00",
+      "headline": "AI机器人周报：宇树回应用35亿闲置募集资金“理财”；小米灵巧手负责人卢泽宇被曝重返特斯拉；海康威视终止分拆海康机器人上市；云迹科技总经理胡泉辞任…_科技_i黑马",
+      "source": "iheima",
+      "url": "http://www.iheima.com/article-405597.html",
+      "language": "Chinese",
       "section": "Global",
-      "summary": "Model R&D teams are driving rising demand for full direct-drive dexterous hand products, with leading model companies rapidly procuring them for data collection and model training, according to industry representatives such as Su Yang of LinkerBot, Fang Hainan of Inspire Robots, and Huang Bidan of Critical Point. Speaking at the 7th China Robotics Industry Annual Conference, representatives explained that direct-drive designs make joint control relationships more direct, facilitating data mapping, algorithm training, and simulation debugging. Component makers are adjusting their product lines accordingly, with Veichi Electric noting micro frameless motors suit direct-drive hands. Inspire Robots and Critical Point reported significant shipment targets and delivery numbers for this year. Additionally, Zhaowei Machinery & Electronics has launched its full direct-drive dexterous hand B20, though humanoid robot business accounted for no more than 1% of its first-half 2026 revenue and mass production remains distant.",
-      "summary_zh": "在模型研发团队的推动下，多家机器人零部件制造商近期相继推出了全直驱灵巧手产品，领先的模型公司正将其迅速采购用于数据收集和模型训练。 在第七届中国机器人产业年会期间，LinkerBot联合创始人苏杨、灵心巧手首席营销官方海楠以及Critical Point首席具身算法科学家黄碧丹指出，直驱设计使关节控制关系更加直接，便于数据映射、算法训练和仿真调试。 零部件制造商正在相应调整产品线，汇川技术表示微型无框电机更适合直驱灵巧手。 灵心巧手和Critical Point报告了今年可观的出货量目标与交付数量。 此外，兆威机电推出了全直驱灵巧手B20，但该公司表示人形机器人相关业务收入在其2026年上半年营收中的占比不超过1%，且相关产品距离量产仍需相当长的时间。"
+      "summary": "Various AI and robotics industry developments occurred in December 2026. Xiaomi dexterous hand lead Lu Zeyu reportedly returned to Tesla as a senior robotics engineer. Unitree announced plans to use up to 3.5 billion yuan in idle raised funds for structured deposits and other principal-protected cash management. Hikvision terminated the spin-off and IPO of its holding subsidiary Hikrobot after nearly five years, citing market environment changes. Efort resumed review for its 1.033 billion yuan acquisition of Shanghai Shengpu Fluid, whose major customer Sungrow Power saw an 88.18% drop in net profit in the first half of 2026. UBTECH signed a humanoid robot sales contract exceeding 500 million yuan. Songyan Dynamics released the X-Head 1 full-body bionic robot. Seres introduced its first consumer-level quadruped robot, Brio. Xpeng established its Hong Kong R&D center in the Science Park to focus on robotics and general intelligence. Independent Variable Robot released XRZero-G1 for cross-body whole-body mobile manipulation. Unitree Robotics launched the Lynx P50 large-scale wheeled-foot robot with a 70kg payload and 40km range. Pudu Robotics released its embodied data pipeline processing 100,000 hours daily. Inspire Robots started global sales of its RH5MK1 series 22-degree-of-freedom full direct-drive dexterous hand.",
+      "summary_zh": "2026年12月期间发生了多项AI与机器人行业的动态。 小米机器人灵巧手负责人卢泽宇被曝重返特斯拉担任高级机器人工程师。 宇树科技公告拟使用不超过35亿元闲置募集资金进行保本型现金 management。 海康威视因市场环境变化等因素，终止了控股子公司海康机器人历时近五年的分拆上市计划。 埃夫特收购上海盛普流体95.97%股份的10.33亿元重大资产重组申请恢复审核，盛普第一大客户晟成光伏2026年上半年净利润同比下降88.18%。 优必选签下超5亿元的人形机器人销售合同。 松延动力发布了X-Head 1全身版仿生机器人。 赛力斯亮相了首款消费级四足机器人Brio。 小鹏汽车在香港科学园成立研发中心，主攻机器人与通用智能。 自变量机器人发布了XRZero-G1系统。 云深处科技发布了负载70kg、续航40km的山猫P50大型轮足机器人。 普渡机器人发布日处理10万小时的具身数据管线。 因时机器人开启RH5MK1系列22自由度全直驱灵巧手全球发售。"
+    },
+    {
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T16:45:25+09:00",
+      "headline": "聚焦“灵巧手”破解具身智能落地难题，2027上海智能机器人产业链展",
+      "source": "新浪财经",
+      "url": "https://cj.sina.cn/articles/view/5241683710/1386dbefe00101mst7",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "The 2027 Shanghai International Intelligent Robotics Industry Exhibition is scheduled to take place from June 2 to 4, 2027, at the Shanghai World Expo Exhibition and Convention Center. Centered around the theme of promoting large-scale robot industry adoption, the exhibition covers 20,000 square meters and expects 300 exhibitors and over 30,000 professional visitors. The event focuses heavily on dexterous hands as a key bottleneck for embodied intelligence, showcasing high-degree-of-freedom bionic hands, micro precision transmission modules, and electronic skins with integrated tactile feedback. Exhibitors will present mass-producible and cost-effective solutions to address manufacturing bottlenecks such as roller screw yields and micro reducer consistency, aiming to lower single-unit BOM costs below $20,000. Organized by Donghao Lansheng Group and co-organized by the Shanghai Robot Industry Association and Shanghai Artificial Intelligence Research Institute, the event integrates core components, AI models, complete robot bodies, and industry solutions.",
+      "summary_zh": "2027上海国际智能机器人产业链展览会定档2027年6月2日至4日在上海世博展览馆举办。 展会以“具身智能，链启新程——共促机器人产业规模化落地”为主题，展览面积达20000平方米，预计吸引300家参展商及30000余名专业观众。 本届展会重点聚焦灵巧手技术的突破与商业化，集中展示高自由度仿生灵巧手、微型精密传动模组以及集成触觉反馈的电子皮肤等前沿成果。 参展企业将针对人形机器人单机BOM成本压向2万美元以下的行业趋势，带来高性价比、可量产的灵巧手解决方案，重点解决行星滚柱丝杠良率、微型减速器一致性等量产瓶颈。 展会由东浩兰生（集团）有限公司主办，上海市机器人行业协会、上海人工智能产业研究院协办，完整覆盖核心零部件、AI大模型、整机本体及行业解决方案四大板块。"
     }
   ]
 }
