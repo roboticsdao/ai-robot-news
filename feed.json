@@ -1,24 +1,19 @@
 {
   "kind": "robot",
-  "updated_at": "2026-12-23T02:57:01.226338+09:00",
+  "updated_at": "2026-12-23T12:16:49.290657+09:00",
   "status": {
-    "state": "partial",
-    "checked_at": "2026-12-23T02:57:01.226338+09:00",
-    "latest_article_at": "2026-12-23T02:43:34+09:00",
-    "articles": 19,
+    "state": "ok",
+    "checked_at": "2026-12-23T12:16:49.290657+09:00",
+    "latest_article_at": "2026-12-23T11:44:43+09:00",
+    "articles": 20,
     "sections": {
-      "美国 / United States": 4,
+      "美国 / United States": 5,
       "中国 / China": 5,
       "日本 / Japan": 5,
       "Humanoid Robotics": 5
     },
-    "shortfalls": {
-      "美国 / United States": {
-        "target": 5,
-        "actual": 4
-      }
-    },
-    "translations_missing": 7
+    "shortfalls": {},
+    "translations_missing": 0
   },
   "articles": [
     {
@@ -29,8 +24,30 @@
       "url": "https://www.linkedin.com/posts/businessinsider_agility-robotics-is-the-first-humanoid-robotics-activity-7541140719588212736-RlcR",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Agility Robotics is the first humanoid robotics company to go public in the U. S. The company's robots are already hard at work inside Amazon, Toyota and GXO facilities. But what will it take to turn this into a profitable business? At CES 2027, Chief Business Editor Cadie Thompson will sit down with Peggy Johnson, Agility’s CEO.",
-      "summary_zh": ""
+      "summary": "Agility Robotics became the first humanoid robotics company to go public in the U. S. , with its robots operating inside Amazon, Toyota, and GXO facilities. At CES 2027 during BI Live's Powering the AI Economy event sponsored by 3M, Chief Business Editor Cadie Thompson will interview CEO Peggy Johnson regarding the technology enabling these robots to work alongside people and her plans for scaling the company.",
+      "summary_zh": "Agility Robotics成为美国第一家上市的人形机器人公司，其机器人在Amazon、Toyota和GXO的设施中投入使用。 在由3M赞助的CES 2027的BI Live“赋能AI经济”活动中，首席商业编辑Cadie Thompson将就使这些机器人能够与人协同工作的技术以及她扩大公司规模的计划采访首席执行官Peggy Johnson。"
+    },
+    {
+      "date": "2026.12.21",
+      "published_at": "2026-12-21T00:18:03+09:00",
+      "headline": "Amazon Quietly Acquires Swiss Robotics Firm Rivr, Betting on \"Last-Mile\" Automated Delivery",
+      "source": "finance.biggo.com",
+      "url": "https://finance.biggo.com/news/JNBaCJ0BrdTHlKtCZuXA",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Amazon has acquired Swiss robotics startup Rivr, formerly known as Swiss-Mile, to integrate its wheeled quadruped robot technology into the last-mile home delivery segment. Amazon completed the transaction and notified third-party delivery service partners without disclosing specific terms. Rivr uses artificial intelligence models and proprietary data to train robots that can navigate complex urban environments like streets and staircases alongside human drivers. Amazon previously invested in Rivr through its Industrial Innovation Fund, and Bezos Expeditions participated in Rivr's $22 million seed funding round, while Sequoia Capital China was also an investor, with Rivr valued at $110 million in an August 2024 funding round.",
+      "summary_zh": "Amazon已收购瑞士机器人初创公司Rivr（前身为Swiss-Mile），旨在将其轮式四足机器人技术整合到“最后一公里”送货上门环节中。 Amazon完成了该交易并通知了第三方配送服务合作伙伴，但未披露具体条款。 Rivr使用人工智能模型和专有数据训练机器人，使其能够与人类司机一起在街道和楼梯等复杂的城市环境中导航。 Amazon此前曾通过其工业创新基金投资Rivr，Bezos Expeditions参与了Rivr在去年3月进行的$22 million种子轮融资，中国风险投资公司红杉中国也是投资者之一，Rivr在2024年8月的一轮融资中估值为$110 million。"
+    },
+    {
+      "date": "2026.12.22",
+      "published_at": "2026-12-22T02:35:00+09:00",
+      "headline": "Nvidia's Robot Bet Is Real, but Wall Street Sees a $39 Billion Market, Not $50 Trillion",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/4c9a7ddd-7959-4b54-94d5-48d2414a3faf",
+      "language": "English",
+      "section": "美国 / United States",
+      "summary": "Nvidia CEO Jensen Huang has highlighted robotics as a major future growth engine, predicting a multitrillion-dollar opportunity, while the company has previously described physical AI industries as a $50 trillion potential. Wall Street forecasts present a more modest outlook, with Morgan Stanley estimating a $5 trillion humanoid market by 2050 and Goldman Sachs raising its 2035 humanoid forecast to $138 billion with 6.5 million shipments. Semiconductor demand for these units is projected by Goldman to reach $19.5 billion to $39 billion in 2035, while chip veteran Geoff Tate estimates total robotics chip demand at $7 billion to $14 billion. Nvidia's actual revenue is currently dominated by data center sales at $107.6 billion in the most recent quarter, while automotive and robotics brought in $2.3 billion in 2026. Near-term challenges include independent board investigations into Huang's relationships, inquiries from the SEC, Justice and Commerce departments, and export reviews that could lead to material fines, contributing to a lower stock valuation.",
+      "summary_zh": "英伟达首席执行官黄仁勋将机器人技术视为公司的多元增长引擎，并称AI与机器人为数万亿美元的增长机会，而公司此前曾将实体AI可变革的行业规模形容为$50 trillion机遇。 华尔街的预测则更为保守，摩根士丹利预计到2050年人形机器人市场规模将达到$5 trillion，高盛则将2035年人形机器人市场预测上调至$138 billion，预计出货量为6.5 million台。 高盛预计2035年人形机器人的半导体芯片需求为$19.5 billion至$39 billion，芯片行业资深人士杰夫·泰特则估计总芯片市场规模在$7 billion到$14 billion之间。 英伟达最近一个季度的 数据中心收入达到$107.6 billion，而包括机器人在内的汽车业务在2026年营收为$2.3 billion。 公司近期面临董事会独立调查、美国证券交易委员会、司法部及商务部等机构的审查，以及台湾出口审查可能带来重大罚款，这些因素对股价估值产生了影响。"
     },
     {
       "date": "2026.12.22",
@@ -40,8 +57,8 @@
       "url": "https://www.theverge.com/tech/1060144/boston-dynamics-robot-dog-spot-holidays-walk-two-legs",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "For years the company has released annual holiday videos with its robots doing something festive like pulling a sleigh or dressing up as a wrapped gift. This year we get Spot balancing and walking around on two legs while handing off a gift to Atlas — an impressive feat for a quadruped robot designed to get around on all four. A Boston Dynamics’ ‘robot dog’ Spot learns to walk on two legs for the holidays.",
-      "summary_zh": ""
+      "summary": "Boston Dynamics released its annual holiday video featuring its quadruped robot, Spot, balancing and walking on two legs while handing off a gift to the company's humanoid robot, Atlas. This holiday stunt showcases a new balancing capability for the quadruped robot, which is normally designed to move on all four legs.",
+      "summary_zh": "波士顿动力公司发布了年度节日视频，展示其四足机器人Spot平衡并用两足行走，同时将一份礼物递给公司的人形机器人Atlas。 这一节日表演展示了原本设计为四足行走的四足机器人实现两足平衡的新能力。"
     },
     {
       "date": "2026.12.21",
@@ -51,41 +68,30 @@
       "url": "https://www.cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai/",
       "language": "English",
       "section": "美国 / United States",
-      "summary": "Seeed Studio has introduced the reComputer J6015, a compact edge AI box powered by the NVIDIA Jetson Thor T5000 module, delivering up to 2070 TFLOPS of FP4 Sparse computing power for robotics applications. The system features a 14-core ARM Neoverse-V3AE CPU, a 2560-core Blackwell GPU with 96 Tensor Cores, 128 GB of LPDDR5X memory, a 1 TB industrial-grade M. 2 SSD, four 10GbE RJ45 ports, four USB 3.2 ports, HDMI 2.1 output, and eight GMSL2 camera connections via two FAKRA connectors. Operating on NVIDIA JetPack 7.2 based on Ubuntu 24.04, it supports frameworks such as NVIDIA Isaac, Hugging Face, PyTorch, and ROS2/1, and can serve as the brain for humanoid robots. Seeed Studio prices the reComputer J6015 at $8,499 with a 230W 24V power adapter and various cables, and also offers the reComputer J6014 with a Jetson T4000 for $5,999.",
-      "summary_zh": "Seeed Studio推出了reComputer J6015紧凑型边缘AI盒子，搭载NVIDIA Jetson Thor T5000模块，可提供最高2070 TFLOPS的计算能力，专为机器人应用设计。 该系统配备1 TB工业级M. 2 SSD、M. 2 Key-E/B无线和蜂窝插槽、四个10GbE RJ45接口、四个USB 3.2接口、HDMI 2.1视频输出、两个用于支持最多八个GMSL2摄像头的FAKRA连接器及各类外设I/O。 该设备支持基于Ubuntu 24.04的NVIDIA JetPack 7.2，并可配合NVIDIA Isaac、Hugging Face、PyTorch和ROS2/1等框架使用。 Seeed Studio以$8,499的价格销售reComputer J6015（附带230W 24V电源适配器及相关线缆），并以$5,999的价格在同页面提供搭载Jetson T4000的reComputer J6014。"
+      "summary": "Seeed Studio has introduced the reComputer J6015, a compact edge AI box powered by an NVIDIA Jetson Thor T5000 module that delivers up to 2070 TFLOPS of FP4 Sparse computing power for robotics and physical AI applications. The system includes a 14-core ARM Neoverse-V3AE CPU, a 2560-core Blackwell GPU with 96 Tensor Cores, 128 GB of LPDDR5X memory, a 1 TB industrial-grade M. 2 SSD, multiple 10GbE RJ45 ports, USB 3.2 ports, HDMI 2.1, and GMSL2 camera interfaces via FAKRA connectors. Running on NVIDIA JetPack 7.2 based on Ubuntu 24.04, it supports frameworks like NVIDIA Isaac, Hugging Face, PyTorch, and ROS2/1, and can serve as the core processor for humanoid robots or robotic arms. Seeed Studio offers the reComputer J6015 at $8,499, and also provides a lower-tier reComputer J6014 with a Jetson T4000 module for $5,999.",
+      "summary_zh": "矽递科技推出了reComputer J6015，这是一款紧凑型边缘AI盒子，搭载NVIDIA Jetson Thor T5000模块，可为机器人和实体AI应用提供高达2070 TFLOPS的计算能力。 该嵌入式系统配备14核ARM Neoverse-V3AE CPU、带96个张量核心的2560核Blackwell GPU、128 GB LPDDR5X内存、1 TB工业级M. 2 SSD、四个10GbE RJ45网口、USB 3.2接口、HDMI 2.1视频输出以及通过FAKRA连接器的GMSL2摄像头接口。 系统运行基于Ubuntu 24.04的NVIDIA JetPack 7.2，支持NVIDIA Isaac、Hugging Face、PyTorch和ROS2/1等框架，可用作人形机器人或机械臂的大脑。 矽递科技以$8,499的价格销售reComputer J6015，并在同页面提供搭载Jetson T4000模块的低配版本reComputer J6014，售价为$5,999。"
     },
     {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T08:36:06+09:00",
-      "headline": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
-      "source": "Robotics & Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
-      "language": "English",
-      "section": "美国 / United States",
-      "summary": "Xsens, a Dutch wearable motion capture technology developer, has launched an integration with Nvidia Isaac Capture to allow robotics developers to collect and use human movement data for training humanoid robots. The integration connects Xsens motion capture systems directly to Nvidia robot development software using the MCAP open-standard format, bypassing the need for custom interfaces and supporting both recorded demonstrations and low-latency streaming for real-time teleoperation. Xsens uses wearable inertial sensors that operate without fixed external cameras, enabling data collection in factories and warehouses. The technology is utilized by organizations including Ti5 Robotics, Kepler Robots, the Max Planck Institute, and the Italian Institute of Technology. Xsens notes that motion capture provides movement data but must be combined with simulation, learning algorithms, and physical testing to develop reliable autonomous behavior, and the native integration is available immediately.",
-      "summary_zh": "荷兰可穿戴动作捕捉技术开发商Xsens推出了与Nvidia Isaac Capture的集成，帮助机器人开发者收集并使用人类运动数据来训练人形机器人。 该集成使用机器人数据存储的开放标准格式MCAP，将Xsens的动捕系统直接连接至Nvidia的机器人开发软件，支持录制示范以及用于实时远程操作的低延迟流式传输。 Xsens采用无需固定外部摄像头的可穿戴惯性传感器，便于在工厂和仓库中收集数据，其技术已被Ti5 Robotics、Kepler Robots、马克斯·普朗克研究所和意大利理工学院等机构采用。 Xsens指出，动作捕捉提供运动训练数据，但仍需结合仿真、学习算法与物理测试来开发可靠的自主行为，该原生集成现已向开发者开放。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T23:07:00+09:00",
-      "headline": "中企开始外包，美国开始制造，专家 中国机器人或失去对美领先优势",
-      "source": "新浪网",
-      "url": "https://k.sina.com.cn/article_1888089111_7089f417001014r9c.html?from=tech&subch=otech",
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T08:34:00+09:00",
+      "headline": "“中国方案”为人形机器人发展打样",
+      "source": "ThePaper.cn",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34765818",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "A South China Morning Post report published on December 19 highlights concerns that China's leading position in global humanoid robot shipments faces long-term risks of being surpassed by the United States, as American firms advance in general-purpose AI and manufacturing strategies. The report notes that OpenAI's GPT-6.3 Astra scored 96 points in Artificial Analysis evaluations on December 11, outperforming earlier models in physical tasks without task-specific training, which raises industry anxiety that overseas general-purpose models could diminish domestic proprietary algorithm advantages. Additionally, U. S. companies like Figure AI and Tesla pursue fully vertically integrated models by designing core components, robots, and production lines in-house, whereas many leading Chinese firms outsource production to locations such as Vietnam, India, Mexico, and Thailand. Industry observers warn that outsourcing manufacturing during the hardware's rapid evolution stage could forfeit control over cost curves, production consistency, and iteration speed, despite China's current strengths in supply chain clustering, core component localization, and total shipment volume.",
-      "summary_zh": "12月19日南华早报报道称，中国在全球人形机器人出货量的领先优势面临被美国反超的长期风险，因美国在通用人工智能和制造策略上持续推进。 报道指出，OpenAI的GPT-6.3 Astra在12月11日的Artificial Analysis测评中获得96分，在无专项训练下展现出色的物理任务能力，引发国内行业对海外通用模型可能消解自研算法优势的焦虑。 此外，美国Figure AI和特斯拉采取全栈垂直整合路线，自研核心部件、整机及生产设备，而多数中国头部厂商选择将生产外包至越南、印度、墨西哥和泰国。 业内人士警告称，在硬件形态剧烈演化的阶段将制造外包，可能使企业失去对成本曲线、生产一致性和迭代速度的主导权，尽管中国目前在供应链集群、核心部件国产化率及出货量方面仍具优势。"
+      "summary": "China's nine departments recently released the National Humanoid Robot Industry Standard System Construction Guide (2026 Edition), aiming to build a standardized system and complete at least 100 key standard formulations by 2028. Experts interviewed noted this is the world's first industrial standard system guide for humanoid robots, positioning China as a pioneer. The guide covers six main areas: foundational commonality, brain-like and intelligent computing, limbs and components, complete machines and systems, applications, and safety ethics. Experts pointed out that while China leads in manufacturing scale and shipments, core technologies like general embodied AI models and long-term reliability still require breakthroughs, and the standards aim to provide秩序, safety baselines, and a global reference for the industry.",
+      "summary_zh": "中国九部门近日发布了《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年建成产业标准体系并完成至少100项关键标准制定。 受访专家表示，这是全球首份人形机器人产业标准体系建设指南，体现了中国的先行者地位。 该指南涵盖基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六大板块。 专家指出，中国在整机制造和出货规模上领先，但在通用具身智能模型和长时间可靠运行等核心技术上全球仍处于早期，该指南旨在为产业提供秩序、筑牢安全底线并为全球机器人产业发展提供参考。"
     },
     {
       "date": "2026.12.22",
-      "published_at": "2026-12-22T22:47:02+09:00",
+      "published_at": "2026-12-22T22:05:33+09:00",
       "headline": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技",
-      "source": "搜狐网",
-      "url": "https://m.sohu.com/a/1118414723_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753112.shtml",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "China has participated in the establishment of RoboColiseum, an online embodiment intelligence simulation evaluation platform serving as a global testing ground where artificial intelligence large models compete in controlling robots to perform tasks such as picking up scissors, opening doors with keys, and retrieving goods from conveyors. RoboColiseum was jointly launched in August by Chinese enterprise Megvii Technology, Tsinghua University, Stanford University, Nvidia, and the AI open-source community Hugging Face, alongside nearly 20 global institutions, universities, and research organizations, attracting over a hundred domestic and international teams to register for simulation testing. On December 22, it was announced that OpenAI selected the platform's second season as a benchmark for its latest model, GPT-Ada, which achieved 58.4 points and ranked first among five evaluated technical solutions according to results released by OpenAI on December 21.",
-      "summary_zh": "中国参与搭建了具身智能仿真评测平台RoboColiseum，这是一个供全球人工智能大模型比拼机器人操控本领的线上“考场”，涵盖拿起剪刀、用钥匙开门、从传送带取货等任务。 RoboColiseum由中国企业觅蜂科技、清华大学与美国斯坦福大学、英伟达、Hugging Face开源社区等全球近20家高校、企业和科研机构于8月联合发起，自内测以来已有逾百支海内外团队注册参与。 12月22日获悉，OpenAI已选用该平台第二赛季作为其最新模型GPT-Ada的评测基准之一，根据OpenAI于当地时间21日公布的结果，GPT-Ada以58.4分位列此次公布的5套技术方案之首。"
+      "summary": "在中国企业、高校及海外机构联合发起并运营的具身智能仿真评测平台RoboColiseum上，全球多款人工智能大模型同场竞技操控机器人。 美国人工智能企业OpenAI的最新模型GPT-Ada在第二赛季中以58.4分位列5套技术方案之首。 RoboColiseum通过物理仿真技术将现实环境搬入虚拟空间，第二赛季设置灵巧操作、全身协同、精细操作与本体迁移四大赛道共计50项任务。 评测结果显示，除GPT-Ada外，HexaShell以54.1分位居第二，谷歌的Gemini4 Neon、Anthropic的Claude Fable5.2和Claude Opus5.5分别取得24.4分、18.3分和11.8分。",
+      "summary_zh": "在中国企业、高校及海外机构联合发起并运营的具身智能仿真评测平台RoboColiseum上，全球多款人工智能大模型同场竞技操控机器人。 美国人工智能企业OpenAI的最新模型GPT-Ada在第二赛季中以58.4分位列5套技术方案之首。 RoboColiseum通过物理仿真技术将现实环境搬入虚拟空间，第二赛季设置灵巧操作、全身协同、精细操作与本体迁移四大赛道共计50项任务。 评测结果显示，除GPT-Ada外，HexaShell以54.1分位居第二，谷歌的Gemini4 Neon、Anthropic的Claude Fable5.2和Claude Opus5.5分别取得24.4分、18.3分和11.8分。"
     },
     {
       "date": "2026.12.22",
@@ -95,8 +101,8 @@
       "url": "https://chn.belta.by/economics/view/2028100-50476-2026/",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "China's Ministry of Industry and Information Technology and eight other national departments have issued a guideline to establish a national standards system for the humanoid robot industry, aiming to formulate at least 100 key standards and involve over 200 enterprises and institutions by 2028. The standardization framework will encompass six priority areas: foundational technologies, artificial intelligence systems, robot limbs and components, finished equipment, application fields, and safety and ethics, with particular emphasis on human-robot interaction, continuous contact, joint task execution, safety principles, and full lifecycle management. Authorities plan to establish coordination mechanisms to integrate resources from research institutions and enterprises, create testing sites, launch demonstration projects, and train experts to transition the industry from prototype development to standardized, large-scale, and cost-effective production, while tracking international standards and promoting mutual recognition mechanisms.",
-      "summary_zh": "中国工业和信息化部等九个国家部门发布了关于建立人形机器人行业国家标准体系的指南，计划到2028年制定至少100项关键标准并吸引200多家企业和机构参与实施。 标准化体系将覆盖基础技术、人工智能系统、机器人肢体和部件、成品设备、应用领域以及安全和伦理六个优先方向，重点关注人机互动、持续接触、共同执行任务、安全保障原则及全生命周期管理要求。 当局计划建立协调机制以整合科研教育机构和企业资源，创建试验场地、启动示范项目并开展专家培训，推动中国机器人产业从分散的技术突破向标准化、大规模和经济高效生产阶段过渡，同时跟踪国际标准并推动互认机制。"
+      "summary": "中国工业和信息化部等九个国家部门发布了建立人形机器人行业国家标准体系的指南，计划到2028年制定至少100项关键标准，并吸引200多家企业和机构参与实施。 标准化将覆盖基础技术、人工智能系统、机器人肢体和部件、成品设备、应用领域以及安全和伦理问题六个优先方向，重点关注机器人与人互动的要求、安全保障共同原则和全生命周期管理。 当局计划建立协调机制，整合科研教育机构和企业资源，创建试验场地并开展示范项目。 该文件旨在通过统一规则简化供应链、降低投资者风险并加快产品上市，同时跟踪国际标准和推动互认机制。",
+      "summary_zh": "中国工业和信息化部等九个国家部门发布了建立人形机器人行业国家标准体系的指南，计划到2028年制定至少100项关键标准，并吸引200多家企业和机构参与实施。 标准化将覆盖基础技术、人工智能系统、机器人肢体和部件、成品设备、应用领域以及安全和伦理问题六个优先方向，重点关注机器人与人互动的要求、安全保障共同原则和全生命周期管理。 当局计划建立协调机制，整合科研教育机构和企业资源，创建试验场地并开展示范项目。 该文件旨在通过统一规则简化供应链、降低投资者风险并加快产品上市，同时跟踪国际标准和推动互认机制。"
     },
     {
       "date": "2026.12.22",
@@ -106,19 +112,52 @@
       "url": "https://www.cls.cn/detail/2527275",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "中国石油集团昆仑制造有限公司及其一致行动人昆仑资本拟与宇树科技、泛界智能签署协议新设合营企业，主攻工业具身智能机器人解决方案业务。 交易完成后昆仑制造及一致行动人将持股60%，宇树科技与泛界智能各持股20%。 昆仑制造提供场景与资本，宇树科技提供硬件，泛界智能提供模型。 此前昆仑资本已参与宇树科技科创板IPO战略配售并持股2.23%。 合营企业将面向油气、炼化与储运场景巡检及抢险应急、加油站与充换电综合能源站应用、海外市场协同发展等领域。 目前相关经营者集中简易案件已进入公示期，公示期为2026年11月4日至11月13日。",
-      "summary_zh": "中国石油集团昆仑制造有限公司及其一致行动人昆仑资本拟与宇树科技、泛界智能签署协议新设合营企业，主攻工业具身智能机器人解决方案业务。 交易完成后昆仑制造及一致行动人将持股60%，宇树科技与泛界智能各持股20%。 昆仑制造提供场景与资本，宇树科技提供硬件，泛界智能提供模型。 此前昆仑资本已参与宇树科技科创板IPO战略配售并持股2.23%。 合营企业将面向油气、炼化与储运场景巡检及抢险应急、加油站与充换电综合能源站应用、海外市场协同发展等领域。 目前相关经营者集中简易案件已进入公示期，公示期为2026年11月4日至11月13日。"
+      "summary": "中国石油集团昆仑制造有限公司及其一致行动人昆仑资本拟与宇树科技、泛界智能签署协议，共同新设一家主攻工业具身智能机器人解决方案业务的合营企业。 交易完成后，昆仑制造及其一致行动人将合计持有合营企业60%的股份，宇树科技与泛界智能则各持有20%股份。 此前，昆仑资本已作为战略投资方参与宇树科技科创板IPO战略配售。 该合营企业将面向油气、炼化与储运场景巡检及抢险应急、加油站与充换电综合能源站应用、海外市场协同发展等领域打造解决方案，宇树科技的防爆四足机器人等产品将获得能源化工领域的落地入口。",
+      "summary_zh": "中国石油集团昆仑制造有限公司及其一致行动人昆仑资本拟与宇树科技、泛界智能签署协议，共同新设一家主攻工业具身智能机器人解决方案业务的合营企业。 交易完成后，昆仑制造及其一致行动人将合计持有合营企业60%的股份，宇树科技与泛界智能则各持有20%股份。 此前，昆仑资本已作为战略投资方参与宇树科技科创板IPO战略配售。 该合营企业将面向油气、炼化与储运场景巡检及抢险应急、加油站与充换电综合能源站应用、海外市场协同发展等领域打造解决方案，宇树科技的防爆四足机器人等产品将获得能源化工领域的落地入口。"
     },
     {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T18:28:33+09:00",
-      "headline": "中国信通院韩镝：具身智能将于2029年前后规模进产线",
-      "source": "通信世界网",
-      "url": "https://www.cww.net.cn/article?id=619727",
+      "date": "2026.12.21",
+      "published_at": "2026-12-21T17:12:00+09:00",
+      "headline": "甘肃建筑职业技术学院宇树具身智能产业学院正式揭牌成立",
+      "source": "每日甘肃网",
+      "url": "https://gansu.gansudaily.com.cn/system/2026/12/21/031476527.shtml",
       "language": "Chinese",
       "section": "中国 / China",
-      "summary": "12月22日，在2027中国信通院深度观察报告会上，中国信息通信研究院泰尔系统实验室副主任韩镝指出，具身智能规模进入产线要到2029年前后。 这一判断基于三个依据：一是单点工序已有稳定样本，如Figure AI物流分拣连续作业200小时处理包裹24.96万件、安努智能上下料工位单步成功率99.9%、Sharpa无人餐厅用55步完成一杯单步成功率98%；二是规模复制受可靠性和数据双重制约，几百步连起来的任务一次做成比例最高只有24.4%，现有真机数据约10万小时距离千万小时级泛化门槛差距较大；三是产线准入已有明确标尺，节拍稳定、连续运行八小时、倒双班、单件成本低于人工四条标准目前尚无企业同时达标。",
-      "summary_zh": "12月22日，在2027中国信通院深度观察报告会上，中国信息通信研究院泰尔系统实验室副主任韩镝指出，具身智能规模进入产线要到2029年前后。 这一判断基于三个依据：一是单点工序已有稳定样本，如Figure AI物流分拣连续作业200小时处理包裹24.96万件、安努智能上下料工位单步成功率99.9%、Sharpa无人餐厅用55步完成一杯单步成功率98%；二是规模复制受可靠性和数据双重制约，几百步连起来的任务一次做成比例最高只有24.4%，现有真机数据约10万小时距离千万小时级泛化门槛差距较大；三是产线准入已有明确标尺，节拍稳定、连续运行八小时、倒双班、单件成本低于人工四条标准目前尚无企业同时达标。"
+      "summary": "甘肃建筑职业技术学院宇树具身智能产业学院于12月20日在兰州举行成立暨四方共建签约揭牌仪式。 甘肃建筑职业技术学院党委书记赵彦军等校方代表，以及来自宇树科技、兰石爱特互联科技、兰州兰石雅生活智慧服务、汇泽智诺等企业嘉宾出席。 仪式前，与会嘉宾考察了筹备情况并为西北具身智能创新中心揭牌。 随后，甘肃建筑职业技术学院与宇树科技、兰石雅生活、汇泽智诺共同签署四方共建战略合作协议，并在人才培养、实训基地建设、师资队伍建设、技术服务和科普研学等方面展开合作，仪式上还颁发了第一届理事会成员、管理团队及兼职教师代表聘书。",
+      "summary_zh": "甘肃建筑职业技术学院宇树具身智能产业学院于12月20日在兰州举行成立暨四方共建签约揭牌仪式。 甘肃建筑职业技术学院党委书记赵彦军等校方代表，以及来自宇树科技、兰石爱特互联科技、兰州兰石雅生活智慧服务、汇泽智诺等企业嘉宾出席。 仪式前，与会嘉宾考察了筹备情况并为西北具身智能创新中心揭牌。 随后，甘肃建筑职业技术学院与宇树科技、兰石雅生活、汇泽智诺共同签署四方共建战略合作协议，并在人才培养、实训基地建设、师资队伍建设、技术服务和科普研学等方面展开合作，仪式上还颁发了第一届理事会成员、管理团队及兼职教师代表聘书。"
+    },
+    {
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T11:09:38+09:00",
+      "headline": "ＡＩを活用した「造船ロボット」開発、川崎重工業が実証実験へ…四足歩行で溶接や塗装 （読売新聞オンライン）",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/5a87c6beccbeeff0ea5cc6106368a715731c3a2d",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "川崎重工業はＡＩを活用した造船ロボットを開発した。 船の壁面を移動し溶接や塗装、塗装後の検査などを行い、２０２７年から坂出工場で実証実験を始め２８年度以降の他社販売を目指す。 これにより造船業界の人手不足の緩和を図る。 このロボットは四足歩行型で足先に磁石を内蔵し鋼板に吸着しセンサーやカメラで状況を把握する。 川重の荻野剛正執行役員は、ロボットは２４時間稼働し自在に動けＡＩによるリアルタイムな状況判断で人に置き換わることが可能であると期待を示す。 国土交通省によると２６年４月１日現在の造船業の就労者は約６万５０００人で１０年前と比べ２割以上減少している。 また、ジャパンマリンユナイテッドもぎょう鉄に対応したＡＩロボットの実用化を進めている。 さらに川崎重工業は２２日、台湾の鴻海精密工業傘下の広宇科技と台湾にＡＩロボットを取り扱う合弁会社を設立することで合意したと発表した。",
+      "summary_zh": "川崎重工业开发了利用AI的造船机器人。 该机器人可在船体壁面上移动并进行焊接、涂装及涂装后检查等工序，计划于2027年在坂出工厂开始实操验证，并力争在2028年度以后向其他公司销售，以此缓解造船行业严重的人手短缺问题。 该机器人为四足步行型，足尖内置磁铁可吸附在钢板上，通过传感器和摄像头掌握现场状况。 川重执行役员荻野刚正表示，机器人可24小时运转且行动自如，若能通过AI实现实时状况判断，则有可能取代人工。 据国土交通省统计，截至26年4月1日，造船业从业人员约为6万5000人，与10年前相比减少2成以上。 此外，日本海洋联合公司也在推进对应“弯板加工”的AI机器人实用化。 川崎重工业还在22日宣布，已与台湾鸿海精密工业旗下的广宇科技达成协议，将在台湾设立经营AI机器人的合资公司。"
+    },
+    {
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T11:00:02+09:00",
+      "headline": "川崎重工、ミスミ、ｕｇｏのロボットソフト流通基盤がNEDO採択",
+      "source": "Dellows News",
+      "url": "https://news.dellows.jp/1811529/",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "川崎重工業株式会社、株式会社ミスミグループ本社、ｕｇｏ株式会社が提案したロボットソフトウェア流通基盤の開発事業がNEDOの公募事業に採択された。 研究開発期間は２０２６～２０２７年度を予定し、２０２７年９月から実際のソフトウェアベンダーやSIerなどによる実証を始め、２０２８年３月の一般公開を目指す。 本事業はNEDOが公募した「ポスト5G情報通信システム基盤強化研究開発事業／ロボティクス分野におけるソフトウェア開発基盤構築」における共創開発基盤と連携したロボットソフトウェア流通基盤技術の開発である。 ソフトウェアの登録・検索・選択・購入・ライセンス管理などの機能を構築し、ロボットソフトウェアの選定から導入、運用までを一気通貫で支援する流通基盤を目指す。 川崎重工業はロボット事業等の知見やネットワークを活用し、ミスミグループ本社は製造業向けECサイト等の知見を活用し、ｕｇｏはサービスロボットやAIロボットに関する知見を生かす。 ３社は特定のメーカーや用途に閉じないオープンな基盤を目指し、エコシステムの形成やロボットソフトウェアの開発・導入の効率化、国際競争力強化に貢献するとしている。",
+      "summary_zh": "川崎重工业株式会社、株式会社米思米集团总部以及ugo株式会社联合提案的机器人软件流通基盘开发项目已被NEDO公募项目采纳。 研究开发期预定为2026至2027年度，计划于2027年9月起由实际的软件供应商及SIer等开展验证，并力争在2028年3月向公众开放。 该项目是NEDO公募的“后5G信息通信系统基盘强化研究开发事业／机器人领域的软件开发基盘构建”中与共创开发基盘相联结的机器人软件流通基盘技术开发。 项目将构建软件的注册、检索、选择、购买、许可证管理等功能，打造从机器人软件选型到导入、运营提供一贯支持的流通基盘。 川崎重工业将利用其在机器人业务等方面的经验与网络，米思米集团总部将运用面向制造业的EC网站等经验，ugo则发挥其在服务机器人及AI机器人方面的经验。 三家公司旨在建立不局限于特定制造商或用途的开放基盘，促进生态系统的形成，提高机器人软件开发和导入的效率，并为增强国际竞争力作贡献。"
+    },
+    {
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T10:10:01+09:00",
+      "headline": "戦略17分野『AI・ロボティクス先端医療』関連企業データベースを正式提供開始 医療AIの開発や手術支援ロボットの製造・保守を担う国内企業を工程別に整理 - 株式会社Lister",
+      "source": "PR TIMES",
+      "url": "https://prtimes.com/main/html/rd/p/000000088.000085091.html",
+      "language": "Japanese",
+      "section": "日本 / Japan",
+      "summary": "株式会社Listerは、日本政府の戦略17分野を対象とする企業データベースシリーズの一環として、戦略17分野『AI・ロボティクス先端医療』関連企業データベースの正式提供を開始した。 医療機器の開発元や国内販売会社をはじめ、医療画像の整備や精密加工を受託する企業を製品・サービス別に調査できるデータベースであり、Excel形式で整理されている。 開発の背景として、手術支援ロボットには駆動部や鉗子などが使われ導入後も研修や点検が必要であるものの完成品のメーカー名だけでは部品加工や導入後支援の担い手が分かりにくい点があり、特設サイトで需要波及マップを紹介した上で今回のデータベース提供に至った。 特長として、画像診断AIの開発においてCTやMRI画像の収集・匿名化を行う企業や医療用アノテーションを受託する企業を用途別に探せること、手術支援ロボットの鉗子先端や精密駆動・伝達ユニットの精密加工、操作教育、保守・校正などの工程ごとに企業を調べられることが挙げられる。 想定する活用シーンには、部品メーカーの営業企画、医療AIの研究開発、医療機器の導入・運用が含まれており、特設サイトのフォームからサンプルを申し込むことができる。",
+      "summary_zh": "株式会社Lister作为面向日本政府“战略17分野”的企业数据库系列的一部分，正式开始提供战略17分野《AI·机器人尖端医疗》相关企业数据库。 该数据库按产品和服务分类整理了医疗设备开发商、国内销售公司以及受托进行医疗图像处理和精密加工的企业，并以Excel格式呈现。 其开发背景在于，手术支援机器人使用驱动部和钳子等部件且购后需要培训和点检，但仅凭成品制造商名称很难厘清零部件加工和购后支持的承担者，该公司在特设网站介绍需求波及地图后推出了此数据库。 其特点包括：在图像诊断AI开发中，可按用途查找收集及匿名化CT或MRI图像的企业以及受托进行医疗标注的企业；可按手术支援机器人钳子前端或精密驱动、传动单元的精密加工、操作教育、维护与校准等工序查找企业。 预计的利用场景包括零部件制造商的销售策划、医疗AI的研发、医疗设备的引进与运营，可通过特设网站的表单申请样本。"
     },
     {
       "date": "2026.12.22",
@@ -128,8 +167,8 @@
       "url": "https://t.co/t18jWz9JAp",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "2026年12月10日，日本经济新聞报道称总务省正着手重新评估ローカル5G相关监管规定，拟将基地局移设时的部分事前许可改为不需要，以支持面向工厂机器人和无人重机的フィジカルAI通信环境建设。 总务省的有识者作业班已在12月1日的第27回会议上讨论了论点整理案，并将根据2026年度内汇总的报告书研究修改省令及指南。 根据总务省相关报告书，截至2026年1月末的许可证持有者仅为Sub6带150者、ミリ波带13者。 经济产业省的AIロボティクス戦略及市场资料显示，日本在产业用机器人领域约占7%份额，而在服务机器人领域仅占约12%。 目前的具体条件和施行日尚未确定。",
-      "summary_zh": "2026年12月10日，日本经济新聞报道称总务省正着手重新评估ローカル5G相关监管规定，拟将基地局移设时的部分事前许可改为不需要，以支持面向工厂机器人和无人重机的フィジカルAI通信环境建设。 总务省的有识者作业班已在12月1日的第27回会议上讨论了论点整理案，并将根据2026年度内汇总的报告书研究修改省令及指南。 根据总务省相关报告书，截至2026年1月末的许可证持有者仅为Sub6带150者、ミリ波带13者。 经济产业省的AIロボティクス戦略及市场资料显示，日本在产业用机器人领域约占7%份额，而在服务机器人领域仅占约12%。 目前的具体条件和施行日尚未确定。"
+      "summary": "2026年12月10日の日本経済新聞報道によると、総務省は企業や自治体の敷地内へ構築するローカル5Gの規制見直しを検討し、基地局移設時の事前許可の一部不要化などを柱にフィジカルAIの通信環境整備を後押しする方針である。 総務省の有識者作業班でも12月1日の第27回会合で論点整理案が議題となっており、2026年度内にもまとまると報じられた報告書を踏まえ、省令改正やガイドライン見直しを検討する。 総務省関連報告書によると2026年1月末の免許取得者はSub6帯150者・ミリ波帯13者にとどまっており、手続き負担の軽減と導入コスト・運用体制の改善が普及拡大の鍵となっている。",
+      "summary_zh": "根据2026年12月10日《日本经济新闻》的报道，总务省正在考虑对企业和地方政府在场内构建的本地5G规制进行重新评估，以基地局搬迁时的事前许可部分免除等为核心，推动物理AI的通信环境建设。 总务省的专家工作组也在12月1日召开的第27次会议上将论点整理案作为议题进行讨论，并拟根据预计在2026年度内汇总的报告书，探讨修改省令及指南。 根据总务省相关报告书，截至2026年1月末，执照获得者仅停留在Sub6频段150者、毫米波频段13者，减轻手续负担以及改善导入成本和运营体制是普及扩大的关键。"
     },
     {
       "date": "2026.12.22",
@@ -139,74 +178,52 @@
       "url": "https://startuplog.com/n/n543f4511f94c",
       "language": "Japanese",
       "section": "日本 / Japan",
-      "summary": "株式会社Mujinは、2026年12月にシリーズDエクステンションラウンドにおいて、第三者割当増資およびデットファイナンスにより総額268億円の資金調達を実施した。 引受先には株式会社デンソー、ヒューリック株式会社、みずほキャピタル株式会社、株式会社アルテミスベンチャーズ、TGC Square Pte. Ltd. 、東京センチュリー株式会社、三井住友信託銀行株式会社、株式会社あおぞら銀行、株式会社商工組合中央金庫、株式会社みずほ銀行、株式会社横浜銀行、株式会社千葉興業銀行、株式会社京都銀行、株式会社広島銀行、株式会社三十三銀行、株式会社常陽銀行、株式会社京葉銀行が参加した。 2011年7月に設立された同社は、東京都江東区に拠点を置き、独自のフィジカルAIを搭載した「MujinOS」を中核として産業用ロボットの知能化や工場・倉庫全体の自動化ソリューションを展開している。",
-      "summary_zh": "株式会社Mujin在2026年12月通过C轮延伸轮融资（Series D Extension Round）通过第三方定向增资和债务融资实施了总额268亿日元的资金筹措。 出资方包括株式会社电ソー、Hulic株式会社、瑞穗资本株式会社、株式会社Artemis Ventures、TGC Square Pte. Ltd. 、东京世纪株式会社、三井住友信托银行株式会社、株式会社青空银行、株式会社商工组合中央金库、株式会社瑞穗银行、株式会社横滨银行、株式会社千叶兴业银行、株式会社京都银行、株式会社广岛银行、株式会社三十三银行、株式会社常阳银行以及株式会社京叶银行。 该公司成立于2011年7月，总部位于东京都江东区，以搭载独家物理AI的“MujinOS”为核心，开展产业用机器人智能化以及工厂与仓库整体的自动化解决方案业务。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T09:30:00+09:00",
-      "headline": "日本の製造業向けフィジカルAI市場が本格化へ ― 自律型ロボットとAI基盤の融合がスマートファクトリーの次世代化を促進",
-      "source": "ドリームニュース",
-      "url": "https://www.dreamnews.jp/press/0000372670",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "日本の製造業では人手不足や熟練技術者の高齢化、多品種少量生産への対応が経営課題となっており、周囲の環境を認識して自ら判断する「フィジカルAI」が次世代の製造技術として注目されている。 経済産業省と新エネルギー・産業技術総合開発機構（NEDO）は2026年6月に国内のマルチモーダル基盤モデル開発事業を開始し、期間は2026年度から2030年度までとして製造現場のデータや技術を活用したAI開発基盤の構築を目指している。 また、日立製作所とファナックが2026年9月にフィジカルAIの共同事業化に向けた戦略的パートナーシップを発表し、富士通が2026年12月に「Fujitsu Kozuchi Physical OS V1.0」を発表するなど、AIと産業用ロボットの融合やスマートファクトリー化に向けた取り組みが進められている。",
-      "summary_zh": "日本制造业面临着人手不足、熟练技术人员老龄化以及应对多品种少量生产等经营课题，能够识别周围环境并自主判断的“物理AI”作为下一代制造技术正受到关注。 经济产业省与新能源产业技术综合开发机构（NEDO）于2026年6月启动了国内的多 multimodal 基础模型开发业务，项目周期为2026年度至2030年度，旨在利用制造现场的数据与技术构建AI开发基础。 此外，日立制作所与发那科于2026年9月公布了面向物理AI共同开展业务的战略合作伙伴关系，富士通于2026年12月发布了“Fujitsu Kozuchi Physical OS V1.0”，各项旨在实现AI与产业用机器人融合及智能工厂化的举措正在推进中。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T09:15:03+09:00",
-      "headline": "【AXIES2026】AI人材育成からフィジカルAI研究まで…東京大学×AIロボット協会×Wasabi",
-      "source": "リセマム",
-      "url": "https://reseed.resemom.jp/article/2026/12/22/14846.html",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "AXIES2026年度年次大会の企画セッションにおいて、東京大学松尾・岩澤研究室、AIロボット協会、Wasabi Technologies Japanの担当者が生成AI利活用や大学ICT基盤について講演を行った。 東京大学の増田英晃氏は、小学生から社会人まで幅広い層を対象とした人材育成の取組みと、AWSやGoogle Cloudなどのパブリッククラウドを組み合わせて構築した生成AIによる学習支援システム「Quri」を紹介した。 AIロボット協会の野海芳博氏は、フィジカルAIの研究開発に必要なデータ基盤の整備に関して、ロボットデータ収集における課題とWasabiを活用したデータレイクハウスの構築による改善策を述べた。 Wasabi Technologies Japanの中村大介氏は、保存容量と利用期間に応じた料金体系や、データダウンロード・APIアクセス費用が発生しない同社のクラウドストレージがAI研究でのデータ保存・共有を支える仕組みについて説明した。",
-      "summary_zh": "在AXIES2026年度年会策划会议上，东京大学松尾·岩泽研究室、AI机器人协会以及Wasabi Technologies Japan的相关负责人就生成式AI的利用及大学ICT基础设施进行了演讲。 东京大学的增田英晃介绍了面向从小学生到社会人等广泛群体的人才培养举措，以及结合AWS和Google Cloud等公有云构建的生成式AI学习支援系统“Quri”。 AI机器人协会的野海芳博针对物理AI研究开发所需的数据基础设施整备，阐述了机器人数据收集过程中的课题以及利用Wasabi构建数据湖屋（Data Lakehouse）的改善对策。 Wasabi Technologies Japan的中村大介说明了根据存储容量和使用期限收费、且不产生数据下载及API访问费用的该公司云存储如何支撑AI研究中的数据存储与共享机制。"
-    },
-    {
-      "date": "2026.12.21",
-      "published_at": "2026-12-21T09:00:00+09:00",
-      "headline": "日本のAIロボットによる人手不足解消市場が拡大へ ― フィジカルAIの実用化が製造・物流・小売・建設現場の省人化を加速",
-      "source": "ZDNET Japan",
-      "url": "https://japan.zdnet.com/release/31234513/",
-      "language": "Japanese",
-      "section": "日本 / Japan",
-      "summary": "SurveyReports. jpの調査分析によると、労働人口の減少やフィジカルAIの進化を背景に、製造、物流、小売、建設、介護などの産業でAIロボットによる人手不足解消市場が拡大している。 政府はフィジカルAIを成長戦略の17の戦略分野の一つに位置付け、2040年までに約1,000万台のAIロボット導入と20兆円規模の市場形成を目指す目標を掲げている。 2026年9月には日立製作所とファナックがフィジカルAIの実装と共同商用化に向けた戦略的提携を発表し、初期用途として部品のピッキングや段取り替えを対象に技術検証を進めている。 また、KDDIがローソンの店舗運営データを活用する小売・物流向けロボティクス基盤モデルの研究開発プロジェクトがNEDOのGENIACに採択されたと2026年9月に発表するなど、各分野で実用化に向けた動きが進んでいる。",
-      "summary_zh": "根据SurveyReports. jp的调查分析，在劳动力人口减少和物理AI进化的背景下，制造业、物流业、零售业、建筑业以及护理等产业中，利用AI机器人解决人手不足问题的市场正在扩大。 政府将物理AI定位为增长战略的17个战略领域之一，并提出了力争在2040年之前导入约1000万台AI机器人并形成20万亿日元规模市场的目标。 2026年9月，日立制作所与发那科公布了面向物理AI落地与共同商业化的战略提携，以零部件拣选和换模作为初期用途推进技术验证。 此外，KDDI于2026年9月宣布其利用罗森店铺运营数据的面向零售与物流的机器人基础模型研发项目已被NEDO的GENIAC采纳，各领域正推进迈向实用化的举措。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T13:42:32+09:00",
-      "headline": "大和ハウス工業とソフトバンク、国産ヒューマノイドで床の支柱設置を検証",
-      "source": "Infoseek",
-      "url": "https://news.infoseek.co.jp/article/zaikei_883703/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "ソフトバンクと大和ハウス工業は、建設向けフィジカルAIの実用化に向けた協業を始めた。 国産の人型ロボットを使い、床パネルを支える支柱への接着剤の塗布と設置の自動化を検証する。 （画像: ソフトバンクの発表資料より） ソフトバンクと大和ハウス工業は22日、建設業向けのフィジカルAIの実用化に向けた協業を始めたと発表した。 第一段階として、倉庫や事務所などの内装工事を想定し、床パネルを支える支柱への接着剤の塗布と支柱の設置を対象に、仮想空間と実作業を想定した試験環境で自動化を共同検証する。 検証には国産のヒューマノイド（人型）ロボットを使う。 建設現場の3Dデータなどを基に仮想空間に作業環境とロボットを再現し、あらかじめ設定したルールに沿って動かしてデータを集める。 試験環境ではロボットを遠隔操作して動作データを収集する。 両方のデータを使ってAIモデルを開発し、試験環境でロボットに作業をさせて成功率などを評価する。",
-      "summary_zh": ""
+      "summary": "フィジカルAIと知能ロボットによる産業自動化を推進する株式会社Mujinは、2026年12月にシリーズDエクステンションラウンドにおいて、第三者割当増資およびデットファイナンスにより総額268億円の資金調達を実施した。 調達先には株式会社デンソー、ヒューリック株式会社、みずほキャピタル株式会社をはじめとする複数の企業や金融機関が参加している。 株式会社Mujinは2011年7月に設立された東京都江東区の企業で、資本金は1億円である。 独自のフィジカルAIを搭載した「MujinOS」を中核に、産業用ロボットの知能化や工場・倉庫全体の自動化ソリューションを展開している。",
+      "summary_zh": "推进物理AI与智能机器人产业自动化的株式会社Mujin于2026年12月在D轮延伸融资中，通过第三方定向增发和债务融资实施了总额268亿日元的资金筹集。 出资方包括株式会社电索、休利克株式会社、瑞穗资本株式会社等多家企业及金融机构。 株式会社Mujin是成立于2011年7月、位于东京都江东区的企业，资本金为1亿元。 该公司以搭载独自物理AI的“MujinOS”为核心，开展产业用机器人的智能化以及工厂、仓库整体的自动化解决方案业务。"
     },
     {
       "date": "2026.12.23",
-      "published_at": "2026-12-23T02:43:34+09:00",
-      "headline": "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets",
-      "source": "AOL.com",
-      "url": "https://www.aol.com/articles/1-under-radar-humanoid-robot-174334000.html",
+      "published_at": "2026-12-23T11:00:00+09:00",
+      "headline": "指先にはAI、関節にはGaN TIが描くヒューマノイドの技術戦略：日本市場の展望も聞く（1/3 ページ）",
+      "source": "EE Times Japan",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news059.html",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "Quick Read - Agility Robotics (AGLT) surged 57% in three sessions to $16, topping every analyst price target despite revenue of just $403,370 over the past year. - GXO Logistics will add Digit at two more U. S. sites, while AGCO signed a commercial agreement for its Kansas plant. - The more than $300 million in Digit 5 orders stay conditional on milestones, and they cannot convert before 2027 customer access.",
-      "summary_zh": ""
+      "summary": "In the development of humanoids, Texas Instruments (TI) highlights that handling numerous motors, ensuring battery-powered efficiency and miniaturization, and managing real-time functional safety present unique technical challenges compared to traditional industrial robots. To address these challenges, TI focuses on edge AI by integrating its proprietary TinyEngine NPU into microcontrollers, enabling low-latency and low-power AI inference at the robot's extremities for tasks such as touch discrimination and anomaly detection in motors and joints.",
+      "summary_zh": "在人形机器人开发中，德州仪器（TI）指出，与传统产业机器人相比，处理大量电机、确保电池供电下的效率与小型化，以及实现实时功能安全带来了独特的Технический（技术）挑战。 为了应对这些挑战，TI专注于边缘AI，在其微控制器中集成专有的TinyEngine NPU，使机器人在末端执行器处能够以低延迟和低功耗执行AI推理，用于触觉辨别和电机与关节的异常检测等任务。"
     },
     {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T23:25:27+09:00",
-      "headline": "Elon Musk claims Tesla Optimus will replace human surgeons",
-      "source": "UkrMedia News",
-      "url": "https://ukrmedia.news/en/science-tech/elon-musk-tesla-optimus-replace-surgeons-factcheck/",
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T11:44:43+09:00",
+      "headline": "JS Link Secures 10 Billion Won Humanoid Robot Magnet Deal in North America",
+      "source": "Businesskorea",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284500",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "An excerpt from a conversation with Elon Musk has gone viral on social media once again, in which he urged students not to waste time training to become surgeons. According to the entrepreneur’s projection, Tesla Optimus humanoid robots will be capable of performing operations more precisely than any human in just three years. However, this remark was actually made in early 2026, and the market still lacks a single fully autonomous surgical robot with US regulatory approval.",
-      "summary_zh": ""
+      "summary": "South Korean rare earth permanent magnet specialist JS Link announced on Dec. 23 that it signed a supply agreement worth approximately 10 billion won (approximately $7.48 million) with an undisclosed North American customer. Under the 25-ton contract running through the end of 2027, JS Link will supply Grade 45SH sintered neodymium-iron-boron (NdFeB) permanent magnets for humanoid robot motors and actuators. The company diversifies raw materials through a partnership with Australia's Lynas and an integrated domestic production facility to build a non-Chinese supply chain, while also raising 10 billion won via a third-party allotment of new shares to CEO Park Jin-su.",
+      "summary_zh": "韩国稀土永磁材料专业企业JS Link于12月23日宣布，已与一名未透露身份的北美客户签署了一项价值约10 billion won（约合$7.48 million）的供应协议。 根据持续至2027年底的25吨合同，JS Link将为人形机器人电机和执行器供应45SH级烧结钕铁硼（NdFeB）永磁体。 该公司通过与澳大利亚Lynas的合作以及国内一体化生产设施多样化原材料来源，以构建非中国供应链，同时通过向首席执行官Park Jin-su定向增发新股筹集10 billion won。"
+    },
+    {
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T11:26:00+09:00",
+      "headline": "Figure AI Unveils 'The Loop,' a Training Facility Where 400 Robots Learn From Each Other Every 5 Minutes",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/3058320f-eece-4bff-87b0-b2a203d75562",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "U. S. humanoid robot developer Figure AI unveiled \"The Loop\" on Dec. 22, a research facility deploying 400 \"Figure 03\" humanoid robots simultaneously to conduct large-scale reinforcement learning. In the facility, robots repeatedly sort and load dishes in simulated kitchens to address the challenge of acquiring robot training data. Every five minutes, all 400 robots transmit collected success and failure data to a central system to fine-tune AI models, which are then wirelessly distributed back to the entire fleet. Founder and CEO Brett Adcock noted that this process captures the equivalent of over 33 hours and 20 minutes of single-robot data at once.",
+      "summary_zh": "美国人形机器人开发商Figure AI于12月22日推出了“The Loop”，这是一个同时部署400个“Figure 03”人形机器人的研究设施，用于开展大规模强化学习。 在该设施中，机器人在模拟厨房中重复分类和装载盘子，以解决获取机器人训练数据的挑战。 每隔五分钟，所有400个机器人都会将收集到的成功与失败数据传输到中央系统以微调AI模型，然后无线分发回整个机器人集群。 创始人兼首席执行官Brett Adcock指出，这一过程一次性捕获了相当于单个机器人33小时20分钟的数据量。"
+    },
+    {
+      "date": "2026.12.23",
+      "published_at": "2026-12-23T06:50:20+09:00",
+      "headline": "Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet",
+      "language": "English",
+      "section": "Humanoid Robotics",
+      "summary": "Figure AI launched \"The Loop,\" a warehouse reinforcement learning training center housing 400 bipedal \"Figure 03\" humanoid robots standing 5 feet 8 inches tall and weighing 44 lbs, focused on learning how to manage and load dishwashers. According to Corey Lynch, Director of Helix, and CEO Brett Adcock, every five minutes the 400 robots upload their experiences of successes and failures to a central location, allowing engineers to apply updates that are instantly fed back to the entire swarm via wireless updates. This setup aims to accelerate the creation of general-purpose home robots by leveraging recursive learning at scale.",
+      "summary_zh": "Figure AI推出了“The Loop”仓库强化学习训练中心，容纳了400个身高5英尺8英寸、重44磅的双足“Figure 03”人形机器人，专注于学习如何管理和装载洗碗机。 根据Helix总监Corey Lynch和首席执行官Brett Adcock的说法，每隔五分钟，这400个机器人就会将它们的成功与失败经验上传到中心位置，使工程师能够应用更新并通过无线更新瞬间反馈给整个机器人集群。 该设置旨在通过大规模利用递归学习来加速通用家庭机器人的开发。"
     },
     {
       "date": "2026.12.21",
@@ -216,19 +233,8 @@
       "url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
       "language": "English",
       "section": "Humanoid Robotics",
-      "summary": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control UBTECH introduced Thinker-RSI, a self-improving framework for humanoid robots that uses world-model prediction and multimodal memory. Walker C1 pick-and-place success rose from 6% to 44%. UBTECH has introduced Thinker-RSI, a framework that brings recursive self-improvement (RSI) to whole-body control of humanoid robots, according to a UBTECH article republished by QbitAI on December 20.",
-      "summary_zh": ""
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T23:00:00+09:00",
-      "headline": "Humanoid robot hand: products and guidelines to grasp the challenges and seize the solutions that hold onto the future",
-      "source": "STMicroelectronics",
-      "url": "https://blog.st.com/humanoid-robot-hand/",
-      "language": "English",
-      "section": "Humanoid Robotics",
-      "summary": "What would it take to create a humanoid robot hand that humans would actually envy? For all the innovations that are driving physical AI, creating fingers as dexterous and a palm as sensitive and precise as those of humans remains an unsolved challenge, and it’s not for lack of trying. It’s actually one of the very few parts of a humanoid robot that still strives to achieve dexterity equal to that of its human counterpart.",
-      "summary_zh": ""
+      "summary": "UBTECH introduced Thinker-RSI, a self-improving framework for whole-body control of humanoid robots that uses world-model prediction and multimodal memory. The framework consists of the S2 agent layer, S1 skill layer, and S0 controller layer, utilizing self-improvement loops like Harness RSI and Policy RSI. Using UBTECH's Thinker-WM world model, the agent predicts future frames to evaluate actions. According to UBTECH, combining a VLA model with Thinker-WM and agent scheduling raised Walker C1 pick-and-place success from 6% to 44%, and the technical report was posted on arXiv on December 11.",
+      "summary_zh": "优必选推出了Thinker-RSI，这是一个用于人形机器人全身控制的自改进框架，利用了世界模型预测和多模态记忆。 该框架由S2智能体层、S1技能层和S0控制器层组成，利用了Harness RSI和Policy RSI等自改进循环。 通过使用优必选的Thinker-WM世界模型，智能体预测未来帧以评估动作。 优必选表示，将VLA模型与Thinker-WM和智能体调度相结合，使Walker C1的抓取放置成功率从6%提升至44%，相关技术报告于12月11日发布在arXiv上。"
     }
   ]
 }
