@@ -1,5 +1,12 @@
 [
   {
+    "id": "20261224_1206",
+    "date": "2026.12.24",
+    "time": "12:06 JST",
+    "file": "Dexterous_Hand_News_20261224.html",
+    "count": 8
+  },
+  {
     "id": "20261223_1214",
     "date": "2026.12.23",
     "time": "12:14 JST",
@@ -620,13 +627,6 @@
     "date": "2026.09.20",
     "time": "09:55 JST",
     "file": "Dexterous_Hand_News_20260920.html",
-    "count": 8
-  },
-  {
-    "id": "20260919_1005",
-    "date": "2026.09.19",
-    "time": "10:05 JST",
-    "file": "Dexterous_Hand_News_20260919.html",
     "count": 8
   }
 ]
