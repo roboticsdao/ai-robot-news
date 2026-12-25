@@ -12,113 +12,108 @@
 ## 🇺🇸 美国 / United States
 
 
-- **[2026.12.24] The Cool Down — Boston Dynamics' robot dog could deliver packages in 2027 — if you don't opt for a human**
-  English: Boston Dynamics, owned by Hyundai Motor Group, partnered with U. S. parcel carrier Veho to develop a commercial last-mile delivery service scheduled to begin in 2027. Announced on December 15, the service will pair the Spot robot with human drivers to handle deliveries between vehicles and front doors. The system uses Boston Dynamics' Orbit fleet management platform to coordinate tasks. Recipients can choose between a human courier and Spot to complete the delivery.
-  中文：总结：现代汽车集团旗下的波士顿动力公司与美国包裹承运商Veho合作，开发计划于2027年开始的商业“最后一英里”配送服务。 该合作于12月15日宣布，将把Spot机器人与人类司机进行配对，由机器人负责配送车到客户前门之间的行程。 该系统使用波士顿动力公司的Orbit车队管理平台来协调任务。 收件人可以选择由人类快递员或Spot来完成包裹的最终配送。
-  📰 [The Cool Down](https://www.thecooldown.com/green-tech/boston-dynamics-robot-package-delivery-service/)
+> 本轮核实 4 条新闻，未达到目标数量；不重复收录或编造补数。
 
 - **[2026.12.23] Arise News — Europe Leverages Industrial Expertise To Challenge US And China In AI Robotics Race**
-  English: Europe is leveraging its manufacturing expertise to challenge the US and China in the AI-powered robotics market. British startup Humanoid is developing robots for practical factory operations rather than entertainment, partnering with suppliers like Schaeffler and Bosch. Humanoid CEO Artem Sokolov stated that success depends on producing reliable machines. Schaeffler plans to introduce the robots at two German facilities next month, targeting 1,000 to 2,000 robots deployed across its operations by 2032, while McKinsey data shows Europe's general-purpose robotics sector attracted approximately $3 billion in funding during the first eight months of the year.
-  中文：总结：欧洲正利用其制造专长在人工智能机器人市场中向美国和中国发起挑战。 英国初创公司Humanoid正在开发用于实际工厂作业而非娱乐的机器人，并与舍弗勒和博世等供应商合作。 Humanoid首席执行官阿尔乔姆·索科洛夫表示，成功取决于制造可靠的机器。 舍弗勒计划于下个月在两家德国工厂引入这些机器人，目标是在2032年之前在其运营中部署1000至2000台机器人，而麦肯锡的数据显示欧洲通用机器人行业在今年前八个月吸引了约30亿美元的资金。
+  English: Europe is leveraging its manufacturing expertise to challenge the United States and China in the AI robotics market. British startup Humanoid develops practical factory robots prioritizing workplace tasks over demonstrations. According to McKinsey, Europe's general-purpose robotics sector attracted about $3 billion in funding during the first eight months of the year, trailing the United States at $7 billion and China at $11 billion, with China accounting for 95 per cent of global humanoid robot shipments last year. Bank of America estimated global shipments at 20,000 humanoid robots last year compared to 603,000 industrial robot installations, and projects shipments could reach 1.2 million by 2030. Humanoid secured a $152 million funding round in July with participants including German supplier Schaeffler and engineering company Bosch. Schaeffler is preparing to introduce Humanoid's robots at two German facilities next month, targeting 1,000 to 2,000 robots deployed across its operations by 2032. Additionally, Munich-based Agile Robots acquired parts of Thyssenkrupp's automation business in April.
+  中文：总结：欧洲正利用其制造专长，在人工智能机器人市场中向美国和中国发起挑战。 英国初创公司Humanoid专注于开发实用的工厂机器人，优先考虑工作场所的任务而非演示表演。 根据麦肯锡的分析，今年前八个月欧洲通用机器人行业吸引了约$3 billion的资金，落后于美国的$7 billion和中国的$11 billion，而中国去年占全球人形机器人出货量的95%。 美国银行估计去年全球人形机器人出货量约为20,000台，相比之下工业机器人安装量为603,000台，并预计到2030年人形机器人年出货量可达1.2 million台。 Humanoid在7月份完成了$152 million的融资轮，参与者包括德国供应商舍弗勒（Schaeffler）和工程公司博世（Bosch）。 舍弗勒正准备下个月在其位于德国的两家工厂引入Humanoid的机器人，目标是在2032年之前在其运营中部署1,000至2,000台机器人。 此外，总部位于慕尼黑的Agile Robots在4月份收购了蒂森克虏伯（Thyssenkrupp）自动化业务的部分资产。
   📰 [Arise News](https://www.arise.tv/europe-leverages-industrial-expertise-to-challenge-us-and-china-in-ai-robotics-race/)
 
 - **[2026.12.23] TechEBlog - — Figure Unveils The Loop Facility Housing 400 Robots That Retrain Every Five Minutes**
-  English: Figure introduced The Loop, a research facility featuring 400 Figure 03 humanoid robots that perform tasks like opening and closing washing machines, and moving items between sinks and shelves. Powered by Helix technology, the robots operate autonomously and send data on successes and failures to a central location every five minutes. According to creator and managing director Brett Adcock, engineers use this data to reprogram robots and transmit updates across the air in a five-minute cycle. Figure uses the nearly identical work areas to compare subsets, test different approaches, and gather solid data from random output differences to program robots in other locations.
-  中文：总结：Figure推出名为The Loop的新研究设施，内部配有400台Figure 03人形机器人，执行开关洗衣机、整理水槽及货架物品等任务。 机器人通过Helix技术自主运行，每五分钟向中心位置发送成功与失败数据。 据Figure创始人兼董事总经理Brett Adcock表示，工程师利用这些数据重新编程并向所有400台机器人传输数据，整个传输、分析与重新编程过程大约需要五分钟。 Figure利用几乎完全相同的工作区域测试不同方法、比较子集，并从随机输出差异中收集数据，以便未来对不同地点的机器人进行编程。
+  English: Figure introduced The Loop, a new research facility housing 400 Figure 03 robots focused on real-world learning at large scale. Inside the facility, robots perform continuous tasks such as opening washing machines, removing shelves, handling objects from sinks and worktops, placing them on shelves, and re-closing appliances autonomously using Figure’s Helix technology. Every five minutes, all robots transmit their current successful and unsuccessful data to a central location where engineers reprogram the largest robots and transmit fresh data back to all 400 robots across the air. Brett Adcock, the creator and managing director of Figure, stated that the entire transmission, analysis, and reprogramming process takes roughly five minutes before restarting. The identical work areas allow for effective testing, comparisons, and the collection of data from several robots to improve overall performance.
+  中文：总结：Figure推出了名为The Loop的新研究设施，内设400台Figure 03机器人，专注于大规模的现实世界学习。 在该设施内，机器人利用Figure的Helix技术自主执行持续任务，例如打开洗衣机、拆卸搁板、从水槽和台面上处理物品、将其放置在正确的搁板上并重新关闭设备。 每隔五分钟，所有机器人都会将成功和失败的最新数据传输到中心位置，工程师利用这些数据对最大的机器人进行重新编程，并通过无线方式将新数据传输给所有400台机器人。 Figure的创始人兼董事总经理布雷特·阿德考克（Brett Adcock）表示，整个传输、分析和重新编程过程大约需要五分钟，随后重新开始。 相同的工作区域便于进行有效的测试、比较以及从多台机器人收集数据，从而提升整体性能。
   📰 [TechEBlog -](https://www.techeblog.com/figure-the-loop-humanoid-robot-research-training-facility/)
 
-- **[2026.12.23] Yahoo Finance — Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing**
-  English: Agility Robotics (NasdaqGM:AGLT) is transitioning its Digit humanoid robots from pilots to commercial deployments in logistics and automotive manufacturing, with customers such as Amazon and GXO shifting to longer-term subscriptions. The US-based machinery company, with a reported market cap of $3.9b, develops robots and cloud fleet management software to automate repetitive and physically taxing warehouse and factory workflows. Financially, the business reports negative shareholders' equity, revenue of US$403k, and less than one year of cash runway, making its planned SPAC listing a crucial funding step. The success of its commercialization strategy depends on fresh capital, cost control, and future disclosures regarding its balance sheet and recurring subscription revenue.
-  中文：总结：Agility Robotics（纳斯达克代号：AGLT）正将其Digit人形机器人从试点阶段推进至物流和汽车制造领域的商业部署，亚马逊和GXO等客户正转向长期的Digit订阅服务。 这家总部位于美国的机械公司市值为$3.9b，致力于开发人形机器人和云端车队管理软件，以自动化仓库和工厂中重复且体力消耗大的工作。 在财务方面，该公司股东权益为负，营收仅为US$403k且现金储备不足一年，计划中的SPAC上市被视作一条重要的资金救生索。 其商业化战略成效取决于获取新鲜资本、成本控制以及未来披露的资产负债表与循环订阅收入数据。
-  📰 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/agility-robotics-aglt-moves-digit-051120928.html)
+- **[2026.12.24] The Cool Down — Boston Dynamics' robot dog could deliver packages in 2027 — if you don't opt for a human**
+  English: A proposed delivery service could let customers choose between a human courier and a four-legged robot to bring packages to their doorstep. Here's what to know Boston Dynamics, owned by Hyundai Motor Group, has teamed up with U. S. parcel carrier Veho to develop a commercial last-mile delivery service scheduled to begin in 2027, according to BusinessKorea. Announced on Dec.
+  📰 [The Cool Down](https://www.thecooldown.com/green-tech/boston-dynamics-robot-package-delivery-service/)
 
 - **[2026.12.22] LinkedIn — Agility Robotics is the first humanoid robotics company to go public in the U.S. The company's robots are already hard at work inside Amazon, Toyota and GXO facilities. But what will it take to turn this into a profitable business? At CES 2027, Chief Business Edi**
-  English: Agility Robotics has become the first humanoid robotics company to go public in the U. S. , with its robots operating inside Amazon, Toyota, and GXO facilities. At CES 2027, Chief Business Editor Cadie Thompson will interview Agility CEO Peggy Johnson during BI Live's Powering the AI Economy event, sponsored by 3M. The discussion will focus on the technology enabling these robots to work alongside humans and Johnson's plans for scaling the company.
-  中文：总结：Agility Robotics成为美国首家上市的人形机器人公司，其机器人已在亚马逊、丰田和GXO的设施中投入使用。 在2027年国际消费电子展（CES 2027）期间，商业主编Cadie Thompson将在由3M赞助的BI Live“赋能AI经济”活动中采访Agility首席执行官Peggy Johnson。 双方将讨论使机器人能够与人类并肩工作的技术，以及Johnson关于扩大公司规模的计划。
+  English: Agility Robotics is the first humanoid robotics company to go public in the U. S. The company's robots are already hard at work inside Amazon, Toyota and GXO facilities. But what will it take to turn this into a profitable business? At CES 2027, Chief Business Editor Cadie Thompson will sit down with Peggy Johnson, Agility’s CEO.
   📰 [LinkedIn](https://www.linkedin.com/posts/businessinsider_agility-robotics-is-the-first-humanoid-robotics-activity-7541140719588212736-RlcR)
 
 
 ## 🇨🇳 中国 / China
 
 
-- **[2026.12.25] 新浪网 — 宇树科技机器人进汽配产线 机器人概念股20cm涨停**
-  中文：总结：12月24日，A股人形机器人概念股强势反弹，中证机器人指数盘中涨超6%，收盘报1724.74点，涨幅为4.94%，全天成交额达548.18亿元。 此前在12月23日，宇树科技通过官方微信公众号披露其人形机器人已进入汽配产线开展多种工件上下料作业。 受此消息催化，宇树科技股价盘中最高触及745.70元/股，收盘报725.37元/股，涨幅为8.27%，总市值达2933.9亿元，全天成交额36.01亿元。 同时，多只产业链个股实现20cm涨停，斯菱智驱则披露了收购精密轴承制造企业银球科技的重大资产购买事项进展。
-  📰 [新浪网](https://k.sina.com.cn/article_1650111241_625ab30904001iihn.html?from=finance)
-
-- **[2026.12.24] 东方财富 — 优必选机器人跨界“卖奶茶”！CFO详解商业化新布局**
-  中文：总结：优必选拓展商业服务场景，与新茶饮品牌茉莉奶白联合打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店于12月28日开业。 门店由优必选及优海创新提供具身智能机器人茶饮一站式解决方案，商用人形机器人Walker C1负责迎宾导览，超仿生人形机器人U1 Pro负责情感交互，3台机械臂承接标准化制茶，茉莉奶白负责运营。 优必选CFO兼董秘张钜表示，该店为纯商业化门店并提供外卖服务，旨在提升运营效率并探索设备租赁等商业模式，未来还看好海外市场以应对高人力成本。 同时，优必选推进工业场景应用，于11月29日发布新一代工业人形机器人Walker S3，其万台级人形机器人超级智慧工厂已于9月投产，并于12月7日获纳入恒生科技指数成份股。 财务数据方面，优必选2026年上半年实现营业收入12.69亿元，同比增长104.2%，整体毛利率为44.7%，期内亏损3.39亿元，全尺寸具身智能人形机器人产品及解决方案实现收入5.90亿元，销量达921台。 张钜预计，2027年人形机器人有望在部分工业岗位实现规模化收入。
-  📰 [东方财富](https://emwap.eastmoney.com/a/202612243963676180.html)
+- **[2026.12.25] 搜狐网 — 优必选携手茉莉奶白探索具身智能商业化新场景**
+  中文：总结：优必选携手茉莉奶白探索具身智能商业化新场景 上证报中国证券网讯（记者 杨子晏）12月24日，记者从优必选获悉，公司联合茉莉奶白打造的全球首家茉莉奶白具身智能机器人茶饮旗舰店将于12月28日正式开业。 该门店开设于深圳优必选机器人大厦，采用优必选及其商业生态公司优海创新提供的具身智能机器人茶饮一站式解决方案，覆盖迎宾、点单、互动、制茶等服务环节。 记者了解到，在该旗舰店内，多款机器人承担不同的服务职能。 其中，商用人形机器人Walker C1负责迎宾接待、空间导览及活动主持；超仿生人形机器人U1 Pro搭载情感大模型，与顾客开展互动；商用服务机器人Cruzr 1S负责入口迎宾、客流疏导及场内环境播报；桌面级人形机器人悟空提供趣味问答与表演互动。 饮品制作环节，优海创新提供3台机械臂承接标准化生产工序，配套数字化管理平台记录作业流程，实现生产数据全链路可追溯。 门店运营团队则负责物料补给、设备运维、异常处置以及与复杂客户沟通。
+  📰 [搜狐网](https://m.sohu.com/a/1119621092_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334)
 
 - **[2026.12.24] 证券之星 — 人形机器人有了“中国方案”，百项关键标准将改变什么？-证券之星**
-  中文：总结：12月18日，工业和信息化部等九部门联合发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，并使开展标准宣贯和实施推广的企事业单位超过200家。 该《指南》将人形机器人产业标准体系划分为基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六大板块，覆盖50个方向。 工业和信息化部人形机器人与具身智能标准化技术委员会（TC8标委会）相关负责人及业内企业代表表示，随着人工智能技术快速发展及量产交付阶段的到来，标准化将有助于统一数据采集与接口规范、降低企业研发和生产成本、规范零部件性能测试，并推动人形机器人在工业、商超和家政等场景的规模化应用。
+  中文：总结：（原标题：人形机器人有了“中国方案”，百项关键标准将改变什么？ ） 2026年岁末，具身智能行业接连迎来几场技术冲击。 OpenAI相继推出GPT-6.3 Astra、GPT-Ada，通用大模型展现出越来越强的机器人操控能力。 浙江大学一名博士生宣称攻克了杨立昆提出的世界模型架构JEPA的技术难题，有望让机器人通过大量观看视频来学习物理世界的运行规律，预判自身动作可能产生的结果，减少对昂贵的真机操作数据的依赖。 通用大模型是否会形成碾压之势？ 过去几年投入大量资金采集的具身智能数据，还有多大价值？ 围绕具身智能技术路线和产业分工的讨论再度升温。 近日，我国为人形机器人产业未来几年的发展划出了标准建设路线图。 12月18日，工业和信息化部等九部门联合发布《国家人形机器人产业标准体系建设指南（2026版）》（以下简称《指南》），提出到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。
   📰 [证券之星](https://hk.stockstar.com/IG2026122400034583.shtml)
 
 - **[2026.12.24] 21财经 — 人形机器人概念股集体走强，宇树科技涨超8%，两市成交额刷新18个月以来新低**
-  中文：总结：12月24日，A股四大指数集体收涨，沪指涨0.14%，深成指涨0.39%，创业板指涨0.48%。 沪深两市成交额1.2万亿元，为年内最低并刷新18个月以来地量，较上一个交易日缩量1127亿元，全市场超2900只个股上涨。 盘面上，人形机器人概念爆发，三十余只成分股涨停，首开股份报3.22元/股，绿的谐波、禾川科技涨超13%，宇树科技涨超8%，德马科技涨超7%，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停。 浙商证券展望后市认为，大模型能够复用并组合机器人已有技能，提升产品力的同时降低专项训练及场景适配成本，看好中国核心零部件企业受益于整机放量及硬件升级。 此外，算力芯片、CXO板块、网络安全概念、3D打印概念表现活跃，大消费板块、海南自贸港指数及白酒指数震荡走弱。
+  中文：总结：据21财经雷达，12月24日，A股四大指数集体收涨，创业板指、深成指冲高回落，科创50指数尾盘震荡拉升，截至收盘，沪指涨0.14%，深成指涨0.39%，创业板指涨0.48%。 沪深两市成交额1.2万亿元，为年内最低，刷新18个月以来地量，较上一个交易日缩量1127亿元。 全市场超2900只个股上涨。 图源：21财经客户端 盘面上，人形机器人概念爆发，三十余只成分股涨停，首开股份盘中震荡后突然直线拉涨，并于10分钟内封住涨停板，截至收盘报3.22元/股。 绿的谐波、禾川科技涨超13%，宇树科技涨超8%，德马科技涨超7%。 斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停。 展望后市，浙商证券认为，大模型能够复用并组合机器人已有技能，提升产品力的同时降低专项训练及场景适配成本，看好中国核心零部件企业受益于整机放量及硬件升级。
   📰 [21财经](https://m.21jingji.com/article/20261224/herald/653b90232d9b5731891b7bc7d9ea5c8b.html)
 
-- **[2026.12.24] 财富号 — 宇树G1-D走进汽配工厂！人形机器人产业链全梳理**
-  中文：总结：12月23日，宇树科技公布最新应用成果，其G1-D双臂机器人已成功部署至汽车零部件工厂，能够完成多种工件、多项任务的上下料作业。 这次突破的核心在于机器人面对不同工件和任务时展现出的泛化能力，向柔性制造迈出了新一步。 人形机器人背后涵盖感知传感、运动控制、结构件、AI芯片、通信模组、数据训练、本体装备、软件算法及场景应用等庞大产业链。
-  📰 [财富号](https://caifuhao.eastmoney.com/news/20261224175422365917930)
+- **[2026.12.25] 同花顺财经 — 宇树科技旗下杭州机器人公司3个月增资264倍**
+  中文：总结：近日，杭州宇树机器人有限公司发生工商变更，注册资本由2510万人民币增至2650万人民币。 今年9月，该公司注册资本由10万人民币增至2510万人民币，增幅25000%。 该公司成立于2019年4月，法定代表人为王兴兴，经营范围含技术服务、技术开发等，由宇树科技全资持股。 机器人ETF华安紧密跟踪国证机器人产业指数，该指数人形机器人概念含量近75%，前十大成分股囊括领益智造、绿的谐波、双环传动等细分龙头，合计占比超40%。
+  📰 [同花顺财经](http://stock.10jqka.com.cn/20261225/c683266578.shtml)
+
+- **[2026.12.25] 新浪网 — 【国内动态】宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业**
+  中文：总结：12月23日消息，宇树科技宣布将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。 针对换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。 该机器人每臂有7个自由度，垂直作业范围可达0–2米，可根据工件选配二指夹爪或灵巧手。 试点验证显示，G1-D的操作精度、控制速度和使用寿命基本满足受测工位的应用要求。
+  📰 [新浪网](https://k.sina.com.cn/article_5953189932_162d6782c067056rwo.html?from=tech)
 
 
 ## 🇯🇵 日本 / Japan
 
 
 - **[2026.12.24] 東京報道新聞 — 川崎重工と鴻海系・広宇科技、AIロボット合弁で基本合意 半ヒト型と定額課金へ**
-  日本語：川崎重工業は2026年12月22日、台湾の鴻海科技グループ傘下の広宇科技などとAIロボティクス分野の合弁会社設立で基本合意したと発表した。 出資比率は広宇科技および鴻海側ファンドが計51％、川崎重工が49％の計画で、2030年度に売上高100億円を目指す。 初期段階では半ヒト型ロボットの開発を優先し、製造や医療現場を導入先とする。 販売やリースに加え、ターンキー方式、保守、AIエージェントの定額課金サービスを組み合わせる。 中長期ではデータセンターや半導体産業へ拡大し、医療分野では看護師補助ロボットの共同開発などの先行協業もある。
-  中文：总结：川崎重工业于2026年12月22日宣布，已与台湾鸿海科技集团旗下的广宇科技等就设立AI机器人合资公司达成基本意向。 出资比例计划为广宇科技及鸿海系基金共计51%，川崎重工持股49%，新公司力争于2030年度实现100亿日元的销售额。 初期阶段将优先开发半人形机器人，将其引入制造与医疗现场。 除了销售与租赁外，还将结合交钥匙方式、设备保守维护以及AI代理的定额订阅服务。 中长期将扩展至数据中心与半导体产业，在医疗领域则拥有共同开发护士辅助机器人等先行合作成果。
+  日本語：川崎重工業は2026年12月22日、鴻海科技グループおよび広宇科技股份有限公司と台湾にAIロボティクスの合弁会社を設立することで基本合意したと発表した。 出資比率は広宇科技側が計51％、川崎重工が49％で、2030年度に売上高100億円を目指す。 製造業や医療などの現場に向け、セミヒューマノイドの開発を優先し、ハードウェアの売り切りではなくターンキー方式や保守、AIエージェントの定額課金サービスを組み合わせる。 両陣営は医療分野での先行協業として、看護師補助ロボット「Nurabot」を共同開発しており、2025年4月から台中栄民総医院で実証実験を開始し2026年度の市場投入を目指している。 現時点では社名や設立時期、出資額などは公表されていない。
+  中文：总结：川崎重工业于2026年12月22日宣布，已与鸿海科技集团及旗下广宇科技股份有限公司就设立人工智能机器人合资公司签署基本协议。 广宇科技与鸿海系创投基金计划出资合计51%，川崎重工出资49%，并力争在2030年度实现100亿日元的销售额。 新公司将优先开发半人形机器人，面向制造与医疗等现场，采取硬件销售结合统包方式、设备维护及AI代理定额收费的订阅服务。 双方此前在医疗领域已有合作，共同开发了护士辅助机器人Nurabot，计划自2025年4月起在台中荣民总医院开始实证试验，并力争于2026年度投入市场。 目前新公司的社名、设立时间、出资额等尚未公布。
   📰 [東京報道新聞](https://tokyonewsmedia.com/archives/32140)
 
 - **[2026.12.24] Yahoo!ニュース — 安川電機・小川昌寛前社長の業績しのぶお別れの会…小笠原浩会長「知能を持つロボットの夢を会社全体で」**
-  日本語：安川電機の社長を務め、10月に死去した小川昌寛氏のお別れの会が23日に北九州市で開かれ、参列した約1000人が献花した。 小川氏は入社以来一貫してロボット事業に携わり、2023年の社長就任後はフィジカルAI分野の開発も主導した。 安川電機の小笠原浩会長兼社長は、知能を持つロボットを作るのが小川氏の夢であったと語り、会社全体で遺志を引き継いでいく意向を示した。
-  中文：总结：曾任安川电机社長、于10月去世的小川昌寛的告别仪式于23日在北九州市举行，约1000名参列者献了花。 小川自入社以来一直从事机器人业务，2023年就任社長后主导了物理AI领域的开发。 安川电机会長兼社長小笠原浩表示，制造具有智能的机器人是小川的梦想，公司全体将继承其遗志继续前行。
+  日本語：安川電機前社長で10月に亡くなった小川昌寛氏のおお別れの会が23日、北九州市で開催された。 同社を産業用ロボット世界大手に押し上げた同氏の業績をしのび、約1000人が献花を行った。 小川氏は入社以来ロボット事業を一貫して担当し、2023年の社長就任後にはAIで自律的にロボットを動かすフィジカルAI分野の開発を主導していた。 安川電機の小笠原浩会長兼社長は、AIロボットなどで会社を引っ張る中心人物だったと悔やみつつ、知能を持つロボットを作るという同氏の夢を会社全体で引き継いでいきたいと述べた。
+  中文：总结：安川电机前社长、于10月去世的小川昌宽的告别仪式于23日在北九州市举行。 约1000人献花悼念，缅怀其将公司推向工业机器人全球巨头的业绩。 小川自入职以来一直从事机器人业务，自2023年就任社长后，主导了利用AI使机器人自主运转的物理AI领域开发。 安川电机会长兼社长小笠原浩表示，小川是引领AI机器人等业务的核心人物，对此感到非常遗憾，并表示制造具有智能的机器人的梦想将由公司整体继承下去。
   📰 [Yahoo!ニュース](https://news.yahoo.co.jp/articles/ea6aca4ba07f4dc4d9368b49ece492ebf94d2ca8)
 
 - **[2026.12.23] PR TIMES — AIペットロボット「Loona（ルーナ）」日本独占販売代理店がフューチャーモデル株式会社に変更**
-  日本語：フューチャーモデル株式会社は、AIペットロボット「Loona（ルーナ）」の日本独占販売代理店が株式会社マクロジから同社に変更されたと発表した。 国内の正規販売店はフューチャーモデルが運営する日本公式オンラインストアと、グループ会社のBEGALO JAPANが運営するAmazon「BEGALO SHOP」の2店舗となる。 正規販売店での購入品には購入日から1年間の製品保証が付き、日本語でのサポート窓口が用意される。 製品価格は「Loona Petbot」が129,900円、「Loona Deskmate」が69,900円である。
-  中文：总结：Future Model株式会社宣布，AI宠物机器人“Loona”的日本独占销售代理店已由Macroji株式会社变更为该公司。 国内的正规销售店为Future Model运营的日本官方在线商店以及集团公司BEGALO JAPAN运营的亚马逊“BEGALO SHOP”两家店。 在正规销售店购买的产品自购买日起享有1年产品保修，并提供日语支持窗口。 产品价格方面，“Loona Petbot”为129,900日元，“Loona Deskmate”为69,900日元。
+  日本語：フューチャーモデル株式会社は、AIペットロボット「Loona（ルーナ）」の日本独占販売代理店が株式会社マクロジから同社に変更されたと発表した。 日本国内における正規販売店は同社が運営する「Loona 日本公式オンラインストア」と、グループ会社のBEGALO JAPAN株式会社が運営するAmazonの「BEGALO SHOP」の2店舗となる。 正規販売店での購入品には購入日から1年間の製品保証がつき、日本語によるサポート窓口が用意される。 製品価格は「Loona Petbot」が129,900円（税込）、「Loona Deskmate」が69,900円（税込）であり、いずれも2026年12月21日時点の日本公式オンラインストアでの価格となる。
+  中文：总结：Future Model株式会社宣布，AI宠物机器人Loona在日本的独占销售代理店已由株式会社Macroroji变更为该公司。 日本国内的正规销售店为该公司运营的“Loona日本官方在线商店”以及集团公司BEGALO JAPAN株式会社运营的亚马逊“BEGALO SHOP”两家店。 在正规销售店购买的产品自购买日起享有1年产品质保，并提供日语支持窗口。 产品价格方面，Loona Petbot为129,900日元（含税），Loona Deskmate为69,900日元（含税），价格均为2026年12月21日日本官方在线商店的售价。
   📰 [PR TIMES](https://prtimes.com/main/html/rd/p/000000025.000032740.html)
 
 - **[2026.12.23] PR TIMES — 戦略17分野『AI・ロボティクス先端医療』関連企業データベースを正式提供開始 医療AIの開発や手術支援ロボットの製造・保守を担う国内企業を工程別に整理 - 株式会社Lister**
-  日本語：株式会社Listerは、日本政府の「戦略17分野」を対象とする企業データベースシリーズの一環として、戦略17分野『AI・ロボティクス先端医療』関連企業データベースの正式提供を開始した。 医療機器の開発元や販売会社をはじめ、医療画像の整備や精密加工を受託する企業を製品・サービス別に調査し、Excel形式で整理している。 画像診断AIの開発におけるCT画像収集やアノテーションなどの工程別対応企業や、手術支援ロボットの鉗子や駆動部の精密加工、保守を手がける国内企業を調べることができる。 開発の背景には、完成品メーカー名だけでは部品加工や導入後支援を担う企業が分かりにくいという課題があり、需要波及マップから企業名や製品・サービスをたどれるようにしている。 同社の代表取締役は永良慶太氏であり、製造業領域に特化した産業データベースを開発している。
-  中文：总结：株式会社Lister作为针对日本政府“战略17分野”企业数据库系列的一部分，正式推出战略17分野《AI·机器人尖端医疗》相关企业数据库。 该数据库按产品和服务分类整理了医疗器械开发商、国内销售公司以及承接医疗图像处理和精密加工的企业，并以Excel格式提供。 用户可以按工序查询图像诊断AI开发中收集CT图像和进行标注的企业，或是手术支援机器人的钳子、驱动部精密加工及维护保养的日本国内企业。 开发背景在于仅凭成品制造商名称难以了解零部件加工及售后支持企业，因此通过需求波及地图可以追溯企业名称及具体产品服务。 该公司代表董事为永良庆太，主要开发专注于制造业领域的产业数据库。
+  日本語：株式会社Listerは、日本政府の「戦略17分野」を対象とする企業データベースシリーズの一環として、戦略17分野『AI・ロボティクス先端医療』関連企業データベースの正式提供を開始した。 医療機器の開発元や国内販売会社のほか、医療画像の整備や精密加工を受託する国内企業の製品・サービスと担当工程をExcel形式で整理している。 画像診断AIの開発におけるCT画像等の収集・匿名化や医療用アノテーションを担う企業、手術支援ロボットの手術用鉗子や先端部品の精密加工、駆動ユニット、操作教育、保守を手がける企業を工程別に調べることが可能となっており、製造業の市場調査や営業企画、新規事業検討向けに提供される。
+  中文：总结：Lister株式会社作为日本政府“战略17领域”企业数据库系列的一部分，正式推出了战略17领域“AI·机器人先端医疗”相关企业数据库。 该数据库以Excel格式整理了医疗设备开发商、国内销售公司以及承接医疗图像整理与精密加工的国内企业的产品、服务及负责工序。 用户可以按工序查询在画像诊断AI开发中负责CT等图像收集匿名化及医疗注释的企业，以及负责手术支援机器人的手术钳及先端部件精密加工、驱动单元、操作培训与维护的企业，旨在为制造业的市场调查、营业策划及新业务探讨提供支持。
   📰 [PR TIMES](https://prtimes.com/main/html/rd/p/000000088.000085091.html)
 
-- **[2026.12.22] ドリームニュース — 日本の製造業向けフィジカルAI市場が本格化へ ― 自律型ロボットとAI基盤の融合がスマートファクトリーの次世代化を促進**
-  日本語：日本の製造業では、人手不足や熟練技術者の高齢化、多品種少量生産への対応などを背景に、現実の環境を認識して自ら判断しロボットを動かす「フィジカルAI」が次世代の製造技術として注目されている。 経済産業省と新エネルギー・産業技術総合開発機構（NEDO）は2026年6月に国内のマルチモーダル基盤モデル開発事業を開始し、事業期間は2026年度から2030年度までとされている。 主な成長要因として、現場の技能継承、多様な生産ラインへの対応、AIと産業用ロボットの融合、スマートファクトリーや製造DXの進展が挙げられている。 2026年9月には日立製作所とファナックがフィジカルAIの共同事業化に向けた戦略的パートナーシップを発表した。 技術トレンドとしては、マルチモーダルAI、デジタルツインとSim-to-Real、複数ロボットの協調制御、エッジAIとリアルタイム制御、安全・サイバーセキュリティ対策が重要視されており、富士通が2026年12月に発表した「Fujitsu Kozuchi Physical OS V1.0」などがプラットフォームとして挙げられている。
-  中文：总结：在日本制造业中，面对人手不足、熟练技术人员老龄化以及多品种少量生产等背景，能够识别现实环境并自主判断来驱动机器人的“物理AI（Physical AI）”作为次世代制造技术备受瞩目。 日本经济产业省与新能源产业技术综合开发机构（NEDO）于2026年6月启动了国内多 multimodal（多模态）基础模型开发业务，业务期设定为2026年度至2030年度。 主要的增长因素包括现场技能传承、适应多样化生产线、AI与工业机器人的融合、智能工厂及制造DX的进展。 2026年9月，日立制作所和发那科宣布了关于物理AI共同商业化的战略合作伙伴关系。 技术趋势方面，多模态AI、数字孪生与Sim-to-Real、多机器人协同控制、边缘AI与实时控制以及安全和网络安全对策备受重视，富士通于2026年12月发布的“Fujitsu Kozuchi Physical OS V1.0”等被列为相关平台。
-  📰 [ドリームニュース](https://www.dreamnews.jp/press/0000372670)
+- **[2026.12.24] Unite.AI — Primax、Foxconn Technologyと日本でレストラン向けロボットの投入を計画**
+  日本語：Primax ElectronicsとFoxconn Technologyは、商用サービスロボットの開発を目指して提携し、日本のレストラン向けに設計された配膳ロボットの投入を計画していると発表した。 量産と日本の接客分野での投入は2027年を予定しており、現在は開発段階にある。 Primax Tymphany Groupがセンサー融合やエッジAI、ロボティクスシステムの統合を担当し、Foxconn Technologyが製造を担当する。 両社は、このロボットを台湾で設計・製造され台湾製AIチップを搭載する初のサービスロボットと位置づけ、複数のセンシング技術とエッジ処理により自律的に連携させる方針である。 さらに、両社はこのエンジニアリングの成果を配送や物流、受付ロボット向けにも再利用する計画であり、米国顧客向けの地域生産計画も進めている。
+  中文：总结：Primax Electronics与Foxconn Technology宣布建立合作以开发商业服务机器人，并计划向日本的餐厅部署为此设计的送餐机器人。 量产与在日本餐饮领域的投放预定于2027年，目前处于开发阶段。 Primax Tymphany Group负责传感器融合、边缘AI及机器人系统集成，Foxconn Technology负责制造。 双方将该机器人定位为首款在台湾设计制造并搭载台湾制AI芯片的服务机器人，计划通过多种传感技术与边缘处理使其实现自主联动。 此外，双方还计划将此工程成果复用于配送、物流及接待机器人，并推进面向美国客户的区域生产计划。
+  📰 [Unite.AI](https://www.unite.ai/ja/primax-plans-restaurant-robot-launch-in-japan-with-foxconn-technology/)
 
 
 ## 🤖 Humanoid Robotics
 
 
-- **[2026.12.24] DG Lab Haus — ルネサスとスタートアップのアトム、ヒューマノイドロボ向け半導体開発で協業**
-  English: Semiconductor giant Renesas Electronics and Tokyo-based humanoid AI robot startup Atom announced an agreement on December 24 to collaborate on developing chips for humanoid robots and exploring the use of robots in semiconductor manufacturing facilities. Renesas President Hidetoshi Shibata noted that physical AI is a key growth area and praised Atom's advanced AI potential. Atom President Shunsuke Aoki stated that the partnership aims to improve global productivity, noting that Japan currently lags behind US and Chinese competitors. Founded in November 2025, Atom targets production and sales of 200 units in fiscal 2027, 10,000 units by 2030, and 1 million units by 2040.
-  中文：总结：半导体大厂瑞萨电子与东京人形AI机器人初创公司阿汤于12月24日宣布达成合作意向，双方将共同开发面向人形机器人的半导体，并探讨在半导体制造现场应用机器人。 瑞萨社长柴田英利表示，物理AI是未来的重要增长领域，并看好阿汤在AI领域的潜力。 阿汤社长青木俊介指出，此举旨在提升日本及全球的生产力，并承认目前日本落后于美中势力。 阿汤成立于2025年11月，设定了2027年度生产销售200台、30年度1万台、40年度100万台的目标。
-  📰 [DG Lab Haus](https://media.dglab.com/2026/12/24-reuters-03/)
+- **[2026.12.25] EE Times Japan — 「ご近所」ルネサスとアトムが協業 ヒューマノイド向け半導体開発へ：開発者が「部活動のように交流」（1/2 ページ）**
+  English: ルネサス エレクトロニクスとアトムは2026年12月24日、ヒューマノイドロボット向け半導体の開発と製造現場での活用に向けた基本合意書を締結したと発表した。 両社は東京都江東区豊洲に拠点を置き、アトムのフィジカルAI技術とルネサスの半導体技術を組み合わせて実機搭載や人手不足の課題解決を検討する。 2025年11月創業のアトムは双腕二足歩行型のヒューマノイド開発を進め、将来的には日本の新たな輸出産業に育てることを目指している。
+  中文：总结：瑞萨电子与Atom于2026年12月24日宣布签署基本意向书，合作开发人形机器人半导体并探讨在半导体制造现场应用人形机器人。 双方总部均位于东京都江东区丰洲，将结合Atom的物理AI技术与瑞萨的半导体技术推进实机搭载，并解决人手不足等现场课题。 成立于2025年11月的Atom正在开发双臂双足步行人形机器人，旨在将其培育为日本的新出口产业。
+  📰 [EE Times Japan](https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html)
+
+- **[2026.12.25] The Next Web — Unitree brings humanoid robots to a car parts line as it pivots to industry**
+  English: Unitree Robotics announced that its dual-arm G1-D humanoid robots are working on a production line at an unnamed Chinese maker of car seats, headrests, and armrests in preliminary trials. Unitree stated that their precision, speed, and service life largely met workstation needs, though it did not disclose robot counts or efficiency figures, noting that the industry still requires better efficiency and long-term reliability. Smart Analytics Global reported that Chinese makers built about 97% of humanoids shipped worldwide in the third quarter. Meanwhile, Goldman Sachs noted that companies like Unitree and AgiBot have yet to turn volume into large deployments with recurring revenue. Competitors are also making factory pushes, with AgiBot deploying G2 robots at Lingyi iTech and UBTech unveiling its Walker S3. Unitree's Shanghai-listed shares have risen about 80% since October and closed up 8.27% on Thursday.
+  中文：总结：宇树科技宣布其双臂G1-D人形机器人在一家未具名的中国汽车座椅、头枕和扶手制造商的生产线上进行初步试验。 宇树表示其精度、速度和使用寿命基本满足工位需求，但未透露机器人数量或效率数据，并指出行业在广泛应用前仍需提升效率与长期可靠性。 Smart Analytics Global报告称，中国制造商在第三季度制造了全球约97%的出货人形机器人。 同时高盛指出，宇树和智元等企业尚未将出货量转化为大规模、具持续收入的标准部署。 竞争对手也在推进工厂应用，智元在凌益科技部署了G2机器人，优必选发布了Walker S3。 宇树在上海上市的股票自10月以来上涨约80%，周四收盘上涨8.27%。
+  📰 [The Next Web](https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory)
 
 - **[2026.12.25] The Next Web — Renesas will develop humanoid robot chips with Japanese startup Atom**
-  English: Renesas Electronics has signed a memorandum of understanding with Tokyo humanoid startup Atom, founded in 2025, to develop robot chips including processors, joint controllers, touch sensors, and power parts. The companies have not yet determined when production or shipments will begin, and they will also consider utilizing Atom's humanoids in Renesas chip plants to alleviate staff shortages. Atom was founded in November 2025 by Shunsuke Aoki and raised ¥3B (about $19M) in a seed round in May co-led by ANRI, Beyond Next Ventures, and JAFCO. Atom aims to produce 10,000 humanoids by 2030 and 1 million annually by 2040.
-  中文：总结：瑞萨电子已与2025年创立的东京人形机器人初创公司阿汤签署了一份谅解备忘录，将为机器人的处理器、关节控制器、触觉传感器和电源部件等开发芯片。 双方尚未决定生产或出货的开始时间，并将探讨在瑞萨的芯片工厂中使用阿汤的人形机器人以缓解人手短缺。 阿汤由青木俊介于2025年11月创立，5月在由ANRI、Beyond Next Ventures和JAFCO共同领投的种子轮融资中筹集了3亿日元（约合1900万美元）。 阿汤的目标是到2030年制造10,000台人形机器人，到2040年达到年产100万台。
+  English: Renesas has signed a memorandum of understanding with Tokyo startup Atom, founded in 2025 by Shunsuke Aoki, to develop humanoid robot chips including processors, microcontrollers, touch sensors, and power parts. The companies have not yet decided when production or shipments will begin, but they will also explore using Atom's humanoids in Renesas chip plants to ease staff shortages. Atom previously raised ¥3B (about $19M) in a seed round in May, aims to build 10,000 humanoids by 2030 and 1 million a year by 2040, and recently signed a similar agreement with DNP. Renesas is expanding its robotics presence, having opened a robotics lab in Beijing in August with a goal for its products to cover 70% of parts in a humanoid, and agreed to buy a former Sharp plant for power chips. Other Japanese companies and suppliers are also entering the humanoid space, with SoftBank and Daiwa House testing floor work and TDK planning to spend $635M to double sensor output.
+  中文：总结：瑞萨已与2025年由青木俊介创立的东京初创公司Atom签署谅解备忘录，将开发包括处理器、微控制器、触觉传感器和电源部件在内的人形机器人芯片。 两家公司尚未决定生产或出货时间，但还将探讨在瑞萨芯片工厂中使用Atom的人形机器人以缓解员工短缺。 Atom在5月的一轮种子融资中筹集了3B日元（约19M美元），目标是在2030年建造10,000台人形机器人，到2040年每年建造100万台，并于近期与DNP签署了类似协议。 瑞萨正在扩大其机器人业务，8月在北京开设了机器人实验室，目标是其产品覆盖人形机器人部件的70%，并同意收购前夏普工厂以制造电源芯片。 其他日本公司和供应商也在进入人形机器人领域，软银和大和房屋正在测试地面工作，TDK计划斥资635M美元将其传感器产量翻倍。
   📰 [The Next Web](https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou)
 
 - **[2026.12.25] VICE — Inside The Loop, Figure AI’s 400-Robot Dishwashing Lab**
-  English: Figure AI CEO Brett Adcock announced the unveiling of "The Loop," described as a large research facility for real-world reinforcement learning located in a warehouse. The facility houses 400 of Figure's F. 03 humanoid robots engaged in loading dishwashers. Every five minutes, the robot fleet uploads its dishwasher-loading data to a central server to form a digital shared knowledge base. The initiative aims to explore household and domestic automation use cases.
-  中文：总结：Figure AI首席执行官布雷特·阿德考克宣布推出了名为“The Loop”的大型研发设施，该设施位于一个仓库内，被描述为用于现实世界强化学习的场所。 该设施内部署了400台Figure公司的F. 03人形机器人，执行装载洗碗机的任务。 每隔五分钟，整个机器人舰队就会将洗碗机装载数据上传到中央服务器，以形成数字化的共享知识库。 该计划旨在探索家庭及家务自动化的应用场景。
+  English: Figure AI CEO Brett Adcock announced the unveiling of "The Loop," a research facility described as the largest of its kind for real-world reinforcement learning at fleet scale. Located in a warehouse, the facility contains 400 of Figure's F. 03 humanoid robots loading dishwashers, with the entire fleet uploading its dishwasher-loading knowledge to a central server every five minutes to create a digital hivemind. The article highlights that the robot fleet aims to automate the household chore of moving dishes from the sink to the dishwasher, though noting the exorbitant costs and space requirements for domestic use, as well as the broader goal of modern tech innovations to replace entry-level workers in professional kitchens.
+  中文：总结：Figure AI首席执行官布雷特·阿德考克宣布推出名为“The Loop”的研究设施，该设施被描述为同类中最大规模的现实世界强化学习车队级设施。 该设施位于一个仓库内，包含400台Figure的F. 03人形机器人在装载洗碗机，整个车队每五分钟将洗碗机装载知识上传至中央服务器，以构建数字蜂巢思维。 文章指出，该机器人车队旨在自动化将盘子从水槽移至洗碗机的家务，尽管指出了家用机器人的高昂成本和空间需求，并提及现代技术创新旨在取代专业厨房入门级员工的更广泛目标。
   📰 [VICE](https://www.vice.com/en/article/inside-the-loop-figure-ais-400-robot-dishwashing-lab/)
 
 - **[2026.12.24] South China Morning Post — China’s humanoid robot makers pivot from entertainment to manufacturing**
-  English: Hangzhou-based company Unitree has deployed its dual-arm G1-D humanoid robots for various tasks on a production line of an unnamed domestic supplier of interior car components such as seats, headrests, and armrests. China currently accounts for about 97 per cent of humanoid robot shipments in the third quarter of this year. Unitree's Shanghai-listed shares have risen around 80 per cent since October, closing up 8.27 per cent at 725.37 yuan on Thursday, while multiple mainland-listed robotics concept stocks reached their upper daily limits.
-  中文：总结：总部位于杭州的宇树科技已将双臂G1-D人形机器人部署在一家未具名的国内汽车内饰零部件供应商（生产座椅、头枕和扶手等）的生产线上执行不同任务。 中国目前占今年第三季度人形机器人出货量的97%左右。 宇树在上海上市的股票自10月以来已上涨约80%，周四收盘上涨8.27%至725.37元，同时中国内地多只机器人概念股在同日触及涨停。
+  English: Unitree has deployed its dual-arm G1-D humanoid robots for different tasks on a production line of an unnamed domestic supplier of interior car components, including seats, headrests, and armrests, as part of a broader industry shift toward manufacturing applications. China leads the world in humanoid robot production, accounting for about 97 per cent of shipments in the third quarter of this year. Unitree's Shanghai-listed shares rose around 80 per cent since October, closing up 8.27 per cent at 725.37 yuan on Thursday, while dozens of mainland-listed robotics concept stocks hit their upper daily limits on the same day.
+  中文：总结：宇树科技已将其双臂G1-D人形机器人部署在一家未具名的国内汽车内饰零部件供应商（包括座椅、头枕和扶手）的生产线上执行不同任务，这是更广泛行业向制造应用转型的一部分。 中国在人形机器人生产领域领先全球，约占今年第三季度出货量的97%。 宇树在上海上市的股票自10月以来上涨约80%，周四收盘上涨8.27%至725.37元，同时数十只内地上市的机器人概念股在同日触及涨停板。
   📰 [South China Morning Post](https://amp.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications)
-
-- **[2026.12.23] BigGo Finance — GF Securities Issues Buy Call on Humanoid Robots: 2027 Mass-Production Ramp to Converge With Model Iteration, Three Investment Themes Emerge**
-  English: GF Securities issued an annual strategy report on December 22 for the machinery and equipment sector, maintaining a Buy rating on humanoid robots. The report states that the industry will experience a convergence of mass-production ramp-up and model iteration in 2027, shifting focus from hardware designs to model capability and commercial applications. It highlights three investment themes: general-purpose-model layered architectures, training data constraints, and tactile sensing as a hard requirement. The report also compiles test results from RoboCurve, Nvidia, Apple, Anthropic, and Google DeepMind regarding general-purpose large models controlling robots.
-  中文：总结：广发证券于12月22日发布机械设备行业年度策略报告，维持对人形机器人行业的“买入”评级。 报告指出，该行业将在2027年进入量产爬坡与模型迭代交汇的阶段，发展重点从硬件设计竞争转向模型能力与商业应用。 报告归纳了三大投资主题：通用模型驱动的分层架构、训练数据成为主要约束，以及触觉感知成为硬性要求。 报告还汇总了RoboCurve、英伟达、苹果、Anthropic和谷歌DeepMind等机构关于通用大模型控制机器人的测试结果。
-  📰 [BigGo Finance](https://finance.biggo.com/news/3358e4aa-f48b-4498-bb47-b2a8f7c8d615)
 
 
 ---
-※AI Robot News Digest | 2026.12.25 | full-text items: 20
+※AI Robot News Digest | 2026.12.25 | full-text items: 19
