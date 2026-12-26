@@ -1,10 +1,10 @@
 {
   "kind": "hand",
-  "updated_at": "2026-12-25T11:57:41.778860+09:00",
+  "updated_at": "2026-12-26T11:51:29.544777+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-12-25T11:57:41.778860+09:00",
-    "latest_article_at": "2026-12-24T17:18:19+09:00",
+    "checked_at": "2026-12-26T11:51:29.544777+09:00",
+    "latest_article_at": "2026-12-25T22:00:27+09:00",
     "articles": 8,
     "sections": {
       "Global": 8
@@ -14,26 +14,70 @@
   },
   "articles": [
     {
-      "date": "2026.12.24",
-      "published_at": "2026-12-24T17:18:19+09:00",
-      "headline": "灵巧手占整机成本两成 关节模组降本卡在良率",
-      "source": "同花顺财经",
-      "url": "http://news.10jqka.com.cn/20261224/c683232077.shtml",
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T22:00:27+09:00",
+      "headline": "飞荣达：提供灵巧手及具身机器人等多品类产品及解决方案_公司新闻",
+      "source": "证券之星",
+      "url": "http://stock.stockstar.com/RB2026122500033750.shtml",
       "language": "Chinese",
       "section": "Global",
-      "summary": "人形机器人产业链中，灵巧手成本占比达20%至25%，瑞声科技等企业已获得订单并开展合作，但面临十几根手指协同动作与一致性的工艺难题。 关节模组的降本高度依赖良率而非规模，良率低时扩大规模反而放大损耗。 力传感器正处于送样与小批量交付阶段，六维力传感器多维解耦与标定难度大。 政策方面，工信部等九部门印发相关标准体系建设指南，推动接口、安全与测试标准统一。 部分零部件企业主业稳健，机器人业务正处于培育和良率爬坡阶段。",
-      "summary_zh": "人形机器人产业链中，灵巧手成本占比达20%至25%，瑞声科技等企业已获得订单并开展合作，但面临十几根手指协同动作与一致性的工艺难题。 关节模组的降本高度依赖良率而非规模，良率低时扩大规模反而放大损耗。 力传感器正处于送样与小批量交付阶段，六维力传感器多维解耦与标定难度大。 政策方面，工信部等九部门印发相关标准体系建设指南，推动接口、安全与测试标准统一。 部分零部件企业主业稳健，机器人业务正处于培育和良率爬坡阶段。"
+      "summary": "飞荣达在12月25日答复投资者时表示，公司已围绕具身智能机器人和智能穿戴等应用场景开展业务布局，向客户提供导热材料、风扇、液冷散热系统、轻量化结构件、灵巧手及具身机器人等多品类产品及解决方案。 相关产品已通过部分国内客户认证并处于送样、测试与交付等阶段，但目前收入占整体营收比重较小。 同时，微软是公司的合作客户，双方保持长期友好合作关系。 公司深耕热管理与电磁屏蔽领域，产品矩阵广泛应用于消费电子、网络通信、数据中心、服务器、新能源汽车、光伏储能、人工智能、医疗及家用电器等领域。",
+      "summary_zh": "飞荣达在12月25日答复投资者时表示，公司已围绕具身智能机器人和智能穿戴等应用场景开展业务布局，向客户提供导热材料、风扇、液冷散热系统、轻量化结构件、灵巧手及具身机器人等多品类产品及解决方案。 相关产品已通过部分国内客户认证并处于送样、测试与交付等阶段，但目前收入占整体营收比重较小。 同时，微软是公司的合作客户，双方保持长期友好合作关系。 公司深耕热管理与电磁屏蔽领域，产品矩阵广泛应用于消费电子、网络通信、数据中心、服务器、新能源汽车、光伏储能、人工智能、医疗及家用电器等领域。"
     },
     {
-      "date": "2026.12.24",
-      "published_at": "2026-12-24T08:03:17+09:00",
-      "headline": "维宏股份12月23日回应人形机器人话题：联营公司汉姆电子提供灵巧手电机及模组，在扭矩、温升等方面有优势",
-      "source": "证券之星",
-      "url": "https://stock.stockstar.com/RB2026122400006545.shtml",
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T15:14:10+09:00",
+      "headline": "22関節の次世代多指ロボットハンドのフィジカルAI制御に向け連携",
+      "source": "株式会社インプレス",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2168122.html",
+      "language": "Japanese",
+      "section": "Global",
+      "summary": "ヘッドウォータースは、ミネベアミツミが開発する次世代「多指ロボットハンド」のフィジカルAI制御に向け、技術パートナーとしてAI学習環境の構築で連携していると発表した。 ミネベアミツミは、日本マイクロソフト、富士ソフト、ヘッドウォータースの3社の技術パートナーと連携し、2027年1月6日から9日に米国で開催される「CES2027」で同ハンドを世界初公開する。 次世代「多指ロボットハンド」は関節数を15関節から22関節へと拡張し、新開発の指先3軸力覚センサーなどを拡充している。 ヘッドウォータースはMicrosoft Azure上にAI学習環境を構築し、遠隔操作による実演データの収録、シミュレーション環境の構築、VLAモデルのファインチューニングと評価などを行なう。",
+      "summary_zh": "Headwaters宣布，正作为技术伙伴为MinebeaMitsumi开发的次世代“多指机器人手”的物理AI控制构建AI学习环境。 MinebeaMitsumi与Nippon Microsoft、Fuji Soft和Headwaters这三家技术伙伴合作，将于2027年1月6日至9日在美国举办的“CES2027”上全球首发该多指机器人手。 次世代“多指机器人手”将关节数从15个扩展到22个，并扩充了新开发的指尖3轴力觉传感器等。 Headwaters在Microsoft Azure上构建了AI学习环境，主要进行远程操作实演数据收录、虚拟空间仿真验证环境搭建以及VLA模型的微调与评估等。"
+    },
+    {
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T15:07:00+09:00",
+      "headline": "物理AI周期爆发，机器人、灵巧手、智能汽车、低空设备齐迎量产拐点",
+      "source": "新浪网",
+      "url": "https://k.sina.com.cn/article_5508560531_14855f69300101l3b6.html?from=tech&subch=otech",
       "language": "Chinese",
       "section": "Global",
-      "summary": "维宏股份于12月23日在投资者互动平台上回应，人形机器人领域主要由联营公司汉姆电子提供灵巧手手指关节电机及模组。 相关产品在扭矩输出、温升、功率密度、过载性等方面具有优势，适合高自由度的五指灵巧手及需要干力气活的场景。 公司提示投资者注意数据时点、口径及信息来源，理性看待访谈或调研数据，防范投资风险。",
-      "summary_zh": "维宏股份于12月23日在投资者互动平台上回应，人形机器人领域主要由联营公司汉姆电子提供灵巧手手指关节电机及模组。 相关产品在扭矩输出、温升、功率密度、过载性等方面具有优势，适合高自由度的五指灵巧手及需要干力气活的场景。 公司提示投资者注意数据时点、口径及信息来源，理性看待访谈或调研数据，防范投资风险。"
+      "summary": "市场咨询调研公司IDC于2026年12月15日线上研讨会上指出，2027年AI将迎来“物理AI周期”，与超级大周期双频共振。 IDC预计2027年全球加速计算服务器收入达7527亿美元，同比增长54%。 物理AI是AI算法与物理系统的融合市场，2027年全球智能/电动汽车出货量预计达2530万台，人形机器人和四足机器人出货量预计达15.8万台和24.1万台，灵巧手全球出货约2.5万台且中国厂商占比超85%，全球扫地机器人出货将达3359万台。 中国低空经济市场规模2026年约0.5万亿元，2030年将突破1万亿元。 商用智能机器人预计2027年全球出货同比增长55.7%，消费市场增长15.7%。 同时，美国2026年AI资本开支达7750亿美元，中国约1500亿美元，且DRAM和NAND闪存价格持续上涨带来成本压力。 工信部于2026年11月6日发布智能体终端设备进网管理通知，推动智能体和机器人走向持证上岗。",
+      "summary_zh": "市场咨询调研公司IDC于2026年12月15日线上研讨会上指出，2027年AI将迎来“物理AI周期”，与超级大周期双频共振。 IDC预计2027年全球加速计算服务器收入达7527亿美元，同比增长54%。 物理AI是AI算法与物理系统的融合市场，2027年全球智能/电动汽车出货量预计达2530万台，人形机器人和四足机器人出货量预计达15.8万台和24.1万台，灵巧手全球出货约2.5万台且中国厂商占比超85%，全球扫地机器人出货将达3359万台。 中国低空经济市场规模2026年约0.5万亿元，2030年将突破1万亿元。 商用智能机器人预计2027年全球出货同比增长55.7%，消费市场增长15.7%。 同时，美国2026年AI资本开支达7750亿美元，中国约1500亿美元，且DRAM和NAND闪存价格持续上涨带来成本压力。 工信部于2026年11月6日发布智能体终端设备进网管理通知，推动智能体和机器人走向持证上岗。"
+    },
+    {
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T15:06:11+09:00",
+      "headline": "达显身手T1灵巧手即将亮相国际消费电子展2027",
+      "source": "北京日报",
+      "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b2e07d3e4b039a8e2f53e1f",
+      "language": "Chinese",
+      "section": "Global",
+      "summary": "2027年1月6日至9日，国际消费电子展（CES 2027）将在美国拉斯维加斯举办。 中国具身智能企业达显身手（Tsensei）将携首款高性能五指灵巧手 Tsensei T1亮相，迎来该产品的全球首秀。 Tsensei T1放弃行业常见的准直驱路线，搭载自研的“原力直驱”架构，从物理结构上去除全部中间传动部件，使动力直达指尖，解决了高自由度灵巧手在商用化过程中的一致性、寿命与热漂移三大痛点，可实现精细操作、多指协同、毫秒级力控反馈及极端环境持续作业。 CES本届迎来创办60周年，首次设立了先进制造专区集中展示灵巧手等核心零部件。",
+      "summary_zh": "2027年1月6日至9日，国际消费电子展（CES 2027）将在美国拉斯维加斯举办。 中国具身智能企业达显身手（Tsensei）将携首款高性能五指灵巧手 Tsensei T1亮相，迎来该产品的全球首秀。 Tsensei T1放弃行业常见的准直驱路线，搭载自研的“原力直驱”架构，从物理结构上去除全部中间传动部件，使动力直达指尖，解决了高自由度灵巧手在商用化过程中的一致性、寿命与热漂移三大痛点，可实现精细操作、多指协同、毫秒级力控反馈及极端环境持续作业。 CES本届迎来创办60周年，首次设立了先进制造专区集中展示灵巧手等核心零部件。"
+    },
+    {
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T14:00:00+09:00",
+      "headline": "ヘッドウォータース、ミネベアミツミの次世代「多指ロボットハンド」のフィジカルAI制御に向け、技術パートナーとして連携",
+      "source": "イザ！",
+      "url": "https://www.iza.ne.jp/pressrelease/prtimes/PSHC6M2NRNNHTOQCQM6BZ2IP6M/",
+      "language": "Japanese",
+      "section": "Global",
+      "summary": "株式会社ヘッドウォータースは、ミネベアミツミ株式会社が2027年1月6日から9日に米国ラスベガスで開催される「CES2027」で世界初公開する次世代「多指ロボットハンド」のフィジカルAI制御に向け、技術パートナーとしてAI学習環境の構築で連携していると発表した。 ミネベアミツミは日本マイクロソフト株式会社、富士ソフト株式会社、ヘッドウォータースの3社と連携している。 次世代「多指ロボットハンド」は関節数を15関節から22関節へと拡張し、新開発の指先3軸力覚センサーなどを拡充した。 ヘッドウォータースはMicrosoft Azure上にAI学習環境を構築し、遠隔操作による実演データの収録、シミュレーション環境の構築、VLAモデルの学習（ファインチューニング）とシミュレーション評価を行なう。",
+      "summary_zh": "株式会社Headwaters宣布，正作为技术伙伴与MinebeaMitsumi株式会社展开合作，为其次世代“多指机器人手”的物理AI控制构建AI学习环境。 该机器人手将于2027年1月6日至9日在美国拉斯维加斯举办的“CES2027”上由MinebeaMitsumi进行世界首发。 MinebeaMitsumi与日本Microsoft株式会社、富士Soft株式会社以及Headwaters这三家技术伙伴进行合作。 其次世代“多指机器人手”将关节数从15个扩展到22个，并扩充了新开发的指尖3轴力觉传感器等。 Headwaters在Microsoft Azure上构建了AI学习环境，主要包含远程操作实演数据收录、仿真环境构建以及VLA模型的学习（微调）与仿真评估。"
+    },
+    {
+      "date": "2026.12.25",
+      "published_at": "2026-12-25T12:00:02+09:00",
+      "headline": "GMO AIR、触覚を備えたロボットハンドを国内で独占販売",
+      "source": "Dellows News",
+      "url": "https://news.dellows.jp/1858282/",
+      "language": "Japanese",
+      "section": "Global",
+      "summary": "GMO AI＆ロボティクス商事株式会社は、米国のPSYONIC, Inc. と独占代理店契約を締結し、人型ロボット向け触覚ロボットハンド「Ability Hand」の国内販売権を取得した。 2026年12月25日から受注を開始し、2027年1月から順次納品する。 同製品は5本の指に計30個の触覚センサーを備え、人差し指から小指までの独立した交換が可能である。 ソフトウェアはPython、C++、ROS 2、NVIDIAの「Isaac Sim」「Isaac Lab」に対応する。 自由度は6、最大把持力は握り78 N、横つまみ17 N、指先つまみ8 N、重量はLargeが470g、Smallが440g、防水・防塵性能はIP64である。 価格は個別見積もりとなり、注文は「GMOヒューマノイド. shop」で受け付ける。",
+      "summary_zh": "GMO AI＆ロボティクス商事株式会社与美国机器人灵巧手制造商PSYONIC, Inc. 签署了独占代理协议，在日本国内独家销售面向人形机器人的触觉灵巧手“Ability Hand”。 该公司将于2026年12月25日开始接受订购，并计划自2027年1月起陆续交付。 该产品在5根手指上共配备了30个触觉传感器，食指至小指支持独立更换。 软件支持Python、C++、ROS 2，并可利用NVIDIA的“Isaac Sim”和“Isaac Lab”在虚拟环境中进行动作验证。 主要规格包括：自由度为6，最大抓握力为握持78 N、侧向捏取17 N、指尖捏取8 N，重量方面Large为470g、Small为440g，防水防尘等级为IP64。 价格根据配置进行个别报价，并在“GMOヒューマノイド. shop”受理订购。"
     },
     {
       "date": "2026.12.23",
@@ -43,63 +87,19 @@
       "url": "https://eu.36kr.com/en/p/4124445382137735",
       "language": "English",
       "section": "Global",
-      "summary": "In September this year, Unitree Robotics launched its dexterous hand Dex5-S with 22 degrees of freedom and a starting price of 39,900 yuan, surpassing the starting price of its R1 series humanoid robot. Industry data shows that global dexterous hand shipments will reach about 25,000 units in 2026, with Chinese manufacturers accounting for over 85%. Multiple enterprises such as InTimes Robot, BrainCo, Unitree, Agibot, and Lingxin Qiaoshou have launched various dexterous hand products featuring different degrees of freedom, tactile systems, and price points, ranging from thousands to tens of thousands of yuan.",
-      "summary_zh": "今年9月，宇树科技推出拥有22个自由度的新一代灵巧手Dex5-S，起售价高达39,900元，超过其R1系列人形机器人整机的起售价。 行业数据显示，2026年全球灵巧手出货量将达到约25,000台，其中中国制造商占比超过85%。 包括伟达立、脑机科技、宇树科技、智元机器人及灵心巧手在内的多家企业已推出多款灵巧手产品，涵盖不同的自由度、触觉系统及价格区间，从数千元到近十万元不等。"
+      "summary": "Unitree Robotics launched its Dex5-S dexterous hand featuring 22 degrees of freedom per hand, a size close to a human hand, and a starting price of 39,900 yuan, exceeding the starting price of its R1 series humanoid robot at 29,900 yuan. Industry data from IDC forecasts global dexterous hand shipments to reach about 25,000 units in 2026, with Chinese manufacturers accounting for over 85%. Multiple enterprises exhibited related products, including InTimes Robot, whose RH56 series delivered over 10,000 units in 2025 using 6 active degrees of freedom. BrainCo introduced the Revo 3 with 21 degrees of freedom and full-palm tactile and fingertip visual-tactile systems. Agibot and Critical Point presented OmniHand 3 with 10 active and 6 passive degrees of freedom and over 300 tactile points. Lingxin Qiaoshou offered products such as the Linker Hand O6 priced at 6,666 yuan and the L30 priced at nearly 100,000 yuan per unit.",
+      "summary_zh": "宇树科技推出了新一代灵巧手Dex5-S，每只手拥有22个自由度，尺寸接近真实人手，起售价高达39,900元，超过了其R1系列人形机器人29,900元的起售价。 IDC发布的预测显示，2026年全球灵巧手出货量将达到约25,000台，中国制造商占比超过85%。 众多企业展出了相关产品，其中因时机器人凭借具有6个主动自由度的RH56系列，在2025年交付了超过10,000台灵巧手。 强脑科技带来了拥有21个自由度并集成全掌触觉与指尖视触觉系统的Revo 3。 智元机器人及其孵化的灵巧手企业精点科技展示了拥有10个主动自由度、6个被动自由度及超过300个触觉感知点的OmniHand 3。 灵心巧手则推出了售价仅6,666元的Linker Hand O6以及单价近100,000元的L30。"
     },
     {
       "date": "2026.12.23",
-      "published_at": "2026-12-23T10:51:40+09:00",
-      "headline": "【CES2027】国恩未来公布CES 2027展品，涵盖灵巧手、电子皮肤及陪伴机器人",
-      "source": "VR陀螺",
-      "url": "https://www.vrtuoluo.cn/546784.html",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "国恩未来近日公布CES 2027参展阵容，将携消费机器人品牌KARMAAI、自研关节模组及生态企业感触未来亮相。 KARMAAI将展出小恩家庭陪伴机器人、缘一宠物陪伴机器人、缘缘四足熊猫机器人及缘奇双足人形机器人，支持30余种语言及多点触觉交互。 国恩未来将展示峰值扭矩覆盖15—60 N·m的轻量化及工业级关节模组，采用PEEK及碳纤维增强PEEK材料。 感触未来将展出五指绳驱灵巧手、五指直驱灵巧手、三指灵巧手、柔性电子皮肤、MEMS六维力传感芯片及力反馈遥操作手套等产品。",
-      "summary_zh": "国恩未来近日公布CES 2027参展阵容，将携消费机器人品牌KARMAAI、自研关节模组及生态企业感触未来亮相。 KARMAAI将展出小恩家庭陪伴机器人、缘一宠物陪伴机器人、缘缘四足熊猫机器人及缘奇双足人形机器人，支持30余种语言及多点触觉交互。 国恩未来将展示峰值扭矩覆盖15—60 N·m的轻量化及工业级关节模组，采用PEEK及碳纤维增强PEEK材料。 感触未来将展出五指绳驱灵巧手、五指直驱灵巧手、三指灵巧手、柔性电子皮肤、MEMS六维力传感芯片及力反馈遥操作手套等产品。"
-    },
-    {
-      "date": "2026.12.23",
-      "published_at": "2026-12-23T08:53:23+09:00",
-      "headline": "SynapX to showcase dexterous robotic hand and robot learning technologies at CES 2027",
-      "source": "Robotics & Automation News",
-      "url": "https://roboticsandautomationnews.com/2026/12/22/synapx-to-showcase-dexterous-robotic-hand-and-robot-learning-technologies-at-ces-2027/109310/",
+      "published_at": "2026-12-23T17:00:00+09:00",
+      "headline": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+      "source": "alphaXiv",
+      "url": "https://www.alphaxiv.org/abs/2612.39252",
       "language": "English",
       "section": "Global",
-      "summary": "SynapX is a Beijing-based physical AI company founded in January 2026. The company will debut at CES in Las Vegas in January with three technologies: OctoHand, a robotic hand with tendon-driven fingers and tactile sensing; OctoBand, an EMG wristband that detects muscle activity; and OctoSense, a system for collecting human movement data. OctoHand features 23 degrees of freedom, weighs less than 500 grams, incorporates over 1,900 tactile sensing units, and can grasp loads of at least 8 kg. OctoBand uses electromyography to interpret hand gestures with over 95 percent accuracy across nearly 100 participants. OctoSense combines multiple tools including Octo-Pano, Octo-Glove, Octo-Ego, and Octo-Forge to record human demonstrations for robot learning.",
-      "summary_zh": "SynapX是一家总部位于北京的具身智能公司，成立于2026年1月。 该公司将于1月在拉斯维加斯举行的CES上首次亮相，展示三项技术：采用肌腱驱动手指和触觉感知的机器人手OctoHand、检测肌肉活动的肌电图腕带OctoBand、以及用于收集人类动作数据的系统OctoSense。 OctoHand拥有23个自由度，重量不到500克，集成超过1,900个触觉传感单元，能够抓取至少8公斤的负载。 OctoBand利用肌电图解读手势，在近100名参与者的测试中准确率超过95%。 OctoSense则组合了Octo-Pano、Octo-Glove、Octo-Ego和Octo-Forge等多种工具，用于记录人类示范数据以实现机器人学习。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T23:00:00+09:00",
-      "headline": "Humanoid robot hand: products and guidelines to grasp the challenges and seize the solutions that hold onto the future",
-      "source": "STMicroelectronics",
-      "url": "https://blog.st.com/humanoid-robot-hand/",
-      "language": "English",
-      "section": "Global",
-      "summary": "Creating a humanoid robot hand with human-like dexterity and sensitivity remains a challenging task. STMicroelectronics presents three main motor-control architectures for dexterous humanoid hands in an application note. First, palm-based architectures place microcontrollers and motor-control drivers in the palm and motors at the base of each finger, offering cost-effectiveness and easy maintenance, though heat dissipation is a problem. Second, tendon-based architectures position control systems in the forearm with tendon-like structures controlled by wrist motors, providing up to 24 degrees of freedom for precise movements, but suffering from wear, higher costs, and lower payloads of 1.5 kg compared to 20 kg for palm-based designs. Third, in-finger direct-driven architectures give each joint its own actuator for 24 degrees of freedom and 5 kg payload capacity, though they maintain high costs and difficult joint heat dissipation. Trade-offs involve managing resistive heat generation which reduces strength over time, and integrating environmental and inertial sensors to supply quality data for control loops.",
-      "summary_zh": "制造具备人类灵活性与敏感度的具身机器人手仍是一项未解的挑战。 意法半导体在应用笔记中提出了三种灵巧手电机控制架构。 第一种是掌基架构，将微控制器和电机控制驱动器置于手掌中，电机位于每根手指基部，具有成本效益高和易于维护的优点，但在狭小空间内散热成了一大问题。 第二种是肌腱基架构，将控制系统置于机器人前臂，通过手腕处的电机控制类似肌腱的结构，可提供多达24个或更多的自由度，动作更精准，但肌腱易磨损、制造成本更高，且负载能力仅有1.5公斤，而掌基架构可达20公斤。 第三种是指内直接驱动架构，每个关节拥有各自的驱动器，有助于提升精度并可处理高达5公斤的负载，且更易于维护，但众多驱动器也带来了高昂成本和关节散热的挑战。 工程取舍包括控制静止持物产生的电阻热以防关节过热导致力量减弱，以及确保惯性与环境传感器能为控制回路提供高质量的信息。"
-    },
-    {
-      "date": "2026.12.22",
-      "published_at": "2026-12-22T11:26:50+09:00",
-      "headline": "15只机器人ETF七连涨！大模型升级，为何灵巧手和丝杠股率先爆发？",
-      "source": "中华网财经",
-      "url": "https://finance.china.com/TMT/13004688/20261222/50071634.html",
-      "language": "Chinese",
-      "section": "Global",
-      "summary": "OpenAI released its new GPT-6.3 Astra model on December 11, followed by Physical Intelligence releasing its new general robot model pi1 on December 16, which jointly trained robot action data with images, videos, and text. Counterpoint Research stated that third-quarter global humanoid robot shipments exceeded 16,000 units, with Unitree, AGIBOT, and UBTECH capturing the top three positions at 74.7% combined. Unitree reported third-quarter revenue of 6.65 billion yuan with a net profit decline of 17.37% amid increased R&D spending for embodied AI models. AGIBOT deployed its Spirit G2 units into a chip testing line at Huatian Technology. Current Robotics tested four robots using new models, raising the average success rate for three tasks from 45.6% to 67.8% while increasing inference costs. Sharpa introduced a data glove with 22 encoders and its W02 dexterous hand with 21 active degrees of freedom. Zhaowei Mechatronics developed two types of dexterous hands, while Zhejiang Rongtai terminated an electric vehicle safety parts project and redirected remaining funds to a Thailand industrial screw project. E Fund and China Asset Management robotics ETFs tracked indices with significant gains during mid-December.",
-      "summary_zh": "美国当地时间12月11日，OpenAI发布了新一代大模型GPT-6.3 Astra。 12月16日，美国机器人公司Physical Intelligence发布了新一代通用机器人模型pi1，将机器人的动作数据与图像、视频、文字放在一起联合训练。 据Counterpoint Research统计，三季度全球人形机器人出货量超过1.6万台，智元机器人、宇树科技和优必选包揽前三名，合计占比74.7%。 宇树科技三季度营收6.65亿元，同比增长69.93%，归母净利润下滑17.37%，研发投入大幅增长主要由于具身大模型研发及算力投入增加。 智元机器人首批精灵G2已用于华天科技南京工厂芯片测试线负责上下料。 Current Robotics测试显示换用新模型后4款机器人18项任务平均成功率由45.6%提高到67.8%，但推理费用增加。 Sharpa推出了内置22个编码器的数据手套和拥有21个主动自由度的新一代灵巧手W02。 兆威机电在做两类灵巧手，浙江荣泰则终止原新能源汽车安全件项目并将剩余募资转向泰国工业丝杠项目。 多只机器人ETF在12月14日至16日期间录得明显上涨。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T17:45:18+09:00",
-      "headline": "DexTutor researchers say coding agents can teach robot hands new tricks—in simulation",
-      "source": "Digg",
-      "url": "https://digg.com/ai/sbz40e6f",
-      "language": "English",
-      "section": "Global",
-      "summary": "According to DexTutor's team, coding agents solved more than 150 manipulation tasks in simulation and supplied demonstrations for robot policies. Reinforcement learning then raised student success from 62% to 97%, averaged across four pilot tasks—not the entire task library. The team also reports real-robot transfer, but starts those trials from layouts matched to simulation within about one centimeter.",
-      "summary_zh": "根据DexTutor团队的说法，编码智能体在仿真环境中解决了150多项操作任务，并为机器人策略提供了演示。 随后，强化学习将四个试点任务（而非整个任务库）的平均学生成功率从62%提升到了97%。 该团队还报告了真实机器人的迁移成果，不过这些试验的初始布局与仿真环境的匹配误差在1厘米以内。"
+      "summary": "Ego2Dex is a framework designed to preserve human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders and decoders learn this space from human hand poses and native robot joint configurations using self-reconstruction and paired cross-hand supervision. A world-action model jointly predicts future visual latents and action chunks composed of relative wrist motion and hand latents. Evaluated on Bench2Dex, Ego2Dex achieves an overall score of 32.7% ± 0.7 against 18.9% ± 1.0 for LingBot-VLA v2. Ablation studies demonstrate that hand latents outperform FAAS actions, which score 28.4% ± 1.8 with egocentric pretraining and 25.2% ± 1.2 without it, and confirm the benefits of the dedicated human-hand branch for cross-hand decoding.",
+      "summary_zh": "Ego2Dex是一个旨在通过共享手部潜在空间，在预训练期间保留人手姿势监督，同时实现对多个灵巧机器人手适应的框架。 特定于手部的Transformer编码器和解码器利用自重建和成对的跨手监督，从人手姿势和原生机器人关节配置中学习该空间。 世界-动作模型联合预测未来的视觉潜在变量以及由相对手腕运动和手部潜在变量组成的动作块。 在Bench2Dex上的评估显示，Ego2Dex的总分达到32.7% ± 0.7，而复现的LingBot-VLA v2为18.9% ± 1.0。 消融实验表明，手部潜在变量优于FAAS动作（带自我中心预训练时得分为28.4% ± 1.8，不带时为25.2% ± 1.2），并验证了专用人手分支对跨手解码的好处。"
     }
   ]
 }
