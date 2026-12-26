@@ -2,10 +2,10 @@
 
 ## Published Pages
 
-- [Integrated intelligence hub](https://roboticsdao.github.io/ai-robot-news/hub/)
-- [AI Robot daily](https://roboticsdao.github.io/ai-robot-news/latest.html)
-- [Dexterous Hand daily](https://roboticsdao.github.io/ai-robot-news/dexterous-hand-news/latest.html)
-- [Stock Market daily](https://roboticsdao.github.io/stock-market-daily/latest.html)
+- [Integrated intelligence hub](https://roboticy.github.io/ai-robot-news/hub/)
+- [AI Robot daily](https://roboticy.github.io/ai-robot-news/latest.html)
+- [Dexterous Hand daily](https://roboticy.github.io/ai-robot-news/dexterous-hand-news/latest.html)
+- [Stock Market daily](https://roboticy.github.io/stock-market-daily/latest.html)
 
 The existing editions remain available. The hub adds a company/funding/supply-chain
 index and combines the three structured feeds without calling an AI API in the browser.

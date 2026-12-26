@@ -1,6 +1,6 @@
 # Design And Functional QA
 
-Date: 2026-10-15. Target: RobotOverflow's functional structure, adapted to RoboticsDAO
+Date: 2026-10-15. Target: RobotOverflow's functional structure, adapted to Roboticy
 and the user's three existing daily feeds. This is not a claim of pixel-identical branding.
 
 ## Evidence And Normalization

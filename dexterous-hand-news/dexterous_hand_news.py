@@ -33,7 +33,7 @@ OUTPUT_DIR.mkdir(exist_ok=True)
 OUTPUT_FILE = OUTPUT_DIR / f"Dexterous_Hand_News_{TODAY.strftime('%Y%m%d')}.md"
 HISTORY_FILE = OUTPUT_DIR / "history.json"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY","")
-PAGE_URL = "https://roboticsdao.github.io/ai-robot-news/dexterous-hand-news/latest.html"
+PAGE_URL = "https://roboticy.github.io/ai-robot-news/dexterous-hand-news/latest.html"
 
 REGIONS = [
     {
@@ -669,7 +669,7 @@ def md_to_html(md):
 	<div class="masthead"><h1>Dexterous Hand News</h1><div class="date">{DATE_STR} — {WEEKDAY_EN} / {WEEKDAY_JP}曜日</div></div>
 <div class="disclaimer">{discl}</div>
 {body}
-	<div class="footer">※ Dexterous Hand News Digest · roboticsdao.github.io</div>
+	<div class="footer">※ Dexterous Hand News Digest · roboticy.github.io</div>
 {HISTORY_JS}</body></html>'''
 
 def update_history(n):

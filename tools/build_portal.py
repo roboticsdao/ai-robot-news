@@ -20,7 +20,7 @@ FIELDS = ("id", "name", "seg", "cc", "city", "stage", "home", "domain", "logo", 
 
 
 def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "RoboticsDAO-News/1.0", "Cache-Control": "no-cache"})
+    request = urllib.request.Request(url, headers={"User-Agent": "Roboticy-News/1.0", "Cache-Control": "no-cache"})
     with urllib.request.urlopen(request, timeout=25) as response:
         return response.read()
 
@@ -108,7 +108,7 @@ def own_articles(stock_dir=None):
         if stock_dir and (stock_dir / "feed.json").exists():
             stock = json.loads((stock_dir / "feed.json").read_text(encoding="utf-8"))
         else:
-            stock = json.loads(fetch("https://roboticsdao.github.io/stock-market-daily/feed.json"))
+            stock = json.loads(fetch("https://roboticy.github.io/stock-market-daily/feed.json"))
         if not isinstance(stock.get("articles"), list):
             raise ValueError("invalid stock feed")
         stock_cache.write_text(json.dumps(stock, ensure_ascii=False), encoding="utf-8")
